@@ -1012,10 +1012,12 @@ function layout() {
   const pw = spread ? Math.min((W - 40) / 2, ph * 0.72) : Math.min(W - 32, 440);
   return { spread, pw: Math.round(pw), ph: Math.round(ph) };
 }
-function openFlip(asin, push = true) {
+function openFlip(asin, push = true, page = -1) {
   const b = DATA.books[asin];
   if (!b) return;
   FB = { b, pages: bookPages(b), i: -1, busy: false };
+  const step = layout().spread ? 2 : 1;
+  if (page >= 0 && page < FB.pages.length) FB.i = page - (page % step);
   document.getElementById("flipWhen").textContent = b.finished && b.finished_at ? `${jp(b.finished_at, true)}に聴き終えた本` : "いま聴いている本";
   document.getElementById("flip").classList.add("open");
   document.body.style.overflow = "hidden";
@@ -1211,7 +1213,7 @@ function openSeries(id, push = true) {
 
 function openView(st) {
   if (!st) { closeFlip(); return closeSheet(); }
-  if (st.view === "flip") { closeSheet(); return openFlip(st.id, false); }
+  if (st.view === "flip") { closeSheet(); return openFlip(st.id, false, st.page ?? -1); }
   closeFlip();
   if (st.view === "book") openBook(st.id, false);
   if (st.view === "series") openSeries(st.id, false);
@@ -1223,7 +1225,10 @@ document.addEventListener("click", e => {
   const sp = e.target.closest("[data-book]");
   if (sp) return openFlip(sp.dataset.book);
   const ed = e.target.closest("[data-edit]");
-  if (ed) { closeFlip(); return openBook(ed.dataset.edit, true); }
+  if (ed) {  // 書き終えて戻ったら、同じページから続きを読めるように
+    if (FB && history.state && history.state.view === "flip") history.replaceState({ ...history.state, page: FB.i }, "", location.href);
+    closeFlip(); return openBook(ed.dataset.edit, true);
+  }
   const s = e.target.closest("[data-search]");
   if (s) {
     query = s.dataset.search; filter = "all";
