@@ -12,6 +12,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import shutil
 import sys
 from pathlib import Path
 
@@ -21,6 +22,7 @@ ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "data" / "state.json"
 TEMPLATE = ROOT / "template.html"
 OUT = ROOT / "site" / "index.html"
+ASSETS = ROOT / "assets"
 
 RESPONSE_GROUPS = ",".join([
     "contributors", "media", "product_attrs", "product_desc", "product_extended_attrs",
@@ -80,6 +82,8 @@ def build_page(state: dict) -> None:
     data = json.dumps(state, ensure_ascii=False).replace("</", "<\\/")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(html.replace("/*__DATA__*/null", data), encoding="utf-8")
+    for f in ASSETS.glob("*"):
+        shutil.copy(f, OUT.parent / f.name)
     print(f"ページを作成: {OUT}")
 
 
