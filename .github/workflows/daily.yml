@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "17 */4 * * *"   # 4時間ごと（取りこぼし防止）
   workflow_dispatch:          # 手動でも実行できる
+  push:                       # 画面やプログラムを直したらすぐ反映
+    branches: [main]
+    paths: ["template.html", "fetch.py", "kiroku.py", "assets/**"]
 
 permissions:
   contents: write

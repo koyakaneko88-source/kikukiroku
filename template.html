@@ -12,6 +12,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
   :root {
+    --fs: 1;
     --paper: #f5efe4;
     --card: #fffcf6;
     --ink: #2b2622;
@@ -69,17 +70,17 @@
   }
   .info { min-width: 0; flex: 1; }
   .title {
-    font-family: var(--mincho); font-weight: 600; font-size: 19px; line-height: 1.4;
+    font-family: var(--mincho); font-weight: 600; font-size: calc(19px * var(--fs)); line-height: 1.4;
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
-  .author { color: var(--sub); font-size: 15px; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .meta { font-size: 16px; margin-top: 6px; }
+  .author { color: var(--sub); font-size: calc(15px * var(--fs)); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .meta { font-size: calc(16px * var(--fs)); margin-top: 6px; }
   .meta b { color: var(--accent); font-weight: 700; }
 
   .bar { height: 10px; border-radius: 99px; background: var(--line); overflow: hidden; margin-top: 8px; }
   .bar span { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
   .bar.done span { background: var(--green); }
-  .pct { font-size: 15px; color: var(--sub); margin-top: 3px; }
+  .pct { font-size: calc(15px * var(--fs)); color: var(--sub); margin-top: 3px; }
   .done-label { color: var(--green); font-weight: 700; }
 
   .days { display: flex; gap: 5px; margin-top: 8px; }
@@ -89,20 +90,20 @@
   }
   .days i.on { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
 
-  .empty { text-align: center; color: var(--sub); padding: 40px 10px; font-size: 18px; }
+  .empty { text-align: center; color: var(--sub); padding: 40px 10px; font-size: calc(18px * var(--fs)); }
 
   .search {
-    width: 100%; font: inherit; font-size: 18px; padding: 12px 16px; margin: 12px 0 10px;
+    width: 100%; font: inherit; font-size: calc(18px * var(--fs)); padding: 12px 16px; margin: 12px 0 10px;
     border-radius: 12px; border: 2px solid var(--line); background: var(--card);
   }
   .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 8px; }
   .chips button {
-    flex: none; font: inherit; font-size: 16px; padding: 8px 14px; border-radius: 999px;
+    flex: none; font: inherit; font-size: calc(16px * var(--fs)); padding: 8px 14px; border-radius: 999px;
     border: 2px solid var(--line); background: var(--card); color: var(--ink);
   }
   .chips button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 700; }
-  .count { color: var(--sub); font-size: 15px; margin: 0 2px 10px; }
-  .month { font-family: var(--mincho); font-weight: 600; font-size: 18px; margin: 20px 4px 10px; color: var(--sub); }
+  .count { color: var(--sub); font-size: calc(15px * var(--fs)); margin: 0 2px 10px; }
+  .month { font-family: var(--mincho); font-weight: 600; font-size: calc(18px * var(--fs)); margin: 20px 4px 10px; color: var(--sub); }
 
   /* 詳細 */
   .sheet { position: fixed; inset: 0; z-index: 20; background: var(--paper); overflow-y: auto; display: none; }
@@ -117,18 +118,18 @@
   }
   .detail { padding: 20px; max-width: 640px; margin: 0 auto; }
   .detail .big-cover { display: block; width: 62%; max-width: 260px; aspect-ratio: 1; object-fit: cover; margin: 6px auto 18px; border-radius: 10px; box-shadow: 0 6px 18px rgba(60,40,20,.25); background: var(--line); }
-  .detail h2 { font-family: var(--mincho); font-size: 24px; line-height: 1.45; margin: 0 0 4px; }
+  .detail h2 { font-family: var(--mincho); font-size: calc(24px * var(--fs)); line-height: 1.45; margin: 0 0 4px; }
   .detail .subtitle { color: var(--sub); margin-bottom: 14px; }
   dl { margin: 14px 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 16px; }
   dl div { display: flex; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
   dl div:last-child { border-bottom: 0; }
-  dt { flex: none; width: 6.5em; color: var(--sub); font-size: 16px; }
-  dd { margin: 0; font-size: 17px; }
+  dt { flex: none; width: 6.5em; color: var(--sub); font-size: calc(16px * var(--fs)); }
+  dd { margin: 0; font-size: calc(17px * var(--fs)); }
   .daylist { display: flex; flex-wrap: wrap; gap: 6px; }
-  .daylist span { background: var(--accent-soft); color: var(--accent); border-radius: 8px; padding: 2px 9px; font-size: 15px; }
-  .summary { color: var(--sub); font-size: 16px; }
+  .daylist span { background: var(--accent-soft); color: var(--accent); border-radius: 8px; padding: 2px 9px; font-size: calc(15px * var(--fs)); }
+  .summary { color: var(--sub); font-size: calc(16px * var(--fs)); }
   .summary p { margin: .4em 0; }
-  .note { color: var(--sub); font-size: 14px; margin-top: 18px; }
+  .note { color: var(--sub); font-size: calc(14px * var(--fs)); margin-top: 18px; }
 
   /* 追加分 */
   header { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
@@ -146,12 +147,14 @@
   .stats .label { color: var(--sub); font-size: 15px; }
   .chart { display: flex; align-items: flex-end; gap: 4px; height: 130px; margin-top: 12px; }
   .chart .col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; min-width: 0; }
-  .chart .v { font-size: 11px; color: var(--sub); margin-bottom: 2px; white-space: nowrap; }
+  .chart .v { font-size: 11px; color: var(--sub); margin-bottom: 2px; white-space: nowrap; letter-spacing: -.03em; }
+  .chart.dense .v { font-size: 10px; }
   .chart .b { width: 100%; max-width: 30px; background: var(--accent); border-radius: 5px 5px 0 0; min-height: 0; }
   .chart .b.zero { background: var(--line); height: 3px !important; }
   .chart .k { font-size: 13px; color: var(--sub); margin-top: 4px; }
   .chart .k.today { color: var(--accent); font-weight: 800; }
-  .chart .f { font-size: 12px; color: var(--green); font-weight: 700; height: 16px; }
+  .chart .f { font-size: 12px; color: var(--green); font-weight: 700; height: 18px; line-height: 18px; white-space: nowrap; }
+  .chart-note { text-align: center; font-size: 14px; color: var(--sub); margin-top: 8px; line-height: 1.5; }
   .stars-sm { color: #d4952b; font-size: 15px; letter-spacing: 1px; margin-left: 4px; }
   .rate { display: flex; gap: 4px; margin: 6px 0 10px; }
   .rate button {
@@ -160,21 +163,21 @@
   }
   .rate button.on { color: #d4952b; }
   textarea.memo {
-    width: 100%; font: inherit; font-size: 18px; padding: 12px; min-height: 110px;
+    width: 100%; font: inherit; font-size: calc(18px * var(--fs)); padding: 12px; min-height: 110px;
     border-radius: 12px; border: 2px solid var(--line); background: #fff; resize: vertical;
   }
   .save {
-    width: 100%; font: inherit; font-size: 19px; font-weight: 700; padding: 14px; margin-top: 10px;
+    width: 100%; font: inherit; font-size: calc(19px * var(--fs)); font-weight: 700; padding: 14px; margin-top: 10px;
     border-radius: 999px; border: 0; background: var(--accent); color: #fff;
   }
   .save:disabled { opacity: .5; }
-  .saved-msg { text-align: center; font-size: 16px; margin-top: 8px; min-height: 1.6em; }
+  .saved-msg { text-align: center; font-size: calc(16px * var(--fs)); margin-top: 8px; min-height: 1.6em; }
   .saved-msg.ok { color: var(--green); font-weight: 700; }
   .saved-msg.ng { color: #b23a3a; font-weight: 700; }
-  .memo-view { white-space: pre-wrap; font-size: 15px; color: var(--ink); margin-top: 6px;
+  .memo-view { white-space: pre-wrap; font-size: calc(15px * var(--fs)); color: var(--ink); margin-top: 6px;
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .link {
-    font: inherit; font-size: 17px; color: var(--accent); background: var(--accent-soft); border: 0;
+    font: inherit; font-size: calc(17px * var(--fs)); color: var(--accent); background: var(--accent-soft); border: 0;
     border-radius: 8px; padding: 2px 10px; margin: 2px 4px 2px 0; text-align: left;
   }
   .srow { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; font: inherit; color: inherit;
@@ -182,16 +185,27 @@
   .srow:last-child { border-bottom: 0; }
   .srow .vol { flex: none; width: 3.2em; font-weight: 800; color: var(--sub); text-align: center; }
   .srow img, .srow .ph { flex: none; width: 56px; height: 56px; border-radius: 6px; object-fit: cover; background: var(--line); }
-  .srow .t { flex: 1; min-width: 0; font-size: 16px; }
-  .srow .st { font-size: 14px; font-weight: 700; }
+  .srow .t { flex: 1; min-width: 0; font-size: calc(16px * var(--fs)); }
+  .srow .st { font-size: calc(14px * var(--fs)); font-weight: 700; }
   .st.done { color: var(--green); } .st.reading { color: var(--accent); } .st.have { color: var(--sub); } .st.no { color: #a39a8f; font-weight: 400; }
   .srow.notowned .t { color: #a39a8f; }
-  .series-card .next { font-size: 15px; margin-top: 4px; }
+  .series-card .next { font-size: calc(15px * var(--fs)); margin-top: 4px; }
   .yearchips { display: flex; gap: 8px; overflow-x: auto; margin: 12px 0; padding-bottom: 4px; }
   .yearchips button { flex: none; font: inherit; font-size: 17px; padding: 8px 16px; border-radius: 999px;
     border: 2px solid var(--line); background: var(--card); color: var(--ink); }
   .yearchips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
   .section-title { font-family: var(--mincho); font-weight: 600; font-size: 20px; margin: 24px 4px 10px; }
+
+  /* 狭い画面・大きい文字への対策 */
+  h1 { white-space: nowrap; }
+  .tabs button { white-space: nowrap; padding: 12px 4px; }
+  .chips { flex-wrap: wrap; overflow: visible; }
+  .weeknav .range small { white-space: nowrap; }
+  .rate { gap: 2px; }
+  .rate button { flex: 1; max-width: 54px; width: auto; font-size: min(40px, 10vw); }
+  .chart.dense { gap: 2px; }
+  .chart.dense .v { font-size: 10px; letter-spacing: -.04em; }
+  .meta b { white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -232,6 +246,7 @@ function jp(s, withYear) {
   const ys = withYear || y !== now ? `${y}年` : "";
   return `${ys}${d.getUTCMonth() + 1}月${d.getUTCDate()}日（${WD[d.getUTCDay()]}）`;
 }
+function jpMid(s) { const d = parse(s); return `${d.getUTCMonth() + 1}/${d.getUTCDate()}（${WD[d.getUTCDay()]}）`; }
 function jpShort(s) { const d = parse(s); return `${d.getUTCMonth() + 1}/${d.getUTCDate()}`; }
 
 function esc(s) {
@@ -246,9 +261,10 @@ function hoursShort(min) {
   if (!min) return "";
   return min >= 60 ? `${Math.round(min / 6) / 10}h` : `${min}分`;
 }
-function startedText(b) {
-  if (b.started) return jp(b.started);
-  if (b.started_before_tracking) return `${jp(DATA.tracking_since)}より前`;
+function startedText(b, short) {
+  const f = short ? jpShort : jp;
+  if (b.started) return f(b.started);
+  if (b.started_before_tracking) return `${f(DATA.tracking_since)}より前`;
   return "まだ聴いていません";
 }
 function seriesText(b) {
@@ -260,7 +276,7 @@ function cover(b, cls) {
 function progress(b) {
   if (b.finished) {
     return `<div class="bar done"><span style="width:100%"></span></div>
-      <div class="pct"><span class="done-label">聴き終えました</span>${b.finished_at ? `　${jp(b.finished_at)}` : ""}</div>`;
+      <div class="pct"><span class="done-label">聴き終えました</span>${b.finished_at ? `　${jpShort(b.finished_at)}` : ""}</div>`;
   }
   const p = Math.max(0, Math.min(100, b.percent || 0));
   return `<div class="bar"><span style="width:${p}%"></span></div><div class="pct">${Math.round(p)}% まで</div>`;
@@ -310,6 +326,8 @@ async function saveNote(asin, stars, memo) {
 let weekStart = mondayOf(todayJST());
 const firstDay = DATA.tracking_since ? mondayOf(DATA.tracking_since) : weekStart;
 const DAILY = DATA.daily_minutes || {};
+const dailyFirst = Object.keys(DAILY).sort()[0];
+const oldestWeek = dailyFirst && mondayOf(dailyFirst) < firstDay ? mondayOf(dailyFirst) : firstDay;
 
 function weekChart(days) {
   const mins = days.map(d => DAILY[d] || 0);
@@ -343,7 +361,7 @@ function renderWeek() {
       <div class="info">
         <div class="title">${esc(b.title)}</div>
         <div class="author">${esc((b.authors || []).join("、"))}${starsSmall(b.asin)}</div>
-        <div class="meta">聞き始め <b>${esc(startedText(b))}</b></div>
+        <div class="meta">聞き始め <b>${esc(startedText(b, true))}</b></div>
         <div class="days" aria-label="聴いた曜日">${dots}</div>
         ${progress(b)}
       </div>
@@ -353,8 +371,8 @@ function renderWeek() {
   const hasDaily = Object.keys(DAILY).length > 0;
   document.getElementById("main").innerHTML = `
     <div class="weeknav">
-      <button id="prev" aria-label="前の週" ${weekStart <= firstDay && !hasDaily ? "disabled" : ""}>‹</button>
-      <div class="range">${isThis ? "今週" : "この週"}<small>${jp(weekStart)} 〜 ${jp(end)}</small></div>
+      <button id="prev" aria-label="前の週" ${weekStart <= oldestWeek ? "disabled" : ""}>‹</button>
+      <div class="range">${isThis ? "今週" : "この週"}<small>${jpMid(weekStart)} 〜 ${jpMid(end)}</small></div>
       <button id="next" aria-label="次の週" ${isThis ? "disabled" : ""}>›</button>
     </div>
     ${hasDaily ? weekChart(days) : ""}
@@ -397,7 +415,7 @@ function renderAll() {
       <div class="info">
         <div class="title">${esc(b.title)}</div>
         <div class="author">${esc((b.authors || []).join("、"))}${starsSmall(b.asin)}</div>
-        ${started(b) ? `<div class="meta">聞き始め <b>${esc(startedText(b))}</b></div>` : `<div class="meta" style="color:var(--sub)">まだ聴いていません</div>`}
+        ${started(b) ? `<div class="meta">聞き始め <b>${esc(startedText(b, true))}</b></div>` : `<div class="meta" style="color:var(--sub)">まだ聴いていません</div>`}
         ${started(b) ? progress(b) : ""}
         ${n.memo ? `<div class="memo-view">📝 ${esc(n.memo)}</div>` : ""}
       </div>
@@ -480,10 +498,10 @@ function renderSum() {
   const thisMonth = todayJST().slice(0, 7);
   const hasMin = Object.keys(monthly).length > 0;
   const cols = months.map((m, i) => `<div class="col">
-      <div class="v">${hasMin ? hoursShort(mins[i]).replace(/\.\dh$/, "h") : ""}</div>
+      <div class="v">${hasMin && mins[i] ? Math.round(mins[i] / 60) : ""}</div>
       <div class="b ${mins[i] || (!hasMin && fins[i]) ? "" : "zero"}" style="height:${hasMin ? Math.round(mins[i] / max * 70) : fins[i] * 12}px"></div>
       <div class="k ${m === thisMonth ? "today" : ""}">${i + 1}</div>
-      <div class="f">${fins[i] ? fins[i] + "冊" : ""}</div>
+      <div class="f">${fins[i] || ""}</div>
     </div>`).join("");
 
   const totalFin = BOOKS.filter(b => b.finished).length;
@@ -516,8 +534,8 @@ function renderSum() {
         <div><div class="label">聴き終えた本</div><div class="big">${yearFin}<small>冊</small></div></div>
         ${hasMin ? `<div><div class="label">聴いた時間</div><div class="big">${Math.round(yearMin / 60)}<small>時間</small></div></div>` : ""}
       </div>
-      <div class="chart">${cols}</div>
-      <div class="pct" style="text-align:center">${hasMin ? "棒は月ごとの聴いた時間、緑の数字は聴き終えた冊数" : "棒は月ごとの聴き終えた冊数"}</div>
+      <div class="chart dense">${cols}</div>
+      <div class="chart-note">${hasMin ? "棒の上の数字：月ごとの聴いた時間（時間）<br><span style=\"color:var(--green);font-weight:700\">緑の数字</span>：聴き終えた冊数" : "棒：月ごとの聴き終えた冊数"}</div>
     </div>
     <div class="panel">
       <h3>これまで全部</h3>
@@ -658,7 +676,7 @@ document.addEventListener("click", e => {
 const ZOOMS = [1, 1.15, 1.3];
 let zoom = Number(localStorage.getItem("kk_zoom") || 1);
 function applyZoom() {
-  document.body.style.zoom = zoom;
+  document.documentElement.style.setProperty("--fs", zoom);
   document.getElementById("fontbtn").textContent = zoom >= ZOOMS[ZOOMS.length - 1] ? "文字 ふつう" : "文字 大きく";
 }
 document.getElementById("fontbtn").onclick = () => {
