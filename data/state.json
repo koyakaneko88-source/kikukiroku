@@ -1,0 +1,4544 @@
+{
+ "tracking_since": "2026-12-13",
+ "books": {
+  "B09H25ZCJ8": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-12-13"
+   ],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B09H25ZCJ8",
+   "title": "図書館の殺人",
+   "subtitle": null,
+   "authors": [
+    "青崎 有吾"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [
+    {
+     "title": "裏染天馬シリーズ",
+     "sequence": "4"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 717,
+   "cover": "https://m.media-amazon.com/images/I/51kOloH3MBL._SL500_.jpg",
+   "purchase_date": "2026-12-08",
+   "release_date": "2021-09-30",
+   "summary": "期末試験中のどこか落ち着かない、ざわついた雰囲気の風ヶ丘高校。試験勉強をしようと学校最寄りの風ヶ丘図書館に向かった袴田柚乃は、殺人事件捜査のアドバイザーとして、警察と一緒にいる裏染天馬と出会",
+   "percent": 75.0,
+   "finished": false,
+   "last_listened": "2026-12-13"
+  },
+  "B07L3PZZWL": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-12-08"
+   ],
+   "finished_at": "2026-12-08",
+   "first_seen": "2026-12-13",
+   "asin": "B07L3PZZWL",
+   "title": "風ヶ丘五十円玉祭りの謎",
+   "subtitle": null,
+   "authors": [
+    "青崎 有吾"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [
+    {
+     "title": "裏染天馬シリーズ",
+     "sequence": "3"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 459,
+   "cover": "https://m.media-amazon.com/images/I/51h6BMtWdTL._SL500_.jpg",
+   "purchase_date": "2026-12-04",
+   "release_date": "2018-12-14",
+   "summary": "<p> 夏祭りにやって来た、裏染天馬と袴田柚乃たち風ヶ丘高の面々。たこ焼き、かき氷、水ヨーヨー、どの屋台で買い物しても、お釣りが五十円玉ばかりだったのはなぜ？ </p>",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-12-08"
+  },
+  "B07L3Q5JF4": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-12-04"
+   ],
+   "finished_at": "2026-12-04",
+   "first_seen": "2026-12-13",
+   "asin": "B07L3Q5JF4",
+   "title": "水族館の殺人",
+   "subtitle": null,
+   "authors": [
+    "青崎 有吾"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [
+    {
+     "title": "裏染天馬シリーズ",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 696,
+   "cover": "https://m.media-amazon.com/images/I/516OHDCSQKL._SL500_.jpg",
+   "purchase_date": "2026-11-26",
+   "release_date": "2018-12-14",
+   "summary": "<p> 夏休みも中盤に突入し、向坂香織たち風ヶ丘高校新聞部の面々は、「風ヶ丘タイムズ」の取材で市内の穴場水族館である、丸美水族館に繰り出した。 </p>",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-12-04"
+  },
+  "B01M06GWC4": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-11-26"
+   ],
+   "finished_at": "2026-11-26",
+   "first_seen": "2026-12-13",
+   "asin": "B01M06GWC4",
+   "title": "体育館の殺人",
+   "subtitle": null,
+   "authors": [
+    "青崎 有吾"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [
+    {
+     "title": "裏染天馬シリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 614,
+   "cover": "https://m.media-amazon.com/images/I/61atV9-YVbL._SL500_.jpg",
+   "purchase_date": "2026-11-20",
+   "release_date": "2016-09-30",
+   "summary": "風ヶ丘高校の旧体育館で、放課後、放送部の少年が刺殺された。外は激しい雨で、密室状態の体育館にいた唯一の人物、女子卓球部部長の犯行だと警察は決めてかかる。卓球部員・柚乃は、部長を救うために、学内一の天才と呼ばれている裏染天馬に真相の解明を頼んだ。アニメオタクの駄目人間に──。“平成のエラリー・クイーン”が、論理に磨きをかけて読者に挑戦！　第22回鮎川哲也賞受賞作。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-11-26"
+  },
+  "B0DCFWJ2BH": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-11-20"
+   ],
+   "finished_at": "2026-11-20",
+   "first_seen": "2026-12-13",
+   "asin": "B0DCFWJ2BH",
+   "title": "地雷グリコ",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "青崎 有吾"
+   ],
+   "narrators": [
+    "乃依 実咲"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 683,
+   "cover": "https://m.media-amazon.com/images/I/51FAJgKnN9L._SL500_.jpg",
+   "purchase_date": "2026-11-14",
+   "release_date": "2024-12-27",
+   "summary": "射守矢真兎(いもりや・まと)。女子高生。勝負事に、やたらと強い。平穏を望む彼女が日常の中で巻き込まれる、風変わりなゲームの数々。罠の位置を読み合いながら階段を上ったり(「地雷グリコ」)、百人一首の絵札を用いた神経衰弱に挑んだり(「坊主衰弱」)。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-11-20"
+  },
+  "B0GSQLZL28": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-11-05"
+   ],
+   "finished_at": "2026-11-05",
+   "first_seen": "2026-12-13",
+   "asin": "B0GSQLZL28",
+   "title": "凍結事案捜査班 時の氷解",
+   "subtitle": "文藝春秋",
+   "authors": [
+    "麻見 和史"
+   ],
+   "narrators": [
+    "岡井 カツノリ"
+   ],
+   "series": [
+    {
+     "title": "凍結事案捜査班",
+     "sequence": "3"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 563,
+   "cover": "https://m.media-amazon.com/images/I/51B4dacUHkL._SL500_.jpg",
+   "purchase_date": "2026-10-31",
+   "release_date": "2026-07-03",
+   "summary": "歪んだ欲望に翻弄された“人形”たち三鷹市で発見された親子の遺体。息子は階段からの転落死とみられたが、父親の遺体は業務用冷凍ショーケースの中から発見された。警視庁捜査一課の刑事・藤木が所属する「凍結班」にも捜査協力の依頼が来る。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-11-05"
+  },
+  "B0GSQPNXXD": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-10-31"
+   ],
+   "finished_at": "2026-10-31",
+   "first_seen": "2026-12-13",
+   "asin": "B0GSQPNXXD",
+   "title": "凍結事案捜査班 時の残像",
+   "subtitle": "文藝春秋",
+   "authors": [
+    "麻見 和史"
+   ],
+   "narrators": [
+    "岡井 カツノリ"
+   ],
+   "series": [
+    {
+     "title": "凍結事案捜査班",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 597,
+   "cover": "https://m.media-amazon.com/images/I/51JT-ibys5L._SL500_.jpg",
+   "purchase_date": "2026-10-26",
+   "release_date": "2026-06-30",
+   "summary": "遠い過去からの叫び声を聞け！警察小説で数多くの人気シリーズを生み出してきた作家・麻見和史が本作で挑むは「コールドケース（未解決事件）」。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-10-31"
+  },
+  "B0FT32HN73": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-10-16"
+   ],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0FT32HN73",
+   "title": "さよならドビュッシー 前奏曲",
+   "subtitle": null,
+   "authors": [
+    "中山 七里"
+   ],
+   "narrators": [
+    "呉羽 藍依"
+   ],
+   "series": [
+    {
+     "title": "岬洋介シリーズ",
+     "sequence": ""
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 676,
+   "cover": "https://m.media-amazon.com/images/I/513KKUtbe7L._SL500_.jpg",
+   "purchase_date": "2026-10-15",
+   "release_date": "2026-04-24",
+   "summary": "車椅子の玄太郎おじいちゃん＆介護者・みち子さんコンビが大暴れ！玄太郎は下半身が不自由で「要介護」認定を受けている老人だが、頭の回転が早く、口が達者な不動産会社の社長。ある日、彼の分譲した土地で建築中の家の中（密室状態）から死体が発見された。お上や権威が大嫌いな玄太郎は、みち子を巻き込んで犯人捜しに乗り出す！",
+   "percent": 3.0,
+   "finished": false,
+   "last_listened": "2026-10-16"
+  },
+  "B0CJC4L9YB": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-10-17"
+   ],
+   "finished_at": "2026-10-17",
+   "first_seen": "2026-12-13",
+   "asin": "B0CJC4L9YB",
+   "title": "誰かが私を殺した",
+   "subtitle": null,
+   "authors": [
+    "東野 圭吾"
+   ],
+   "narrators": [
+    "寺島 しのぶ",
+    "松坂 桃李",
+    "逢田 梨香子",
+    "高橋 克典",
+    "新藤 みなみ",
+    "勝 杏里",
+    "さとう あい",
+    "稲葉 実",
+    "四宮 豪",
+    "柿田 よしくに",
+    "谷口 誠太郎",
+    "荻野 晴朗",
+    "坂本 くんぺい"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 167,
+   "cover": "https://m.media-amazon.com/images/I/51e81IXKcWL._SL500_.jpg",
+   "purchase_date": "2026-10-11",
+   "release_date": "2024-07-24",
+   "summary": "<p>加賀恭一郎の新シリーズ、まずは耳から。 東野圭吾、初のオーディブル作品は完全オリジナル。 新たな加賀のバディも現れ、累計1400万部を突破したシリーズは新たなステージへ！</p>",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-10-17"
+  },
+  "B0CTKKVN8X": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-11-15"
+   ],
+   "finished_at": "2026-11-15",
+   "first_seen": "2026-12-13",
+   "asin": "B0CTKKVN8X",
+   "title": "傲慢と善良",
+   "subtitle": null,
+   "authors": [
+    "辻村 深月"
+   ],
+   "narrators": [
+    "雨宮 天",
+    "松岡 禎丞"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 879,
+   "cover": "https://m.media-amazon.com/images/I/51rcqqA+QKL._SL500_.jpg",
+   "purchase_date": "2026-10-11",
+   "release_date": "2024-12-27",
+   "summary": "婚約者・坂庭真実が姿を消した。その居場所を探すため、西澤架は、彼女の「過去」と向き合うことになる。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-11-15"
+  },
+  "B0G57ZLMK9": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-10-09"
+   ],
+   "finished_at": "2026-10-09",
+   "first_seen": "2026-12-13",
+   "asin": "B0G57ZLMK9",
+   "title": "剣持麗子のワンナイト推理",
+   "subtitle": null,
+   "authors": [
+    "新川 帆立"
+   ],
+   "narrators": [
+    "黒羽 咲希"
+   ],
+   "series": [
+    {
+     "title": "元彼の遺言状シリーズ",
+     "sequence": "3"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 477,
+   "cover": "https://m.media-amazon.com/images/I/41HFhv5cdbL._SL500_.jpg",
+   "purchase_date": "2026-10-06",
+   "release_date": "2026-07-03",
+   "summary": "シリーズ累計100万部突破『このミステリーがすごい！』大賞受賞作＆連続ドラマ化『元彼の遺言状』のヒロイン再び法律相談から殺人事件まで――弁護士・剣持麗子は今夜も徹夜で街の事件の謎を解く！（あらすじ）亡くなった町弁のクライアントを引き継ぐことになってしまった剣持麗子。都内の大手法律事務所で忙しく働くかたわら、業務の合間に",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-10-09"
+  },
+  "B0FT3187WW": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-10-15"
+   ],
+   "finished_at": "2026-10-15",
+   "first_seen": "2026-12-13",
+   "asin": "B0FT3187WW",
+   "title": "さよならドビュッシー",
+   "subtitle": "『このミステリーがすごい！』大賞シリーズ",
+   "authors": [
+    "中山 七里"
+   ],
+   "narrators": [
+    "呉羽 藍依"
+   ],
+   "series": [
+    {
+     "title": "岬洋介シリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 771,
+   "cover": "https://m.media-amazon.com/images/I/51BDbJ338tL._SL500_.jpg",
+   "purchase_date": "2026-10-04",
+   "release_date": "2026-02-27",
+   "summary": "祖父と従姉妹とともに火事に遭い、全身大火傷の大怪我を負いながらも、ピアニストになることを誓う遥。コンクール優勝を目指して猛レッスンに励むが、不吉な出来事が次々と起こり、ついに殺人事件まで発生する……。ドビュッシーの調べも美しい、第8回『このミス』大賞・大賞受賞作。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-10-15"
+  },
+  "B0BCHX2SS5": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0BCHX2SS5",
+   "title": "ヒポクラテスの誓い",
+   "subtitle": null,
+   "authors": [
+    "中山 七里"
+   ],
+   "narrators": [
+    "石田 嘉代"
+   ],
+   "series": [
+    {
+     "title": "法医学ミステリー「ヒポクラテス」",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 582,
+   "cover": "https://m.media-amazon.com/images/I/51-d-xVL+zL._SL500_.jpg",
+   "purchase_date": "2026-10-04",
+   "release_date": "2023-01-13",
+   "summary": "栂野真琴は浦和医大の研修医。単位不足のため、法医学教室に入ることになった。真琴を出迎えたのは法医学の権威・光崎藤次郎教授と「死体好き」な外国人准教授キャシー。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0G583HTX7": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-10-06"
+   ],
+   "finished_at": "2026-10-06",
+   "first_seen": "2026-12-13",
+   "asin": "B0G583HTX7",
+   "title": "倒産続きの彼女",
+   "subtitle": null,
+   "authors": [
+    "新川 帆立"
+   ],
+   "narrators": [
+    "黒羽 咲希"
+   ],
+   "series": [
+    {
+     "title": "元彼の遺言状シリーズ",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 603,
+   "cover": "https://m.media-amazon.com/images/I/41W9yL4glSL._SL500_.jpg",
+   "purchase_date": "2026-10-03",
+   "release_date": "2026-06-12",
+   "summary": "シリーズ累計100万部突破！『このミステリーがすごい』大賞受賞作＆連ドラ化『元彼の遺言状』続編彼女が転職するたび、企業は必ず倒産する！？「まさに新しい書き手の登場と言えるだろう」――篠田節子（作家）※本書は、2021年刊行の単行本を文庫化したものです。（あらすじ）倒産の危機に瀕する老舗のアパレル会社・ゴーラム商会を救うため、<",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-10-06"
+  },
+  "B0GS8TFNMD": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-09-29"
+   ],
+   "finished_at": "2026-09-29",
+   "first_seen": "2026-12-13",
+   "asin": "B0GS8TFNMD",
+   "title": "アナヅラさま",
+   "subtitle": "『このミステリーがすごい！』大賞シリーズ",
+   "authors": [
+    "四島 祐之介"
+   ],
+   "narrators": [
+    "新山 祥子"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 640,
+   "cover": "https://m.media-amazon.com/images/I/51qOKsxboLL._SL500_.jpg",
+   "purchase_date": "2026-09-26",
+   "release_date": "2026-08-07",
+   "summary": "第24回『このミステリーがすごい！』大賞・文庫グランプリ受賞作！都市伝説×どんでん返し！顔にぽっかり穴のあいたバケモノが人を攫って、穴の中に吞み込んでしまう。バケモノの名は「アナヅラさま」。――ある地方都市で女性が相次いで行方不明になるなか、そんな噂が囁かれるようになった。",
+   "percent": 98.0,
+   "finished": true,
+   "last_listened": "2026-09-29"
+  },
+  "B0H25QSH8T": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0H25QSH8T",
+   "title": "退職クロスロード",
+   "subtitle": null,
+   "authors": [
+    "安藤 祐介"
+   ],
+   "narrators": [
+    "浅木 俊之"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 554,
+   "cover": "https://m.media-amazon.com/images/I/51l561vRABL._SL500_.jpg",
+   "purchase_date": "2026-09-26",
+   "release_date": "2026-08-07",
+   "summary": "人生の\"大晦日\"に奇跡が起きる!? 定年退職の日に炙り出される、衝撃の過去の真実とは…… 年度末の3月31日、総合メーカー・万屋カンザキ本社ビル。清掃員の守田守は、早朝から退職や異動でごった返す社内を掃き清める作業に追われていた。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0B8C34MZ2": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-09-13"
+   ],
+   "finished_at": "2026-09-13",
+   "first_seen": "2026-12-13",
+   "asin": "B0B8C34MZ2",
+   "title": "ハヤブサ消防団",
+   "subtitle": null,
+   "authors": [
+    "池井戸 潤"
+   ],
+   "narrators": [
+    "杉山 怜央"
+   ],
+   "series": [
+    {
+     "title": "ハヤブサ消防団",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 951,
+   "cover": "https://m.media-amazon.com/images/I/51CnDFjWLHL._SL500_.jpg",
+   "purchase_date": "2026-09-06",
+   "release_date": "2022-09-05",
+   "summary": "東京から父の郷里・ハヤブサ地区に移住した売れない作家の三馬太郎。田舎暮らしを楽しむはずが、地元の消防団入りした彼を待ち受けていたのは連続放火事件だった。",
+   "percent": 98.0,
+   "finished": true,
+   "last_listened": "2026-09-13"
+  },
+  "B0DL5NJJQ3": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-09-05"
+   ],
+   "finished_at": "2026-09-05",
+   "first_seen": "2026-12-13",
+   "asin": "B0DL5NJJQ3",
+   "title": "偽神の審判　警視庁公安分析班",
+   "subtitle": "講談社文庫",
+   "authors": [
+    "麻見 和史"
+   ],
+   "narrators": [
+    "大島 昭彦"
+   ],
+   "series": [
+    {
+     "title": "警視庁公安分析班",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 665,
+   "cover": "https://m.media-amazon.com/images/I/51qg6DARlRL._SL500_.jpg",
+   "purchase_date": "2026-09-01",
+   "release_date": "2025-02-28",
+   "summary": "★★★2022年2月スタート！　WOWOW「連続ドラマW」原作！！★★★現場に残された矛盾こそが、「真実」を手にするためのヒントだ！",
+   "percent": 98.0,
+   "finished": true,
+   "last_listened": "2026-09-05"
+  },
+  "B0GWGVDD7Y": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-10-22"
+   ],
+   "finished_at": "2026-10-22",
+   "first_seen": "2026-12-13",
+   "asin": "B0GWGVDD7Y",
+   "title": "[第1弾] 警視庁文書捜査官",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "麻見 和史"
+   ],
+   "narrators": [
+    "笹本 菜津枝"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "文芸小説"
+   ],
+   "length_min": 603,
+   "cover": "https://m.media-amazon.com/images/I/51wXeP7+N5L._SL500_.jpg",
+   "purchase_date": "2026-08-23",
+   "release_date": "2026-08-07",
+   "summary": "警視庁捜査第一課文書解読班──文章心理学を学び、文書の内容から記述者の生まれや性格などを推理する技術が認められて抜擢された鳴海理沙警部補が、右手首が切断された不可解な殺人事件に挑む。",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2026-10-22"
+  },
+  "B0GZ36ZYN2": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0GZ36ZYN2",
+   "title": "月光のスティグマ",
+   "subtitle": null,
+   "authors": [
+    "中山 七里"
+   ],
+   "narrators": [
+    "中村 友紀"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス",
+    "犯罪スリラー"
+   ],
+   "length_min": 573,
+   "cover": "https://m.media-amazon.com/images/I/41SpBVaC95L._SL500_.jpg",
+   "purchase_date": "2026-08-12",
+   "release_date": "2026-05-29",
+   "summary": "現れたのは、一生守ると誓った人か、兄殺しの犯人か。激愛サバイバル・サスペンス！ 幼馴染の美人双子、優衣（ゆい）と麻衣（まい）。僕達は三人で一つだった。あの夜、どちらかが兄を殺すまでは――。十五年後、特捜検事となった淳平は優衣と再会を果たすが、蠱惑（こわく）的な政治家秘書へと羽化した彼女は幾多の疑惑に塗（まみ）れていた。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0GS8Y3T9P": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0GS8Y3T9P",
+   "title": "警視庁捜査二課・郷間彩香 特命指揮官",
+   "subtitle": "『このミステリーがすごい！』大賞シリーズ",
+   "authors": [
+    "梶永 正史"
+   ],
+   "narrators": [
+    "池 ちさ子"
+   ],
+   "series": [
+    {
+     "title": "警視庁捜査二課・郷間彩香",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 656,
+   "cover": "https://m.media-amazon.com/images/I/51XzWOYfYzL._SL500_.jpg",
+   "purchase_date": "2026-08-10",
+   "release_date": "2026-07-10",
+   "summary": "警視庁捜査二課主任代理、郷間彩香（ごうま あやか）。三十二歳、独身、彼氏なし。贈収賄や詐欺などの知能犯罪を追う彩香は、数字に手掛かりを求めて電卓ばかり叩いているため“電卓女”と呼ばれている。そんな彩香に刑事部長から特命が下った。渋谷で発生した銀行立てこもり事件の指揮をとれというのだ。犯人が現場の指揮と交渉役を彩香に任命するよう名指ししたという。彩香は困惑しながら臨場するが……。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0G88KCHB1": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-08-27"
+   ],
+   "finished_at": "2026-08-27",
+   "first_seen": "2026-12-13",
+   "asin": "B0G88KCHB1",
+   "title": "[12巻] 准教授・高槻彰良の推察12 破られた約束",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "12"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 440,
+   "cover": "https://m.media-amazon.com/images/I/51Yon94EP5L._SL500_.jpg",
+   "purchase_date": "2026-08-10",
+   "release_date": "2026-05-29",
+   "summary": "旅先の鞍馬で、高槻は祖父の急逝を聞く。東京に戻り、叔父の渉と尚哉と葬儀に向かうが、式場の外で再会したのは、没交渉となっていた祖母だった。後日祖母を訪ねた高槻は、かつて真夜中に祖父を訪ねてきた『友』の存在を知る。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-08-27"
+  },
+  "B09RFM82NF": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B09RFM82NF",
+   "title": "満願",
+   "subtitle": null,
+   "authors": [
+    "米澤 穂信"
+   ],
+   "narrators": [
+    "星 祐樹",
+    "ささき のぞみ"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 632,
+   "cover": "https://m.media-amazon.com/images/I/51pB1wBeLbL._SL500_.jpg",
+   "purchase_date": "2026-08-09",
+   "release_date": "2023-03-03",
+   "summary": "主なミステリーランキングで3冠を制覇し、幅広い読者を驚嘆させた短篇集の金字塔。「もういいんです」人を殺めた女は控訴を取り下げ、静かに刑に服したが……。鮮やかな幕切れに真の動機",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0DL5QBVRZ": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-09-01"
+   ],
+   "finished_at": "2026-09-01",
+   "first_seen": "2026-12-13",
+   "asin": "B0DL5QBVRZ",
+   "title": "邪神の天秤　警視庁公安分析班",
+   "subtitle": "講談社文庫",
+   "authors": [
+    "麻見 和史"
+   ],
+   "narrators": [
+    "大島 昭彦"
+   ],
+   "series": [
+    {
+     "title": "警視庁公安分析班",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 546,
+   "cover": "https://m.media-amazon.com/images/I/51Ob8WknGTL._SL500_.jpg",
+   "purchase_date": "2026-07-30",
+   "release_date": "2025-02-28",
+   "summary": "★★★WOWOW「連続ドラマW」にて2022年2月、ドラマ放映スタート！！★★★内臓が取り出された惨殺遺体。心臓と羽根が載せられた天秤が意味するものは――？現場に残された矛盾をヒントに、猟奇犯の正体を追え！",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-09-01"
+  },
+  "B0CK4BZSH4": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-10-26"
+   ],
+   "finished_at": "2026-10-26",
+   "first_seen": "2026-12-13",
+   "asin": "B0CK4BZSH4",
+   "title": "凍結事案捜査班 時の呪縛",
+   "subtitle": null,
+   "authors": [
+    "麻見 和史"
+   ],
+   "narrators": [
+    "岡井 カツノリ"
+   ],
+   "series": [
+    {
+     "title": "凍結事案捜査班",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 630,
+   "cover": "https://m.media-amazon.com/images/I/51Ox2qSSyLL._SL500_.jpg",
+   "purchase_date": "2026-07-30",
+   "release_date": "2024-02-02",
+   "summary": "悲しみが共鳴した時、真実の扉が開く。警察小説界注目の実力派作家・麻見和史氏が文春文庫初登場です！主人公の藤木は50代の男性刑事。",
+   "percent": 96.0,
+   "finished": true,
+   "last_listened": "2026-10-26"
+  },
+  "B08KDHYQ45": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-08-04"
+   ],
+   "finished_at": "2026-10-17",
+   "first_seen": "2026-12-13",
+   "asin": "B08KDHYQ45",
+   "title": "夢をかなえるゾウ",
+   "subtitle": null,
+   "authors": [
+    "水野 敬也"
+   ],
+   "narrators": [
+    "岩崎 了"
+   ],
+   "series": [
+    {
+     "title": "夢をかなえるゾウ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 537,
+   "cover": "https://m.media-amazon.com/images/I/51hSDa2pFzL._SL500_.jpg",
+   "purchase_date": "2026-07-30",
+   "release_date": "2020-12-11",
+   "summary": "ダメダメな僕のもとに突然現れたゾウの神様“ガネーシャ”。 なぜか関西弁で話し、甘いものが大好きな大食漢。",
+   "percent": 96.0,
+   "finished": true,
+   "last_listened": "2026-08-04"
+  },
+  "B0C8X7MH9T": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0C8X7MH9T",
+   "title": "ヨモツイクサ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "小橋 達也"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 862,
+   "cover": "https://m.media-amazon.com/images/I/51Ld5V1-zdL._SL500_.jpg",
+   "purchase_date": "2026-06-20",
+   "release_date": "2023-10-13",
+   "summary": "「黄泉の森には絶対に入ってはならない」人なのか、ヒグマなのか、禁域の森には未知なる生物がいる。究極の遺伝子を持ち、生命を喰い尽くすその名は――ヨモツイクサ。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0FTTL7HF3": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0FTTL7HF3",
+   "title": "殺意の輪郭　猟奇殺人捜査ファイル",
+   "subtitle": null,
+   "authors": [
+    "麻見 和史"
+   ],
+   "narrators": [
+    "岡井 カツノリ"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "文芸小説"
+   ],
+   "length_min": 532,
+   "cover": "https://m.media-amazon.com/images/I/51vKVEITvyL._SL500_.jpg",
+   "purchase_date": "2026-06-13",
+   "release_date": "2025-10-17",
+   "summary": "被害者の死因は、土中での溺死……。思いも寄らぬ方法で人を殺めた犯人は、猟奇的な手段を用いて立て続けに犯行を重ねていく。刑事課の尾崎は、美貌の広瀬とバディを組んで捜査に臨むが、彼女の行動に不審を抱きはじめ……。新シリーズ始動！",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0DGPL7F4N": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0DGPL7F4N",
+   "title": "新装版　ブラックペアン１９８８",
+   "subtitle": "講談社文庫",
+   "authors": [
+    "海堂 尊"
+   ],
+   "narrators": [
+    "岡井 カツノリ"
+   ],
+   "series": [
+    {
+     "title": "ブラックペアンシリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 528,
+   "cover": "https://m.media-amazon.com/images/I/41YHGki1jdL._SL500_.jpg",
+   "purchase_date": "2026-05-30",
+   "release_date": "2025-01-10",
+   "summary": "１９８８年、世はバブル景気の頂点。「神の手」を持つ佐伯教授が君臨する東城大学外科教室に、帝華大の「ビッグマウス」高階講師が、手術の新兵器「スナイプ」を手みやげに送り込まれてきた。高階と真っ向から対立する「オペ室の悪魔」渡海。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0GXHX88JP": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-10-22"
+   ],
+   "finished_at": "2026-10-22",
+   "first_seen": "2026-12-13",
+   "asin": "B0GXHX88JP",
+   "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
+   "subtitle": "(小学館)",
+   "authors": [
+    "井上 真偽"
+   ],
+   "narrators": [
+    "健太 新倉",
+    "由野・ロビン"
+   ],
+   "series": [
+    {
+     "title": "ぎんなみ商店街の事件簿",
+     "sequence": "白雪姫と五枚の絵"
+    },
+    {
+     "title": "From GOAT Vol.3",
+     "sequence": ""
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 618,
+   "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
+   "purchase_date": "2026-05-30",
+   "release_date": "2026-04-24",
+   "summary": "緻密で鮮烈なマルチ・アートミステリー！かつて「ぎんなみ商店街の白雪姫」と呼ばれた八百谷雪子は、現在認知症を患い入院中。商店街の人気焼き鳥店「串真佐」三姉妹の次女・都久音は宝石店店主の神山と見舞いに行くことに。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-10-22"
+  },
+  "B0G5834Q3H": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0G5834Q3H",
+   "title": "復讐は芸術的に",
+   "subtitle": null,
+   "authors": [
+    "三日市 零"
+   ],
+   "narrators": [
+    "川中 彩加"
+   ],
+   "series": [
+    {
+     "title": "合法復讐屋シリーズ",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 500,
+   "cover": "https://m.media-amazon.com/images/I/51SmVhbd07L._SL500_.jpg",
+   "purchase_date": "2026-05-30",
+   "release_date": "2026-05-22",
+   "summary": "コミカライズも決定した人気作『復讐は合法的に』シリーズ続刊！美貌の合法復讐屋・エリスは様々な依頼を受ける。逆恨みで嫌がらせを繰り返すYouTuberはどのような報復を受ける？死亡事件を起こしたブラック企業への反撃の手段とは？ある犬の身に起きた虐待事件。犯人の正体と罪の所在は？そして最後に予想外の事件が起きる。エリスが復讐を果た",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0FW5RTKK8": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0FW5RTKK8",
+   "title": "55歳からのハローライフ",
+   "subtitle": "(幻冬舎文庫)",
+   "authors": [
+    "村上 龍"
+   ],
+   "narrators": [
+    "原田 美枝子"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "文芸小説"
+   ],
+   "length_min": 702,
+   "cover": "https://m.media-amazon.com/images/I/51xZWPpgdML._SL500_.jpg",
+   "purchase_date": "2026-05-16",
+   "release_date": "2026-04-24",
+   "summary": "晴れて夫と離婚したものの、経済的困難から結婚相談所で男たちに出会う中米志津子。早期退職に応じてキャンピングカーで妻と旅する計画を拒絶される富裕太郎……。みんな溜め息をつきながら生きている。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0G5827SDK": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0G5827SDK",
+   "title": "新装版 ナイチンゲールの沈黙",
+   "subtitle": null,
+   "authors": [
+    "海堂 尊"
+   ],
+   "narrators": [
+    "吉岡 翔悟"
+   ],
+   "series": [
+    {
+     "title": "バチスタシリーズ",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 958,
+   "cover": "https://m.media-amazon.com/images/I/51G+OeJ7d8L._SL500_.jpg",
+   "purchase_date": "2026-05-11",
+   "release_date": "2026-06-26",
+   "summary": "<p>小児科病棟を舞台に、緊急入院してきた伝説の歌姫と、心優しき看護師が巻き起こす新感覚ミステリー。小児科病棟に勤務する浜田小夜の担当は、眼の癌=網膜芽腫の子供たち。看護師長・猫田の差配で、不定愁訴外来の田口公平は彼らのメンタルサポートをすることになった。だが同じ頃、患児の父親が殺され、小夜は警察に嫌疑をかけられてしまう。</p>",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B09Z2K1CB7": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B09Z2K1CB7",
+   "title": "アドラー心理学を実生活に取り入れてみた",
+   "subtitle": null,
+   "authors": [
+    "小泉 健一"
+   ],
+   "narrators": [
+    "飛立 未鳥"
+   ],
+   "series": [],
+   "genres": [
+    "教育・学習",
+    "教育"
+   ],
+   "length_min": 128,
+   "cover": "https://m.media-amazon.com/images/I/51uVWJabnAL._SL500_.jpg",
+   "purchase_date": "2026-05-10",
+   "release_date": "2022-05-18",
+   "summary": "「勇気の心理学」「ポジティブになれる」と人気のアドラー心理学。本書は、アドラー心理学についての解説本ですが、他の入門書のように解説でとどまらず、もっと身近に感じてもらえるようにアドラ",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0G57Z8VKB": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-05-11"
+   ],
+   "finished_at": "2026-05-11",
+   "first_seen": "2026-12-13",
+   "asin": "B0G57Z8VKB",
+   "title": "新装版 チーム・バチスタの栄光",
+   "subtitle": "『このミステリーがすごい！』大賞シリーズ",
+   "authors": [
+    "海堂 尊"
+   ],
+   "narrators": [
+    "吉岡 翔悟"
+   ],
+   "series": [
+    {
+     "title": "バチスタシリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 818,
+   "cover": "https://m.media-amazon.com/images/I/419YzOrLRhL._SL500_.jpg",
+   "purchase_date": "2026-05-09",
+   "release_date": "2026-05-08",
+   "summary": "第４回『このミステリーがすごい！』大賞受賞作にして、人気シリーズの原点！　心臓移植の代替手術“バチスタ”手術専門の天才外科チームで原因不明の連続術中死が発生。不定愁訴外来の田口医師は、病院長に命じられて内部調査を始めた。そこへ厚生労働省の変人役人・白鳥圭輔がやってきて……。『このミステリーがすごい!』大賞を受賞したのち「SUGOI JAPAN Award 2015」の国民投票で、過去10年間のエン",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-05-11"
+  },
+  "B0GY71ZRFN": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-09-22"
+   ],
+   "finished_at": "2026-09-22",
+   "first_seen": "2026-12-13",
+   "asin": "B0GY71ZRFN",
+   "title": "君のクイズ",
+   "subtitle": null,
+   "authors": [
+    "小川 哲"
+   ],
+   "narrators": [
+    "斉藤 壮馬"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "文芸小説"
+   ],
+   "length_min": 330,
+   "cover": "https://m.media-amazon.com/images/I/41qPQcxyYyL._SL500_.jpg",
+   "purchase_date": "2026-05-09",
+   "release_date": "2026-08-14",
+   "summary": "面白すぎる!!　驚くべき謎を解くミステリーとしても最高だし、こんなに興奮する小説に出会ったのも久しぶり。頼まれてもいないのに「推薦コメントを書かせて！」とお願いしてしまいました。小川哲さん、ほんとすごいな。",
+   "percent": 100.0,
+   "finished": true,
+   "last_listened": "2026-09-22"
+  },
+  "B0FL25Y7BL": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-05-14"
+   ],
+   "finished_at": "2026-05-14",
+   "first_seen": "2026-12-13",
+   "asin": "B0FL25Y7BL",
+   "title": "謎の香りはパン屋から",
+   "subtitle": "『このミステリーがすごい！』大賞シリーズ",
+   "authors": [
+    "土屋 うさぎ"
+   ],
+   "narrators": [
+    "川中 彩加"
+   ],
+   "series": [
+    {
+     "title": "謎の香りはパン屋から",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 397,
+   "cover": "https://m.media-amazon.com/images/I/51gkSTdmXCL._SL500_.jpg",
+   "purchase_date": "2026-05-05",
+   "release_date": "2025-11-14",
+   "summary": "<p>2025年 第23回『このミステリーがすごい！』大賞受賞作</p>",
+   "percent": 100.0,
+   "finished": true,
+   "last_listened": "2026-05-14"
+  },
+  "B0G57T8QBZ": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-05-24"
+   ],
+   "finished_at": "2026-05-30",
+   "first_seen": "2026-12-13",
+   "asin": "B0G57T8QBZ",
+   "title": "復讐は合法的に",
+   "subtitle": "『このミステリーがすごい！』大賞シリーズ",
+   "authors": [
+    "三日市 零"
+   ],
+   "narrators": [
+    "川中 彩加"
+   ],
+   "series": [
+    {
+     "title": "合法復讐屋シリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 455,
+   "cover": "https://m.media-amazon.com/images/I/515XqwdyTtL._SL500_.jpg",
+   "purchase_date": "2026-05-03",
+   "release_date": "2026-04-03",
+   "summary": "第21回『このミステリーがすごい！』大賞・隠し玉六年付き合った彼氏に手酷く裏切られたＯＬ・麻友が出会ったのは「合法復讐屋」エリス。弁護士資格と法律知識を活かして麻友の復讐を代行したエリスは、その後も様々な依頼をこなす。妄想じみた依頼から辿りつく、殺人事件の意外な真相とは。法律の通じない権力をもつ相手に、エリスはどう立ち向かうのか。そして最後のターゲットはエリ",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2026-05-24"
+  },
+  "B0G5829DPD": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-10-03"
+   ],
+   "finished_at": "2026-10-03",
+   "first_seen": "2026-12-13",
+   "asin": "B0G5829DPD",
+   "title": "元彼の遺言状",
+   "subtitle": "『このミステリーがすごい！』大賞シリーズ",
+   "authors": [
+    "新川 帆立"
+   ],
+   "narrators": [
+    "黒羽 咲希"
+   ],
+   "series": [
+    {
+     "title": "元彼の遺言状シリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 563,
+   "cover": "https://m.media-amazon.com/images/I/41tGOgxlOhL._SL500_.jpg",
+   "purchase_date": "2026-05-03",
+   "release_date": "2026-05-01",
+   "summary": "第19回『このミステリーがすごい! 』大賞 大賞受賞作「僕の全財産は、僕を殺した犯人に譲る」――奇妙な遺言状をめぐる遺産相続ミステリー!シリーズ累計48万部突破!テレビ・新聞・雑誌・WEBニュースほか各メディアで話題(あらすじ)「僕の全財産は、僕を殺した犯人に譲る」。元彼の森川栄治が残した奇妙な遺言状に導かれ、弁護士の剣持麗子は「犯人選考会」",
+   "percent": 95.0,
+   "finished": true,
+   "last_listened": "2026-10-03"
+  },
+  "B0G6LQ5DBX": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-05-08"
+   ],
+   "finished_at": "2026-05-08",
+   "first_seen": "2026-12-13",
+   "asin": "B0G6LQ5DBX",
+   "title": "恋愛中毒",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "山本 文緒"
+   ],
+   "narrators": [
+    "吉田 麻実"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "文芸小説"
+   ],
+   "length_min": 798,
+   "cover": "https://m.media-amazon.com/images/I/41nhjSrbAzL._SL500_.jpg",
+   "purchase_date": "2026-05-03",
+   "release_date": "2026-05-01",
+   "summary": "ーーどうか、どうか、私。これから先の人生、他人を愛しすぎないように。他人を愛するぐらいなら、自分自身を愛するように。水無月の堅く閉ざされた心に、強引に踏み込んできた小説家の創路。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-05-08"
+  },
+  "B0GR98VDZ8": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-05-04"
+   ],
+   "finished_at": "2026-05-04",
+   "first_seen": "2026-12-13",
+   "asin": "B0GR98VDZ8",
+   "title": "変な地図",
+   "subtitle": null,
+   "authors": [
+    "雨穴"
+   ],
+   "narrators": [
+    "佐東 充"
+   ],
+   "series": [
+    {
+     "title": "変な　シリーズ",
+     "sequence": "変な地図"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 535,
+   "cover": "https://m.media-amazon.com/images/I/51KCA7AkyxL._SL500_.jpg",
+   "purchase_date": "2026-05-03",
+   "release_date": "2026-04-30",
+   "summary": "主人公はあの栗原さん！！『変な家』『変な絵』に続く、雨穴「変な」シリーズの集大成！2015年、大学生の栗原は、意外な事実を知る。彼の祖母が、正体不明の古地図を握りしめて、不審死を遂げたという。その古地図には、７体の妖怪が描かれていた。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-05-04"
+  },
+  "B07QV2QSHH": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B07QV2QSHH",
+   "title": "[第1弾] 氷菓",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "米澤 穂信"
+   ],
+   "narrators": [
+    "土師 亜文"
+   ],
+   "series": [
+    {
+     "title": "「古典部」シリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 321,
+   "cover": "https://m.media-amazon.com/images/I/51KeAFE7NEL._SL500_.jpg",
+   "purchase_date": "2026-05-02",
+   "release_date": "2019-04-26",
+   "summary": "何事にも積極的に関わらないことをモットーとする奉太郎は、高校入学と同時に、姉の命令で古典部に入部させられる。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B09HBXV4ZP": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B09HBXV4ZP",
+   "title": "廃遊園地の殺人",
+   "subtitle": null,
+   "authors": [
+    "斜線堂 有紀"
+   ],
+   "narrators": [
+    "古寺 洋子"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 675,
+   "cover": "https://m.media-amazon.com/images/I/510ua7e4YNL._SL500_.jpg",
+   "purchase_date": "2026-04-26",
+   "release_date": "2021-11-26",
+   "summary": "失われた夢の国へようこそ。この推理、未体験ゾーン。『楽園とは探偵の不在なり』(早川書房)で2020年ミステリランキング続々ランクイン！ 新世代の旗手が紡ぐ今年度の大本命！待望の本格ミステリ長編！",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B083NCYLFR": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-05-26"
+   ],
+   "finished_at": "2026-05-26",
+   "first_seen": "2026-12-13",
+   "asin": "B083NCYLFR",
+   "title": "石の繭　警視庁殺人分析班",
+   "subtitle": "(講談社文庫)",
+   "authors": [
+    "麻見 和史"
+   ],
+   "narrators": [
+    "大森 ゆき"
+   ],
+   "series": [
+    {
+     "title": "警視庁殺人分析班",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 655,
+   "cover": "https://m.media-amazon.com/images/I/51x4LDnDCkL._SL500_.jpg",
+   "purchase_date": "2026-04-26",
+   "release_date": "2020-01-17",
+   "summary": "モルタルで石像のごとく固められた変死体が発見された。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-05-26"
+  },
+  "B0DP4LZZGP": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0DP4LZZGP",
+   "title": "[第1弾] 切り裂きジャックの告白 刑事犬養隼人",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "中山 七里"
+   ],
+   "narrators": [
+    "杉村 憲司"
+   ],
+   "series": [
+    {
+     "title": "刑事犬養隼人",
+     "sequence": "第1弾"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 660,
+   "cover": "https://m.media-amazon.com/images/I/51mjPlBxPTL._SL500_.jpg",
+   "purchase_date": "2026-04-25",
+   "release_date": "2024-12-13",
+   "summary": "東京都内の公園で臓器をすべてくり抜かれた若い女性の死体が発見された。やがてテレビ局に“ジャック”と名乗る犯人から声明文が送りつけられる。その直後、今度は川越で会社帰りのOLが同じ手口で殺害された。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0BWPQP9V4": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-04-28"
+   ],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0BWPQP9V4",
+   "title": "贖罪の奏鳴曲",
+   "subtitle": "(講談社文庫)",
+   "authors": [
+    "中山 七里"
+   ],
+   "narrators": [
+    "池添 朋文"
+   ],
+   "series": [
+    {
+     "title": "弁護士「御子柴礼司」シリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 748,
+   "cover": "https://m.media-amazon.com/images/I/51Z5dXQQVlL._SL500_.jpg",
+   "purchase_date": "2026-04-25",
+   "release_date": "2023-08-04",
+   "summary": "弁護士・御子柴礼司は、ある晩、記者の死体を遺棄した。死体を調べた警察は、御子柴に辿りつき事情を聴く。だが、彼には死亡推定時刻は法廷にいたという「鉄壁のアリバイ」があった――。",
+   "percent": 1.0,
+   "finished": false,
+   "last_listened": "2026-04-28"
+  },
+  "B0F7XSVW9C": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-04-25"
+   ],
+   "finished_at": "2026-04-25",
+   "first_seen": "2026-12-13",
+   "asin": "B0F7XSVW9C",
+   "title": "連続殺人鬼カエル男 完結編",
+   "subtitle": null,
+   "authors": [
+    "中山 七里"
+   ],
+   "narrators": [
+    "藤田 幹彦",
+    "前迫 愛朱佳"
+   ],
+   "series": [
+    {
+     "title": "連続殺人鬼カエル男",
+     "sequence": "3"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 485,
+   "cover": "https://m.media-amazon.com/images/I/51AV4o4aidL._SL500_.jpg",
+   "purchase_date": "2026-04-23",
+   "release_date": "2026-03-27",
+   "summary": "40万部突破の大人気シリーズ！「心神喪失者の行為は罰しない」刑法第39条vs連続殺人鬼救うべきは誰か。凄惨な殺害方法と、稚拙な犯行声明文で世間を震撼させた「カエル男連続猟奇連続殺人事件」。事件のキーマンである有働さゆりは医療刑務所から脱走し、行方知れずのままだった－－。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-04-25"
+  },
+  "B0DGPLRJYG": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-04-23"
+   ],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0DGPLRJYG",
+   "title": "ミステリー・アリーナ",
+   "subtitle": "講談社文庫",
+   "authors": [
+    "深水 黎一郎"
+   ],
+   "narrators": [
+    "小橋 達也"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 705,
+   "cover": "https://m.media-amazon.com/images/I/51Iismo0xnL._SL500_.jpg",
+   "purchase_date": "2026-04-21",
+   "release_date": "2025-01-31",
+   "summary": "連続殺人に挑むのはミステリー読みのプロたち――。１５ある解決案のどれが真相か？　嵐で孤立した館で起きた殺人事件！　国民的娯楽番組「推理闘技場(ミステリー・アリーナ)」に出演したミステリー読みのプロたちが、早い者勝ちで謎解きに挑む。",
+   "percent": 4.0,
+   "finished": false,
+   "last_listened": "2026-04-23"
+  },
+  "B0GSQJTTPL": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0GSQJTTPL",
+   "title": "君は、君だけの人生を歩め",
+   "subtitle": null,
+   "authors": [
+    "伊藤 羊一"
+   ],
+   "narrators": [
+    "服部 伴蔵門"
+   ],
+   "series": [],
+   "genres": [
+    "自己啓発・人間関係・子育て",
+    "自己啓発"
+   ],
+   "length_min": 321,
+   "cover": "https://m.media-amazon.com/images/I/51HAH1RJZ3L._SL500_.jpg",
+   "purchase_date": "2026-04-18",
+   "release_date": "2026-04-17",
+   "summary": "ベストセラー『1分で話せ』『0秒で動け』著者の最新作！君が、君だけの人生を歩むための、人生を自由に生きるためのヒント。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0GGHF1SXM": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-04-22"
+   ],
+   "finished_at": "2026-04-22",
+   "first_seen": "2026-12-13",
+   "asin": "B0GGHF1SXM",
+   "title": "時計館の殺人〈新装改訂版〉（下）",
+   "subtitle": "講談社文庫",
+   "authors": [
+    "綾辻 行人"
+   ],
+   "narrators": [
+    "吉野 貴大"
+   ],
+   "series": [
+    {
+     "title": "｢館｣シリーズ",
+     "sequence": ""
+    },
+    {
+     "title": "時計館の殺人",
+     "sequence": "下"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 530,
+   "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
+   "purchase_date": "2026-04-13",
+   "release_date": "2026-03-27",
+   "summary": "館に閉じ込められた江南（かわみなみ）たちを襲う、仮面の殺人者の恐怖。館内で惨劇が続く一方、館外では推理作家・鹿谷門実（ししやかどみ）が、時計館主人の遺した「沈黙の女神」の詩の謎を追う。悪夢の三日間の後、生き残るのは誰か？",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2026-04-22"
+  },
+  "B0GGHMGGQF": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-04-18"
+   ],
+   "finished_at": "2026-04-18",
+   "first_seen": "2026-12-13",
+   "asin": "B0GGHMGGQF",
+   "title": "時計館の殺人〈新装改訂版〉（上）",
+   "subtitle": "講談社文庫",
+   "authors": [
+    "綾辻 行人"
+   ],
+   "narrators": [
+    "吉野 貴大"
+   ],
+   "series": [
+    {
+     "title": "時計館の殺人",
+     "sequence": "上"
+    },
+    {
+     "title": "｢館｣シリーズ",
+     "sequence": ""
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 479,
+   "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg",
+   "purchase_date": "2026-04-13",
+   "release_date": "2026-03-27",
+   "summary": "鎌倉の外れに建つ謎の館、時計館。角島（つのじま）・十角館の惨劇を知る江南孝明（かわみなみたかあき）は、オカルト雑誌の“取材班”の一員としてこの館を訪れる。館に棲むという少女の亡霊と接触した交霊会の夜、忽然と姿を消す美貌の霊能者。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-04-18"
+  },
+  "B0GP6L52TZ": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-05-03"
+   ],
+   "finished_at": "2026-05-03",
+   "first_seen": "2026-12-13",
+   "asin": "B0GP6L52TZ",
+   "title": "イン・ザ・メガチャーチ",
+   "subtitle": null,
+   "authors": [
+    "朝井 リョウ"
+   ],
+   "narrators": [
+    "岩崎 了",
+    "大森 ゆき"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 943,
+   "cover": "https://m.media-amazon.com/images/I/51GQsAIjFgL._SL500_.jpg",
+   "purchase_date": "2026-04-12",
+   "release_date": "2026-04-09",
+   "summary": "☆2026年本屋大賞ノミネート☆【第9回未来屋小説大賞】【第2回あの本、読みました？大賞】沈みゆく列島で、“界隈”は沸騰する――。あるアイドルグループの運営に参画することになった、家族と離れて暮らす男。",
+   "percent": 90.0,
+   "finished": true,
+   "last_listened": "2026-05-03"
+  },
+  "B0FL22T9WS": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0FL22T9WS",
+   "title": "どうせそろそろ死ぬんだし",
+   "subtitle": "『このミステリーがすごい！』大賞シリーズ",
+   "authors": [
+    "香坂 鮪"
+   ],
+   "narrators": [
+    "中宮 沙希"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 499,
+   "cover": "https://m.media-amazon.com/images/I/51niu9E65AL._SL500_.jpg",
+   "purchase_date": "2026-03-29",
+   "release_date": "2025-09-19",
+   "summary": "2025年第23回『このミステリーがすごい！』大賞・文庫グランプリ受賞作 余命宣告された人々が集まる山荘で起きた、ある一人の突然死。自然死か殺人か――。超新星の二度読み必至「館」ミステリー！「最初から最後までずっと罠ばかり。最大の罠は作風そのものかも」麻耶雄嵩（作家）（あらすじ）探偵業を営む七隈は、余命宣告された人々が集う交流会のゲストとして、",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0G4W9K832": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-03-29"
+   ],
+   "finished_at": "2026-03-29",
+   "first_seen": "2026-12-13",
+   "asin": "B0G4W9K832",
+   "title": "血脈のナイトメア　天久鷹央の事件カルテ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "20"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 376,
+   "cover": "https://m.media-amazon.com/images/I/51O5IaiVKoL._SL500_.jpg",
+   "purchase_date": "2026-03-28",
+   "release_date": "2026-03-20",
+   "summary": "心臓に宿ったのは「殺された記憶」なのか？心臓移植を受けた医学生・北川彰二は手術後、心当たりのない「記憶」を毎日夢にみるようになった。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-03-29"
+  },
+  "B0BKH5XL55": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-04-10"
+   ],
+   "finished_at": "2026-04-10",
+   "first_seen": "2026-12-13",
+   "asin": "B0BKH5XL55",
+   "title": "方舟",
+   "subtitle": null,
+   "authors": [
+    "夕木 春央"
+   ],
+   "narrators": [
+    "山内 璃久亜"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 675,
+   "cover": "https://m.media-amazon.com/images/I/51CwpaUL-IL._SL500_.jpg",
+   "purchase_date": "2026-03-21",
+   "release_date": "2023-02-10",
+   "summary": "９人のうち、死んでもいいのは、ーー死ぬべきなのは誰か？大学時代の友達と従兄と一緒に山奥の地下建築を訪れた柊一は、偶然出会った三人家族とともに地下建築の中で夜を越すことになった。",
+   "percent": 93.0,
+   "finished": true,
+   "last_listened": "2026-04-10"
+  },
+  "B0DKCJQ2QS": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-04-13"
+   ],
+   "finished_at": "2026-04-13",
+   "first_seen": "2026-12-13",
+   "asin": "B0DKCJQ2QS",
+   "title": "十戒",
+   "subtitle": null,
+   "authors": [
+    "夕木 春央"
+   ],
+   "narrators": [
+    "村上 麻衣"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 506,
+   "cover": "https://m.media-amazon.com/images/I/51lIiXS0p2L._SL500_.jpg",
+   "purchase_date": "2026-03-21",
+   "release_date": "2025-01-31",
+   "summary": "殺人犯を見つけてはならない。それが、わたしたちに課された戒律だった。浪人中の里英は、父と共に、叔父が所有していた枝内島を訪れた。島内にリゾート施設を開業するため集まった9人の関係者たち。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-04-13"
+  },
+  "B0GQ51D122": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-03-28"
+   ],
+   "finished_at": "2026-03-28",
+   "first_seen": "2026-12-13",
+   "asin": "B0GQ51D122",
+   "title": "禁忌の子",
+   "subtitle": null,
+   "authors": [
+    "山口 未桜"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 693,
+   "cover": "https://m.media-amazon.com/images/I/41QGbyRNYPL._SL500_.jpg",
+   "purchase_date": "2026-03-21",
+   "release_date": "2026-03-05",
+   "summary": "救急医・武田の元に搬送されてきた、一体の溺死体。その身元不明の遺体「キュウキュウ十二」は、なんと武田と瓜二つであった。彼はなぜ死んだのか、そして自身との関係は何なのか、武田は旧友で医師の城崎と共に調査を始める。しかし鍵を握る人物に会おうとした矢先、相手が密室内で死体となって発見されてしまう。自らのルーツを辿った先にある、思いもよらぬ真相とは――。過去と現在が交錯する、医療×本格ミステリ！",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-03-28"
+  },
+  "B0CJDGBHMB": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0CJDGBHMB",
+   "title": "アリアドネの声",
+   "subtitle": null,
+   "authors": [
+    "井上 真偽"
+   ],
+   "narrators": [
+    "上野 翔"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 407,
+   "cover": "https://m.media-amazon.com/images/I/51wsrXig2cL._SL500_.jpg",
+   "purchase_date": "2026-03-21",
+   "release_date": "2024-01-12",
+   "summary": "巨大地震発生。地下に取り残された女性は、目が見えず、耳も聞こえない。光も音も届かない絶対的迷宮。生還不能まで6時間。想像の限界を超えるどんでん返し。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0G47VZCY3": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-03-22"
+   ],
+   "finished_at": "2026-03-22",
+   "first_seen": "2026-12-13",
+   "asin": "B0G47VZCY3",
+   "title": "探偵小石は恋しない",
+   "subtitle": "(小学館)",
+   "authors": [
+    "森 バジル"
+   ],
+   "narrators": [
+    "住谷 哲栄"
+   ],
+   "series": [
+    {
+     "title": "探偵小石ミステリー",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 704,
+   "cover": "https://m.media-amazon.com/images/I/514bgqiX4FL._SL500_.jpg",
+   "purchase_date": "2026-03-15",
+   "release_date": "2026-03-06",
+   "summary": "<p>ネタバレ厳禁。驚愕体験の本格ミステリ！小石探偵事務所の代表でミステリオタクの小石は、名探偵のように華麗に事件を解決する日を夢見ている。</p>",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-03-22"
+  },
+  "B0DP5NXLGM": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-03-13"
+   ],
+   "finished_at": "2026-03-21",
+   "first_seen": "2026-12-13",
+   "asin": "B0DP5NXLGM",
+   "title": "黄土館の殺人",
+   "subtitle": "講談社タイガ",
+   "authors": [
+    "阿津川 辰海"
+   ],
+   "narrators": [
+    "岡井 カツノリ"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 928,
+   "cover": "https://m.media-amazon.com/images/I/51kqqzYH-DL._SL500_.jpg",
+   "purchase_date": "2026-03-06",
+   "release_date": "2025-05-02",
+   "summary": "館四重奏第三弾！次の館に、事件が起こる！新鋭の旗手による最新作！　事件は、岩に囲まれた館で起こる！",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2026-03-13"
+  },
+  "B0DR2VZHLL": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0DR2VZHLL",
+   "title": "入居条件：隣に住んでる友人と必ず仲良くしてください",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "寝舟 はやせ"
+   ],
+   "narrators": [
+    "木村  宗一郎"
+   ],
+   "series": [
+    {
+     "title": "入居条件：隣に住んでる友人と必ず仲良くしてください",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "ホラー"
+   ],
+   "length_min": 461,
+   "cover": "https://m.media-amazon.com/images/I/51wgIhcGA8L._SL500_.jpg",
+   "purchase_date": "2026-03-01",
+   "release_date": "2025-04-11",
+   "summary": "実母のせいで貯金も住処も失ったタカヒロは、住み込みでマンションの一室を管理する仕事の求人を見つける。雇用の条件は『隣人と必ず仲良くすること』。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0FXVH6349": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0FXVH6349",
+   "title": "閲覧厳禁　猟奇殺人犯の精神鑑定報告書",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "品田 美穂"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 239,
+   "cover": "https://m.media-amazon.com/images/I/41LqlqIFytL._SL500_.jpg",
+   "purchase_date": "2026-03-01",
+   "release_date": "2026-02-06",
+   "summary": "この報告書を絶対に読んではいけない――あなたの世界が恐怖に一変する読書体験‼【このファイルは、先日都内で発生し、世間を震撼させたあの恐ろしい大量殺人事件の犯人の精神鑑定にあたった…",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B014JZSMB0": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-02-28"
+   ],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B014JZSMB0",
+   "title": "理由あって冬に出る",
+   "subtitle": null,
+   "authors": [
+    "似鳥 鶏"
+   ],
+   "narrators": [
+    "別府 なるみ"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 456,
+   "cover": "https://m.media-amazon.com/images/I/51d9As2VAHL._SL500_.jpg",
+   "purchase_date": "2026-02-28",
+   "release_date": "2015-09-09",
+   "summary": "<p>某市立高校の芸術棟にはフルートを吹く幽霊が出るらしい――吹奏楽部は来る送別演奏会のため練習を行わなくてはならないのだが、幽霊の噂に怯えた部員が練習に来なくなってしまった。かくなる上は幽霊など出ないことを立証するため、部長は部員の秋野麻衣とともに夜の芸術棟を見張ることを決意。しかし自分たちだけでは信憑性に欠ける、正しいことを証明するには第三者の立会いが必要だ。</p>",
+   "percent": 2.0,
+   "finished": false,
+   "last_listened": "2026-02-28"
+  },
+  "B0CLN1Y3YS": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-03-15"
+   ],
+   "finished_at": "2026-03-15",
+   "first_seen": "2026-12-13",
+   "asin": "B0CLN1Y3YS",
+   "title": "近畿地方のある場所について",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "背筋"
+   ],
+   "narrators": [
+    "山内 平"
+   ],
+   "series": [
+    {
+     "title": "近畿地方のある場所について",
+     "sequence": ""
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 438,
+   "cover": "https://m.media-amazon.com/images/I/51Xa8ny0GdL._SL500_.jpg",
+   "purchase_date": "2026-02-28",
+   "release_date": "2024-03-01",
+   "summary": "<p>近畿地方のある場所にまつわる怪談を集めるうちに、恐ろしい事実が浮かび上がってきました。</p>",
+   "percent": 98.0,
+   "finished": true,
+   "last_listened": "2026-03-15"
+  },
+  "B092J3R8DC": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-03-06"
+   ],
+   "finished_at": "2026-03-06",
+   "first_seen": "2026-12-13",
+   "asin": "B092J3R8DC",
+   "title": "蒼海館の殺人 (講談社タイガ)",
+   "subtitle": "(講談社タイガ)",
+   "authors": [
+    "阿津川 辰海"
+   ],
+   "narrators": [
+    "岡井 カツノリ"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 1046,
+   "cover": "https://m.media-amazon.com/images/I/51GIlnB8T1S._SL500_.jpg",
+   "purchase_date": "2026-02-26",
+   "release_date": "2021-07-21",
+   "summary": "館が沈めば、探偵も、犯人も、全員死ぬ。濁流押し寄せる館の連続殺人。雨が止むころ、僕らは生きているのか。",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2026-03-06"
+  },
+  "B0FL23MPKY": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-04-03"
+   ],
+   "finished_at": "2026-04-03",
+   "first_seen": "2026-12-13",
+   "asin": "B0FL23MPKY",
+   "title": "一次元の挿し木",
+   "subtitle": "『このミステリーがすごい！』大賞シリーズ",
+   "authors": [
+    "松下 龍之介"
+   ],
+   "narrators": [
+    "青野 早恵"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 632,
+   "cover": "https://m.media-amazon.com/images/I/51w9kDJRfVL._SL500_.jpg",
+   "purchase_date": "2026-02-15",
+   "release_date": "2026-01-16",
+   "summary": "2025年第23回『このミステリーがすごい！』大賞・文庫グランプリ受賞作",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-04-03"
+  },
+  "B0CQYTNG15": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0CQYTNG15",
+   "title": "鏡の国",
+   "subtitle": null,
+   "authors": [
+    "岡崎 琢磨"
+   ],
+   "narrators": [
+    "羽飼 まり"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 1047,
+   "cover": "https://m.media-amazon.com/images/I/51tbdx4nhgL._SL500_.jpg",
+   "purchase_date": "2026-02-15",
+   "release_date": "2024-03-29",
+   "summary": "反転、反転、また反転――！本気の「仕掛け」を堪能せよ！『珈琲店タレーランの事件簿』の著者がおくる、2023年大本命ミステリー。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0CJB4N8QY": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-02-22"
+   ],
+   "finished_at": "2026-02-22",
+   "first_seen": "2026-12-13",
+   "asin": "B0CJB4N8QY",
+   "title": "午後のチャイムが鳴るまでは",
+   "subtitle": null,
+   "authors": [
+    "阿津川 辰海"
+   ],
+   "narrators": [
+    "くらうち つむぐ"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 581,
+   "cover": "https://m.media-amazon.com/images/I/51CRhlsgXqL._SL500_.jpg",
+   "purchase_date": "2026-02-15",
+   "release_date": "2023-09-21",
+   "summary": "こいつら、最高すぎる……！　昼休みの“完全犯罪”にご用心！？本格ミステリ大賞受賞作家の最高到達点！",
+   "percent": 96.0,
+   "finished": true,
+   "last_listened": "2026-02-22"
+  },
+  "B0CSDCVJ75": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-02-01"
+   ],
+   "finished_at": "2026-02-01",
+   "first_seen": "2026-12-13",
+   "asin": "B0CSDCVJ75",
+   "title": "兇人邸の殺人",
+   "subtitle": null,
+   "authors": [
+    "今村 昌弘"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [
+    {
+     "title": "「屍人荘の殺人」シリーズ",
+     "sequence": "3"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー",
+    "ハードボイルド"
+   ],
+   "length_min": 774,
+   "cover": "https://m.media-amazon.com/images/I/51BmKM1jmiL._SL500_.jpg",
+   "purchase_date": "2026-01-31",
+   "release_date": "2024-01-31",
+   "summary": "『魔眼の匣の殺人』から数ヶ月後──。神紅大学ミステリ愛好会の葉村譲と剣崎比留子が突然の依頼で連れて行かれた先は、“生ける廃墟”として人気を博す地方テーマパークだった。",
+   "percent": 92.0,
+   "finished": true,
+   "last_listened": "2026-02-01"
+  },
+  "B09H2CLL8X": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-01-31"
+   ],
+   "finished_at": "2026-01-31",
+   "first_seen": "2026-12-13",
+   "asin": "B09H2CLL8X",
+   "title": "魔眼の匣の殺人",
+   "subtitle": null,
+   "authors": [
+    "今村 昌弘"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [
+    {
+     "title": "「屍人荘の殺人」シリーズ",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 708,
+   "cover": "https://m.media-amazon.com/images/I/51spPtByEvL._SL500_.jpg",
+   "purchase_date": "2026-01-22",
+   "release_date": "2021-09-30",
+   "summary": "その日、“魔眼の匣”を九人が訪れた。人里離れた施設の孤独な主は予言者と恐れられる老女だ。彼女は葉村譲と剣崎比留子をはじめとする来訪者に「あと二日のうちに、この地で四人死ぬ」と告げた。外界と唯",
+   "percent": 93.0,
+   "finished": true,
+   "last_listened": "2026-01-31"
+  },
+  "B0FDKFXMJ5": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-02-06"
+   ],
+   "finished_at": "2026-02-06",
+   "first_seen": "2026-12-13",
+   "asin": "B0FDKFXMJ5",
+   "title": "明智恭介の奔走",
+   "subtitle": null,
+   "authors": [
+    "今村 昌弘"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 562,
+   "cover": "https://m.media-amazon.com/images/I/51ztRSAPImL._SL500_.jpg",
+   "purchase_date": "2026-01-21",
+   "release_date": "2025-07-09",
+   "summary": "神紅大学ミステリ愛好会会長・明智恭介。小説に登場する探偵に憧れ、事件を求めて名刺を配り歩く彼は、はたしてミステリ小説のような謎に出合えるのか――大学のサークル棟で起きた不可解な盗難騒ぎ、商店街で噂される日常の謎、夏休み直前に起きた試験問題漏洩事件など、書き下ろしを含む全五編を収録。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-02-06"
+  },
+  "B0DVLNLWWN": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-01-21"
+   ],
+   "finished_at": "2026-01-21",
+   "first_seen": "2026-12-13",
+   "asin": "B0DVLNLWWN",
+   "title": "六色の蛹",
+   "subtitle": null,
+   "authors": [
+    "櫻田 智也"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 501,
+   "cover": "https://m.media-amazon.com/images/I/51CKNMtTCsL._SL500_.jpg",
+   "purchase_date": "2026-01-17",
+   "release_date": "2025-02-13",
+   "summary": "昆虫好きの心優しい青年・エリ沢泉（えりさわせん。「エリ」は「魚」偏に「入」）。行く先々で事件に遭遇する彼は、謎を解き明かすとともに、事件関係者の心の痛みに寄り添うのだった……。ハンターたちが狩りをしていた山で起きた、銃撃事件の謎を探る「白が揺れた」。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-01-21"
+  },
+  "B091KQNLXX": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-01-15"
+   ],
+   "finished_at": "2026-01-15",
+   "first_seen": "2026-12-13",
+   "asin": "B091KQNLXX",
+   "title": "サーチライトと誘蛾灯",
+   "subtitle": null,
+   "authors": [
+    "櫻田 智也"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [
+    {
+     "title": "サーチライトと誘蛾灯",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 404,
+   "cover": "https://m.media-amazon.com/images/I/51+3mS9eQvS._SL500_.jpg",
+   "purchase_date": "2026-01-11",
+   "release_date": "2021-04-08",
+   "summary": "ホームレスを強制退去させた公園の治安を守るため、ボランティアで見回り隊が結成された。ある夜、見回りをしていた吉森は、公園にいた迷惑な客たちを追いだす。ところが翌朝、そのうちのひとりが死体で発見された！",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-01-15"
+  },
+  "B0CSDCG9YG": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-01-17"
+   ],
+   "finished_at": "2026-01-17",
+   "first_seen": "2026-12-13",
+   "asin": "B0CSDCG9YG",
+   "title": "蝉かえる",
+   "subtitle": null,
+   "authors": [
+    "櫻田 智也"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [
+    {
+     "title": "サーチライトと誘蛾灯",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー",
+    "ハードボイルド"
+   ],
+   "length_min": 437,
+   "cover": "https://m.media-amazon.com/images/I/51LuwAhrZ5L._SL500_.jpg",
+   "purchase_date": "2026-01-11",
+   "release_date": "2024-01-31",
+   "summary": "全国各地を旅する昆虫好きの心優しい青年・魞沢泉。彼が解く事件の真相は、いつだって人間の悲しみや愛おしさを秘めていた──。16年前、災害ボランティアの青年が目撃したのは、行方不明の少女の幽霊だったのか？",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-01-17"
+  },
+  "B07L3PTYY6": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-01-27"
+   ],
+   "finished_at": "2026-01-27",
+   "first_seen": "2026-12-13",
+   "asin": "B07L3PTYY6",
+   "title": "屍人荘の殺人",
+   "subtitle": null,
+   "authors": [
+    "今村 昌弘"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [
+    {
+     "title": "「屍人荘の殺人」シリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 621,
+   "cover": "https://m.media-amazon.com/images/I/51xFARtsu+L._SL500_.jpg",
+   "purchase_date": "2026-01-11",
+   "release_date": "2018-12-14",
+   "summary": "<p> 神紅大学ミステリ愛好会の葉村譲と会長の明智恭介は、いわくつきの映画研究会の夏合宿に参加するため、同じ大学の探偵少女、剣崎比留子と共にペンション紫湛荘を訪ねた。 </p>",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-01-27"
+  },
+  "B0CP7VQX8C": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-02-10"
+   ],
+   "finished_at": "2026-02-10",
+   "first_seen": "2026-12-13",
+   "asin": "B0CP7VQX8C",
+   "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
+   "subtitle": "（小学館）",
+   "authors": [
+    "井上 真偽"
+   ],
+   "narrators": [
+    "由野 ロビン"
+   ],
+   "series": [
+    {
+     "title": "ぎんなみ商店街の事件簿",
+     "sequence": "Sister編"
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 484,
+   "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg",
+   "purchase_date": "2026-01-11",
+   "release_date": "2024-03-29",
+   "summary": "古き良き商店街で起きた不穏な事件。探偵役は三姉妹と四兄弟、事件と手がかりは同じなのに展開する推理は全く違う!?　〈Brother編〉と両方お聴き頂くのがおすすめです！",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2026-02-10"
+  },
+  "B0CP7Y1MS9": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2026-02-10"
+   ],
+   "finished_at": "2026-02-10",
+   "first_seen": "2026-12-13",
+   "asin": "B0CP7Y1MS9",
+   "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
+   "subtitle": "（小学館）",
+   "authors": [
+    "井上 真偽"
+   ],
+   "narrators": [
+    "新倉 健太"
+   ],
+   "series": [
+    {
+     "title": "ぎんなみ商店街の事件簿",
+     "sequence": "Brother編"
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 514,
+   "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg",
+   "purchase_date": "2026-01-11",
+   "release_date": "2024-03-29",
+   "summary": "古き良き商店街で起きた不穏な事件。探偵役は四兄弟と三姉妹、事件と手がかりは同じなのに展開する推理は全く違う！？　〈Sister編〉と両方お聴き頂くのがおすすめです！",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2026-02-10"
+  },
+  "B0F7XTMRX9": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-12-22"
+   ],
+   "finished_at": "2025-12-22",
+   "first_seen": "2026-12-13",
+   "asin": "B0F7XTMRX9",
+   "title": "連続殺人鬼カエル男ふたたび",
+   "subtitle": null,
+   "authors": [
+    "中山 七里"
+   ],
+   "narrators": [
+    "藤田 幹彦",
+    "前迫 愛朱佳"
+   ],
+   "series": [
+    {
+     "title": "連続殺人鬼カエル男",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "LGBT",
+    "文学・フィクション"
+   ],
+   "length_min": 662,
+   "cover": "https://m.media-amazon.com/images/I/51t7UsNgyBL._SL500_.jpg",
+   "purchase_date": "2025-12-14",
+   "release_date": "2025-12-05",
+   "summary": "凄惨な殺害方法と稚拙な犯行声明文で世間を震撼させた「カエル男連続猟奇殺人事件」。十ヵ月後、事件を担当した精神科医・御前崎教授の自宅が爆破され、その跡からは粉砕・炭化した死体が出てきた。そしてあの犯行声明文が見つかる。カエル男の報復に、渡瀬＆古手川の刑事コンビもふたたび動き出す。さらにカエル男の保護司だった有働さゆりもアクションを起こし……。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-12-22"
+  },
+  "B0D8VZ3LTG": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-12-14"
+   ],
+   "finished_at": "2025-12-14",
+   "first_seen": "2026-12-13",
+   "asin": "B0D8VZ3LTG",
+   "title": "リアルフェイス",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "浅井 晴美"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 671,
+   "cover": "https://m.media-amazon.com/images/I/51ygBmStfNL._SL500_.jpg",
+   "purchase_date": "2025-12-08",
+   "release_date": "2024-07-11",
+   "summary": "あなたは絶対に騙される!!どんでん返しの真骨頂!顔を変えるのは罪ですか?渾身の医療サスペンス最新版!美を創り出す芸術家のように、依頼者の顔を変える天才美容外科医・柊貴之。金さえ積めばどんな要望にも応える彼のもとに、奇妙な依頼が舞い込む。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-12-14"
+  },
+  "B09CTD7BV7": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-12-08"
+   ],
+   "finished_at": "2025-12-08",
+   "first_seen": "2026-12-13",
+   "asin": "B09CTD7BV7",
+   "title": "崩れる脳を抱きしめて",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "川上 晃二"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 655,
+   "cover": "https://m.media-amazon.com/images/I/613Tb3HuXkL._SL500_.jpg",
+   "purchase_date": "2025-12-01",
+   "release_date": "2021-10-15",
+   "summary": "<p>僕にしか書けない恋愛小説です（著者）広島から神奈川の病院に実習に来た研修医の碓氷は脳腫瘍を患う女性ユカリと出会う。外の世界に怯えるユカリと過去に苛まれる碓氷。心に傷をもつふたりは次第に心を通わせ</p>",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-12-08"
+  },
+  "B0F7XTNDC5": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-12-19"
+   ],
+   "finished_at": "2025-12-19",
+   "first_seen": "2026-12-13",
+   "asin": "B0F7XTNDC5",
+   "title": "金環日蝕 (創元推理文庫)",
+   "subtitle": null,
+   "authors": [
+    "阿部 暁子"
+   ],
+   "narrators": [
+    "中宮 沙希"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 824,
+   "cover": "https://m.media-amazon.com/images/I/51lj7WGHODL._SL500_.jpg",
+   "purchase_date": "2025-11-22",
+   "release_date": "2025-09-19",
+   "summary": "輪郭は強烈な輝きを放っているのに、彼の中心は闇に沈み、謎めいたまま――ひったくりの犯人を突き止めた。事件はそれで終わらなかった。私たちは、ある男が歩んだ道を辿り直すことになる。本屋大賞作家、渾身の長編知人の老女がひったくりに遭う瞬間を目にした大学生の春風は、その場に居合わせた高校生の錬とともに咄嗟に犯人を追ったが、間一髪で取り逃がす。",
+   "percent": 97.0,
+   "finished": true,
+   "last_listened": "2025-12-19"
+  },
+  "B0F7XV3DZC": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-12-27"
+   ],
+   "finished_at": "2026-02-08",
+   "first_seen": "2026-12-13",
+   "asin": "B0F7XV3DZC",
+   "title": "連続殺人鬼カエル男",
+   "subtitle": null,
+   "authors": [
+    "中山 七里"
+   ],
+   "narrators": [
+    "藤田 幹彦",
+    "前迫 愛朱佳"
+   ],
+   "series": [
+    {
+     "title": "連続殺人鬼カエル男",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 749,
+   "cover": "https://m.media-amazon.com/images/I/5100a6fa3lL._SL500_.jpg",
+   "purchase_date": "2025-11-22",
+   "release_date": "2025-08-15",
+   "summary": "マンションの13階からフックでぶら下げられた女性の全裸死体。傍らには子供が書いたような稚拙な犯行声明文。これが近隣住民を恐怖と混乱の渦に陥れる殺人鬼「カエル男」による最初の凶行だった。警察の捜査が進展しないなか、第二、第三と殺人事件が発生し、街中はパニックに……。無秩序に猟奇的な殺人を続けるカエル男の正体とは？どんでん返しにつぐどんでん返し。最後の一行まで目が離せない。",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2025-12-27"
+  },
+  "B0BWRVH7N6": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-12-01"
+   ],
+   "finished_at": "2025-12-01",
+   "first_seen": "2026-12-13",
+   "asin": "B0BWRVH7N6",
+   "title": "十字架のカルテ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "青木 瑠璃子"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 680,
+   "cover": "https://m.media-amazon.com/images/I/41HYdeO9t1L._SL500_.jpg",
+   "purchase_date": "2025-11-22",
+   "release_date": "2023-06-02",
+   "summary": "犯罪者の心の闇に迫る精神鑑定医。医療ミステリーの新境地！",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-12-01"
+  },
+  "B0B58HCHKY": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-11-08"
+   ],
+   "finished_at": "2025-11-08",
+   "first_seen": "2026-12-13",
+   "asin": "B0B58HCHKY",
+   "title": "爆弾",
+   "subtitle": null,
+   "authors": [
+    "呉 勝浩"
+   ],
+   "narrators": [
+    "星 祐樹",
+    "品田 美穂"
+   ],
+   "series": [
+    {
+     "title": "爆弾",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 771,
+   "cover": "https://m.media-amazon.com/images/I/51FZ9v37W2L._SL500_.jpg",
+   "purchase_date": "2025-11-02",
+   "release_date": "2022-10-07",
+   "summary": "東京、炎上。正義は、守れるのか。些細な傷害事件で、とぼけた見た目の中年男が野方署に連行された。たかが酔っ払いと見くびる警察だが、男は取調べの最中「十時に秋葉原で爆発がある」と予言する。",
+   "percent": 98.0,
+   "finished": true,
+   "last_listened": "2025-11-08"
+  },
+  "B097PGZ69N": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-11-22"
+   ],
+   "finished_at": "2025-11-22",
+   "first_seen": "2026-12-13",
+   "asin": "B097PGZ69N",
+   "title": "硝子の塔の殺人",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高梨 謙吾"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 1091,
+   "cover": "https://m.media-amazon.com/images/I/51JJQ-MN9pL._SL500_.jpg",
+   "purchase_date": "2025-11-02",
+   "release_date": "2021-07-30",
+   "summary": "500ページ、一気読み！知念実希人の新たな代表作誕生。作家デビュー10年 実業之日本社創業125年 記念作品。雪深き森で、燦然と輝く、硝子の塔。地上11階、地下1階、唯一無二の美しく巨大な尖塔だ。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-11-22"
+  },
+  "B09DFYV8Z2": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-11-02"
+   ],
+   "finished_at": "2025-11-02",
+   "first_seen": "2026-12-13",
+   "asin": "B09DFYV8Z2",
+   "title": "レゾンデートル",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "広瀬 竜一"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 1146,
+   "cover": "https://m.media-amazon.com/images/I/51eAivRCbVL._SL500_.jpg",
+   "purchase_date": "2025-10-25",
+   "release_date": "2021-11-12",
+   "summary": "私がジャックです――殺人者の〈存在理由〉とは？末期癌を宣告された医師・岬雄貴は、酒浸りの日々を送っていた。ある日、不良から暴行を受けた岬は、復讐を果たすが、現場には一枚のトランプが――",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-11-02"
+  },
+  "B0DVLF6CC1": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-10-27"
+   ],
+   "finished_at": "2025-10-27",
+   "first_seen": "2026-12-13",
+   "asin": "B0DVLF6CC1",
+   "title": "[第2弾] サーペントの凱旋 となりのナースエイド",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "木ノ瀬 ちひろ"
+   ],
+   "series": [
+    {
+     "title": "となりのナースエイド",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 683,
+   "cover": "https://m.media-amazon.com/images/I/410spTF7uhL._SL500_.jpg",
+   "purchase_date": "2025-10-17",
+   "release_date": "2025-06-13",
+   "summary": "あらゆる臓器に同時多発的に悪性腫瘍が生じる奇病「シムネス」は、星嶺医大附属病院の伝説的外科医・火神郁男の命までも奪った。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-10-27"
+  },
+  "B0CSD3P8D2": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-10-22"
+   ],
+   "finished_at": "2025-10-22",
+   "first_seen": "2026-12-13",
+   "asin": "B0CSD3P8D2",
+   "title": "となりのナースエイド",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "木ノ瀬 ちひろ"
+   ],
+   "series": [
+    {
+     "title": "となりのナースエイド",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス",
+    "医療・犯罪科学"
+   ],
+   "length_min": 733,
+   "cover": "https://m.media-amazon.com/images/I/51RrpZv05ML._SL500_.jpg",
+   "purchase_date": "2025-10-17",
+   "release_date": "2024-06-14",
+   "summary": "新人ナースエイドの桜庭澪は、星嶺大学医学部附属病院の統合外科病棟に配属された。技術至上主義の天才外科医・竜崎大河と時にぶつかりながら、医療行為が許されない立場で患者に寄り添い、癒していく。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-10-22"
+  },
+  "B0F7XQYX43": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-10-09"
+   ],
+   "finished_at": "2025-10-09",
+   "first_seen": "2026-12-13",
+   "asin": "B0F7XQYX43",
+   "title": "鏡面のエリクサー 天久鷹央の事件カルテ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "19"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 512,
+   "cover": "https://m.media-amazon.com/images/I/51hOgAWAZoL._SL500_.jpg",
+   "purchase_date": "2025-10-04",
+   "release_date": "2025-07-18",
+   "summary": "容疑者は、天久大鷲。天医会、最大の危機！鷹央の天敵にして、天医会総合病院の院長、天久大鷲。彼が手術を執刀した都議会議員が「このままでは、自分は殺される！」と大鷲を告発し、警察に助けを求めた。",
+   "percent": 100.0,
+   "finished": true,
+   "last_listened": "2025-10-09"
+  },
+  "B0B1TN2T72": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-10-04"
+   ],
+   "finished_at": "2025-10-04",
+   "first_seen": "2026-12-13",
+   "asin": "B0B1TN2T72",
+   "title": "俺ではない炎上",
+   "subtitle": null,
+   "authors": [
+    "浅倉 秋成"
+   ],
+   "narrators": [
+    "松村 悠哉"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 769,
+   "cover": "https://m.media-amazon.com/images/I/51Wzdz-2+5L._SL500_.jpg",
+   "purchase_date": "2025-09-29",
+   "release_date": "2022-08-12",
+   "summary": "ある日突然、「女子大生殺害犯」とされた男。既に実名・写真付きでネットに素性が曝され、大炎上しているらしい。まったくの事実無根だが、誰一人として信じてくれない。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-10-04"
+  },
+  "B0DK6DH73S": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-09-27"
+   ],
+   "finished_at": "2025-09-27",
+   "first_seen": "2026-12-13",
+   "asin": "B0DK6DH73S",
+   "title": "猛毒のプリズン　天久鷹央の事件カルテ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "17"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 468,
+   "cover": "https://m.media-amazon.com/images/I/51RISSUE3xL._SL500_.jpg",
+   "purchase_date": "2025-09-25",
+   "release_date": "2025-02-28",
+   "summary": "容疑者は、 天久鷹央！？天才医師、絶体絶命の窮地。長野県の山奥に聳え立つ洋館、 九頭龍邸に招かれた天久鷹央。そこで彼女を待っていたのは、計算機工学の天才、九頭龍零心朗からの「最後の依頼」だった。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-09-27"
+  },
+  "B0FP9Y45ZV": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-10-17"
+   ],
+   "finished_at": "2025-10-17",
+   "first_seen": "2026-12-13",
+   "asin": "B0FP9Y45ZV",
+   "title": "天久翼の読心カルテ II 淡雪の記憶",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久翼の読心カルテ",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 582,
+   "cover": "https://m.media-amazon.com/images/I/51Rfj0jp9XL._SL500_.jpg",
+   "purchase_date": "2025-09-25",
+   "release_date": "2025-09-12",
+   "summary": "爆破事件の鍵は、記憶を失った美女。茅場町を皮切りに都内で多発する連続ビル爆破事件。人々がテロ行為に震撼する中、天久翼を含めた神酒クリニックのメンバーは、ある電話をきっかけに記憶を失った美女「赤羽」と出会う。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-10-17"
+  },
+  "B0CZ6D6RRM": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-09-25"
+   ],
+   "finished_at": "2025-09-25",
+   "first_seen": "2026-12-13",
+   "asin": "B0CZ6D6RRM",
+   "title": "絶対零度のテロル 天久鷹央の事件カルテ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "16"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 448,
+   "cover": "https://m.media-amazon.com/images/I/51Hn6Beay1L._SL500_.jpg",
+   "purchase_date": "2025-09-22",
+   "release_date": "2024-06-14",
+   "summary": "真夏の熱帯夜、緊急搬送された男の死因は「凍死」だった……。シリーズ最大規模の凶悪犯罪を追う、圧巻の書き下ろしの長編！",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-09-25"
+  },
+  "B0CR3SY6B2": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-09-22"
+   ],
+   "finished_at": "2025-09-22",
+   "first_seen": "2026-12-13",
+   "asin": "B0CR3SY6B2",
+   "title": "羅針盤の殺意　天久鷹央の推理カルテ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "15"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 405,
+   "cover": "https://m.media-amazon.com/images/I/51UQVFWhNAL._SL500_.jpg",
+   "purchase_date": "2025-09-18",
+   "release_date": "2024-04-26",
+   "summary": "御子神氷魚。帝都大学の元主任教授で、現在は総合病院の院長を務める彼女は、天久鷹央の学生時代の師だった。同じ個性を持つ氷魚に導かれ、診断医の道を志した鷹央。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-09-22"
+  },
+  "B0CL7H63TD": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-09-18"
+   ],
+   "finished_at": "2025-09-18",
+   "first_seen": "2026-12-13",
+   "asin": "B0CL7H63TD",
+   "title": "吸血鬼の原罪　天久鷹央の事件カルテ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "14"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 560,
+   "cover": "https://m.media-amazon.com/images/I/514MuO1DI1L._SL500_.jpg",
+   "purchase_date": "2025-09-11",
+   "release_date": "2024-02-22",
+   "summary": "多発する連続殺人。被害者は血を抜き取られ、首元にはふたつの傷が。犯人は吸血鬼？　２００万部突破の大人気シリーズ、最新傑作。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-09-18"
+  },
+  "B0BBLZ974X": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-09-11"
+   ],
+   "finished_at": "2025-09-11",
+   "first_seen": "2026-12-13",
+   "asin": "B0BBLZ974X",
+   "title": "生命の略奪者　天久鷹央の事件カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "13"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 472,
+   "cover": "https://m.media-amazon.com/images/I/51oZqwV6aAL._SL500_.jpg",
+   "purchase_date": "2025-09-06",
+   "release_date": "2022-12-09",
+   "summary": "シリーズ累計190万部、突破！多発する臓器強奪事件。盗まれた「生命」の謎。東京から新横浜へと向かう新幹線、移植のための心臓を運んでいたコーディネーターが襲撃され、臓器が奪われる。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-09-11"
+  },
+  "B09WZ3KQ3F": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-09-06"
+   ],
+   "finished_at": "2025-09-06",
+   "first_seen": "2026-12-13",
+   "asin": "B09WZ3KQ3F",
+   "title": "ムゲンのｉ ： 下",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "宍戸 留美"
+   ],
+   "series": [
+    {
+     "title": "ムゲンのｉ",
+     "sequence": "下"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 828,
+   "cover": "https://m.media-amazon.com/images/I/51txMnz0tML._SL500_.jpg",
+   "purchase_date": "2025-08-31",
+   "release_date": "2022-07-08",
+   "summary": "展開も結末も予測不可能、文句なしの超大作!!　眠り続ける謎の病気「イレス」の患者を、識名愛衣は同時に三人も担当していた。次々と魂の救済＜マブイグミ＞に成功する愛衣だったが、イ",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-09-06"
+  },
+  "B0F3HTT7H5": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-09-29"
+   ],
+   "finished_at": "2025-09-29",
+   "first_seen": "2026-12-13",
+   "asin": "B0F3HTT7H5",
+   "title": "[番外編3巻] 准教授・高槻彰良の推察EX3",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "番外編3巻"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス",
+    "サスペンス"
+   ],
+   "length_min": 449,
+   "cover": "https://m.media-amazon.com/images/I/51oPWhmjVYL._SL500_.jpg",
+   "purchase_date": "2025-08-29",
+   "release_date": "2025-08-22",
+   "summary": "ゼミ合宿の写真を見ながら、尚哉は写真にまつわる高槻の講義と、ある絵についての依頼を思い出す。それは女子校の美術部にある絵で、「絵から抜けだした女を見ると呪われる」らしい。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-09-29"
+  },
+  "B09WZ8TDXC": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-08-31"
+   ],
+   "finished_at": "2025-08-31",
+   "first_seen": "2026-12-13",
+   "asin": "B09WZ8TDXC",
+   "title": "ムゲンのｉ ： 上",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "宍戸 留美"
+   ],
+   "series": [
+    {
+     "title": "ムゲンのｉ",
+     "sequence": "上"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 777,
+   "cover": "https://m.media-amazon.com/images/I/51JUNhmh-VL._SL500_.jpg",
+   "purchase_date": "2025-08-21",
+   "release_date": "2022-06-10",
+   "summary": "眠りから醒めない謎の病気〈特発性嗜眠症候群〉通称イレスという難病の患者を３人も同時に担当することになった神経内科医の識名愛衣。治療法に悩んでいたのだが、沖縄の霊能力者・ユタである祖母の助言により、",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-08-31"
+  },
+  "B0B1HZP1VW": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-08-24"
+   ],
+   "finished_at": "2025-08-24",
+   "first_seen": "2026-12-13",
+   "asin": "B0B1HZP1VW",
+   "title": "[3巻]死神と天使の円舞曲（ワルツ） 「死神」シリーズ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "松本 健太"
+   ],
+   "series": [
+    {
+     "title": "「死神」シリーズ",
+     "sequence": "3"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 572,
+   "cover": "https://m.media-amazon.com/images/I/51p3X9KolAL._SL500_.jpg",
+   "purchase_date": "2025-08-21",
+   "release_date": "2022-05-24",
+   "summary": "黒猫のクロは、今まさに自殺しようとする料理人に出会う。婚約者に拒絶され、さらにその彼女を喪い、絶望の淵に追い詰められたのだ。一方、ゴールデンレトリバーのレオもまた、",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-08-24"
+  },
+  "B08X9X9FK5": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B08X9X9FK5",
+   "title": "[第1弾] 祈りのカルテ",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "德石 勝大"
+   ],
+   "series": [
+    {
+     "title": "祈りのカルテ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 433,
+   "cover": "https://m.media-amazon.com/images/I/414F-CcKo2L._SL500_.jpg",
+   "purchase_date": "2025-08-16",
+   "release_date": "2021-07-23",
+   "summary": "諏訪野良太は、純正会医科大学附属病院の研修医。初期臨床研修で、内科、外科、小児科など、様々な科を回っている。ある夜、睡眠薬を大量にのんだ女性が救急搬送されてきた。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B09CT83MZK": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-09-18"
+   ],
+   "finished_at": "2025-09-18",
+   "first_seen": "2026-12-13",
+   "asin": "B09CT83MZK",
+   "title": "仮面病棟",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "徳森 圭輔"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 522,
+   "cover": "https://m.media-amazon.com/images/I/51S8LOGzrtL._SL500_.jpg",
+   "purchase_date": "2025-08-15",
+   "release_date": "2021-10-15",
+   "summary": "強盗犯により密室と化す病院。息詰まる心理戦の幕が開く！療養型病院にピエロの仮面をかぶった強盗犯が籠城し、自らが撃った女の治療を要求した。",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2025-09-18"
+  },
+  "B09WY7MVQG": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-08-15"
+   ],
+   "finished_at": "2025-08-15",
+   "first_seen": "2026-12-13",
+   "asin": "B09WY7MVQG",
+   "title": "[1巻]優しい死神の飼い方 「死神」シリーズ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "松本 健太"
+   ],
+   "series": [
+    {
+     "title": "「死神」シリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 779,
+   "cover": "https://m.media-amazon.com/images/I/51-np5sHxaL._SL500_.jpg",
+   "purchase_date": "2025-08-10",
+   "release_date": "2022-07-08",
+   "summary": "<p>犬の姿を借り、地上のホスピスに左遷……もとい派遣された死神のレオ。戦時中の悲恋。洋館で起きた殺人事件。色彩を失った画家。死に直面する人間を未練から救うため、患者たちの過去の謎を解き明かしていく</p>",
+   "percent": 100.0,
+   "finished": true,
+   "last_listened": "2025-08-15"
+  },
+  "B09FP3SBZS": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-09-08"
+   ],
+   "finished_at": "2025-09-08",
+   "first_seen": "2026-12-13",
+   "asin": "B09FP3SBZS",
+   "title": "久遠の檻　天久鷹央の事件カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "12"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 620,
+   "cover": "https://m.media-amazon.com/images/I/51fmudihtlL._SL500_.jpg",
+   "purchase_date": "2025-08-06",
+   "release_date": "2022-11-11",
+   "summary": "美しいままの少女。不老不死の謎に、挑む。かつてアイドルとして芸能活動をしていた少女、楯石希津奈。十五年以上の時を経て、彼女がまったく同じ容姿で現れたことに驚いた精神科部長の墨田淳子は、",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-09-08"
+  },
+  "B093WR96Y4": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-08-06"
+   ],
+   "finished_at": "2025-08-06",
+   "first_seen": "2026-12-13",
+   "asin": "B093WR96Y4",
+   "title": "神話の密室　天久鷹央の推理カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "11"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 339,
+   "cover": "https://m.media-amazon.com/images/I/51gIubJo+rL._SL500_.jpg",
+   "purchase_date": "2025-08-05",
+   "release_date": "2022-08-05",
+   "summary": "アルコールが一滴もないはずの閉鎖病棟で泥酔を繰り返す人気小説家。キックボクシングのタイトルマッチ、勝利の瞬間にリングで死亡した王者。 かたや厳重な警備の病院で、こなた千人以上の観客が見守る中で。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-08-06"
+  },
+  "B0F9VWY5SK": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-10-11"
+   ],
+   "finished_at": "2025-10-11",
+   "first_seen": "2026-12-13",
+   "asin": "B0F9VWY5SK",
+   "title": "天久翼の読心カルテ　神酒クリニックで乾杯を",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久翼の読心カルテ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 599,
+   "cover": "https://m.media-amazon.com/images/I/51BK0lm+8cL._SL500_.jpg",
+   "purchase_date": "2025-08-01",
+   "release_date": "2025-05-30",
+   "summary": "鷹央の兄、天久翼。兄妹シリーズ、始動！神酒クリニック。院長である神酒章一郎のもとに集ったのは、六人の天才たち。そして、その中には、あの天久鷹央の兄、天久翼の姿もあった。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-10-11"
+  },
+  "B093WPC426": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-08-05"
+   ],
+   "finished_at": "2025-08-05",
+   "first_seen": "2026-12-13",
+   "asin": "B093WPC426",
+   "title": "魔弾の射手　天久鷹央の事件カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "10"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 603,
+   "cover": "https://m.media-amazon.com/images/I/51vD-uPdU9L._SL500_.jpg",
+   "purchase_date": "2025-07-30",
+   "release_date": "2022-04-01",
+   "summary": "西東京市に聳える時計山病院。十一年前の医療ミスで廃院に追い込まれたこの場所で、一人の看護師が転落死する。死亡状況や解剖結果から自殺が有力視される中、娘の由梨だけはそれを頑なに否定した。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-08-05"
+  },
+  "B093WQ2YJ4": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-07-31"
+   ],
+   "finished_at": "2025-07-31",
+   "first_seen": "2026-12-13",
+   "asin": "B093WQ2YJ4",
+   "title": "火焔の凶器　天久鷹央の事件カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "9"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 606,
+   "cover": "https://m.media-amazon.com/images/I/51RNQCw4x7L._SL500_.jpg",
+   "purchase_date": "2025-07-27",
+   "release_date": "2022-03-04",
+   "summary": "<p>＊本タイトルは、差し替え修正済みです。(2023年5月12日更新)</p> <p>安倍晴明と同時代に生きた平安時代の陰陽師・蘆屋炎蔵の墓を調査した大学准教授が、不審な死を遂げる。死因は焼死。火の気がないところで、いきなり身体が発火しての死亡だった。殺人。事故。呪い。</p>",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2025-07-31"
+  },
+  "B093WNNBGK": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-07-27"
+   ],
+   "finished_at": "2025-07-27",
+   "first_seen": "2026-12-13",
+   "asin": "B093WNNBGK",
+   "title": "甦る殺人者　天久鷹央の事件カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "8"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 508,
+   "cover": "https://m.media-amazon.com/images/I/51V3goLdJjL._SL500_.jpg",
+   "purchase_date": "2025-07-24",
+   "release_date": "2022-02-04",
+   "summary": "都内近郊で若い女性が次々と首を絞められ、惨殺された。警察は現場に残された血痕のDNA鑑定を行い、容疑者を割り出すが、それは四年前に死んだ男だった……。止まない殺人劇。メディアに送りつけられる犯行声明文。",
+   "percent": 94.0,
+   "finished": true,
+   "last_listened": "2025-07-27"
+  },
+  "B093WNWRNS": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-07-24"
+   ],
+   "finished_at": "2025-07-24",
+   "first_seen": "2026-12-13",
+   "asin": "B093WNWRNS",
+   "title": "幻影の手術室　天久鷹央の事件カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "7"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 533,
+   "cover": "https://m.media-amazon.com/images/I/51jLkrBGaNL._SL500_.jpg",
+   "purchase_date": "2025-07-20",
+   "release_date": "2022-01-07",
+   "summary": "<p>手術後のオペ室で起きた医師死亡事件。記録用のビデオに録画されていたのは、一人の麻酔医が「見えない誰か」と必死に格闘し、その末に絶命する場面だった。</p>",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-07-24"
+  },
+  "B093WQ5N55": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-07-20"
+   ],
+   "finished_at": "2025-07-20",
+   "first_seen": "2026-12-13",
+   "asin": "B093WQ5N55",
+   "title": "スフィアの死天使　天久鷹央の事件カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "6"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 724,
+   "cover": "https://m.media-amazon.com/images/I/51R3g7tdDtL._SL500_.jpg",
+   "purchase_date": "2025-07-16",
+   "release_date": "2021-12-03",
+   "summary": "外科医を辞め、内科医としての修業を積むべく、天医会総合病院の門を叩いた小鳥遊優は、そこで運命的な出会いを果たす。天久鷹央（あめくたかお）。空気を読めず、人とのコミュニケーションに難がある彼女",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-07-20"
+  },
+  "B093WPLS1V": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-07-16"
+   ],
+   "finished_at": "2025-07-16",
+   "first_seen": "2026-12-13",
+   "asin": "B093WPLS1V",
+   "title": "神秘のセラピスト　天久鷹央の推理カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "5"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 502,
+   "cover": "https://m.media-amazon.com/images/I/51l1k-vRq8L._SL500_.jpg",
+   "purchase_date": "2025-07-11",
+   "release_date": "2021-11-05",
+   "summary": "白血病が再発し、骨髄移植でしか助かる見込みがない少女・羽村里奈。だが、複数回に及ぶ化学療法を経ても病気が完治しなかったことで医療不信に陥った彼女の母親は、移植を拒否し、左手に聖痕を持つ預言者の",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-07-16"
+  },
+  "B093WP7SXH": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-07-11"
+   ],
+   "finished_at": "2025-07-16",
+   "first_seen": "2026-12-13",
+   "asin": "B093WP7SXH",
+   "title": "悲恋のシンドローム　天久鷹央の推理カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "4"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 515,
+   "cover": "https://m.media-amazon.com/images/I/51Utbft+nuL._SL500_.jpg",
+   "purchase_date": "2025-07-07",
+   "release_date": "2021-10-08",
+   "summary": "天医会総合病院の看護師、相馬若菜から友人の殺害事件について相談をうけた天久鷹央（あめくたかお）と小鳥遊（たかなし）優。喜び勇んで謎の解明にあたる鷹央だったが、その過程で“事件から手を引く”と宣言する。",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2025-07-11"
+  },
+  "B093WN7QCQ": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-07-07"
+   ],
+   "finished_at": "2025-07-07",
+   "first_seen": "2026-12-13",
+   "asin": "B093WN7QCQ",
+   "title": "密室のパラノイア　天久鷹央の推理カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "3"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 555,
+   "cover": "https://m.media-amazon.com/images/I/51CBSTffl0L._SL500_.jpg",
+   "purchase_date": "2025-07-02",
+   "release_date": "2021-09-03",
+   "summary": "呪いの動画によって自殺を図った女子高生。男性に触れられた瞬間、肌に異常をきたす女性。そして、密室で溺死した病院理事長の息子……。常識的な診断や捜査では決して真相にたどり着けない不可解な事件。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-07-07"
+  },
+  "B093WPPTKL": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-07-07"
+   ],
+   "finished_at": "2025-07-07",
+   "first_seen": "2026-12-13",
+   "asin": "B093WPPTKL",
+   "title": "ファントムの病棟　天久鷹央の推理カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 558,
+   "cover": "https://m.media-amazon.com/images/I/51VaZMprEPL._SL500_.jpg",
+   "purchase_date": "2025-06-25",
+   "release_date": "2021-08-06",
+   "summary": "炭酸飲料に毒が混入された、と訴えるトラック運転手。夜な夜な吸血鬼が現れる、と泣きつく看護師。病室に天使がいる、と語る少年。問題患者の巣窟たる統括診断部には、今日も今日とて不思議な症例が舞い込んでくる。",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2025-07-07"
+  },
+  "B093WP2BZB": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-06-25"
+   ],
+   "finished_at": "2025-06-25",
+   "first_seen": "2026-12-13",
+   "asin": "B093WP2BZB",
+   "title": "天久鷹央の推理カルテ　完全版",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 487,
+   "cover": "https://m.media-amazon.com/images/I/51ZUi8rv1UL._SL500_.jpg",
+   "purchase_date": "2025-06-18",
+   "release_date": "2021-07-09",
+   "summary": "統括診断部。天医会総合病院に設立されたこの特別部門には、各科で「診断困難」と判断された患者が集められる。河童に会った、と語る少年。人魂を見た、と怯える看護師。突然赤ちゃんを身籠った、と叫ぶ女子高生。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-06-25"
+  },
+  "B0F538D8TZ": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-10-06"
+   ],
+   "finished_at": "2025-10-06",
+   "first_seen": "2026-12-13",
+   "asin": "B0F538D8TZ",
+   "title": "呪いのシンプトム　天久鷹央の推理カルテ",
+   "subtitle": null,
+   "authors": [
+    "知念 実希人"
+   ],
+   "narrators": [
+    "高岡 千紘"
+   ],
+   "series": [
+    {
+     "title": "天久鷹央シリーズ",
+     "sequence": "18"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 519,
+   "cover": "https://m.media-amazon.com/images/I/51G9Spsm7KL._SL500_.jpg",
+   "purchase_date": "2025-06-15",
+   "release_date": "2025-04-18",
+   "summary": "水神。化け猫。消える銃弾。「呪い」の正体は？水神の祟り。化け猫の憑依。頭蓋骨から消えた銃弾。まるで「呪い」が引き起こしたかのような数々の謎を前にして、天才医師・天久鷹央が下した「診断」とは！？",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-10-06"
+  },
+  "B0CG56681B": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-06-14"
+   ],
+   "finished_at": "2025-06-14",
+   "first_seen": "2026-12-13",
+   "asin": "B0CG56681B",
+   "title": "[4巻] 憧れの作家は人間じゃありませんでした4",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "関 雄"
+   ],
+   "series": [
+    {
+     "title": "憧れの作家は人間じゃありませんでした",
+     "sequence": "4"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 458,
+   "cover": "https://m.media-amazon.com/images/I/51sBK3OC4bL._SL500_.jpg",
+   "purchase_date": "2025-06-11",
+   "release_date": "2023-11-24",
+   "summary": "編集者の瀬名あさひが担当するのは吸血鬼作家・御崎禅。<br />彼の処女作『輪舞曲』を読んでから、あさひはずっとずっと御崎禅の大ファンなのだ。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-06-14"
+  },
+  "B0BCVW5LVB": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0BCVW5LVB",
+   "title": "[3巻] 憧れの作家は人間じゃありませんでした3",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "関 雄"
+   ],
+   "series": [
+    {
+     "title": "憧れの作家は人間じゃありませんでした",
+     "sequence": "3"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 491,
+   "cover": "https://m.media-amazon.com/images/I/51Z1kWFdnvL._SL500_.jpg",
+   "purchase_date": "2025-06-08",
+   "release_date": "2023-03-03",
+   "summary": "文芸編集者のあさひは、作家の御崎禅の所へ通いつめた結果……ついに第一章があがった！ 出来は非常に良く、ラストが楽しみの毎日。しかし、異捜の依頼は容赦なく御崎の下に振ってきており……。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0BCTGR7RG": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-06-08"
+   ],
+   "finished_at": "2025-06-08",
+   "first_seen": "2026-12-13",
+   "asin": "B0BCTGR7RG",
+   "title": "[2巻] 憧れの作家は人間じゃありませんでした2",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "関 雄"
+   ],
+   "series": [
+    {
+     "title": "憧れの作家は人間じゃありませんでした",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 412,
+   "cover": "https://m.media-amazon.com/images/I/51DY2hbJCdL._SL500_.jpg",
+   "purchase_date": "2025-06-04",
+   "release_date": "2023-02-03",
+   "summary": "作家・御崎禅の担当になったあさひは、新作にとりかかってもらおうと必死だ。しかし御崎の下には人外が起こした事件が日々舞い込んでくる。",
+   "percent": 93.0,
+   "finished": true,
+   "last_listened": "2025-06-08"
+  },
+  "B0CYBCT2XP": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0CYBCT2XP",
+   "title": "[10巻] 准教授・高槻彰良の推察10 帰る家は何処に",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "10"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー",
+    "ハードボイルド"
+   ],
+   "length_min": 548,
+   "cover": "https://m.media-amazon.com/images/I/51l7fz9p6HL._SL500_.jpg",
+   "purchase_date": "2025-05-23",
+   "release_date": "2024-08-02",
+   "summary": "青和大学の夏休み。他の学生たちが就活関連で慌ただしそうにする中、尚哉は遠山の事務所でバイトをすることになる。そんな折、高槻のもとをフリーライターの飯沼が訪れた。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0CJBK3Z9P": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0CJBK3Z9P",
+   "title": "[番外編2巻] 准教授・高槻彰良の推察EX2",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "番外編2巻"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 511,
+   "cover": "https://m.media-amazon.com/images/I/51JrJk-Lk8L._SL500_.jpg",
+   "purchase_date": "2025-05-18",
+   "release_date": "2024-03-15",
+   "summary": "その日、高槻が扱ったのは、電話にまつわる都市伝説。中でも有名な「メリーさんの電話」についての講義が終わったあと、尚哉は友人の難波から、話があると誘われる。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0CJBCJXNN": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-05-19"
+   ],
+   "finished_at": "2025-05-19",
+   "first_seen": "2026-12-13",
+   "asin": "B0CJBCJXNN",
+   "title": "[9巻] 准教授・高槻彰良の推察9 境界に立つもの",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "9"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 548,
+   "cover": "https://m.media-amazon.com/images/I/51rK2Sc5GZL._SL500_.jpg",
+   "purchase_date": "2025-05-15",
+   "release_date": "2024-02-09",
+   "summary": "4月。尚哉は3年生に進級し、友人の難波と共に晴れて高槻ゼミの一員となった。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-05-19"
+  },
+  "B0BXQNGDS6": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-05-15"
+   ],
+   "finished_at": "2025-05-15",
+   "first_seen": "2026-12-13",
+   "asin": "B0BXQNGDS6",
+   "title": "[8巻] 准教授・高槻彰良の推察8 呪いの向こう側",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "8"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 568,
+   "cover": "https://m.media-amazon.com/images/I/51l85cIVB6L._SL500_.jpg",
+   "purchase_date": "2025-05-12",
+   "release_date": "2023-11-10",
+   "summary": "年末、憂鬱な気分で帰省した尚哉。複雑な気持ちを抱えながらも、父と将来の話を交わす。翌日、散歩に出た先で、尚哉は小学校時代の友人の田崎涼と出会う。",
+   "percent": 97.0,
+   "finished": true,
+   "last_listened": "2025-05-15"
+  },
+  "B0BXQ1PT1Z": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-05-12"
+   ],
+   "finished_at": "2025-05-12",
+   "first_seen": "2026-12-13",
+   "asin": "B0BXQ1PT1Z",
+   "title": "[7巻] 准教授・高槻彰良の推察7 語りの底に眠るもの",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "7"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 563,
+   "cover": "https://m.media-amazon.com/images/I/51hsfXy5PLL._SL500_.jpg",
+   "purchase_date": "2025-05-08",
+   "release_date": "2023-10-20",
+   "summary": "青和大の女子学生が高槻と尚哉の元へ相談に訪れた。サークルの友達と一緒に、雑居ビルのエレベーターで「異界に行く方法」を試した翌日、うち一人が行方不明になったという。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-05-12"
+  },
+  "B0BXR3VDYX": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0BXR3VDYX",
+   "title": "[番外編] 准教授・高槻彰良の推察EX",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "番外編"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 362,
+   "cover": "https://m.media-amazon.com/images/I/517Ql9YFCjL._SL500_.jpg",
+   "purchase_date": "2025-05-05",
+   "release_date": "2023-09-15",
+   "summary": "高槻の研究室に、市松人形を抱いた日本史の三谷教授が訪ねてきた。蚤の市で手に入れたその人形の写真をブログにアップしたところ、元の持ち主の孫を名乗る人物から連絡があった。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0BXQTW6JZ": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-05-04"
+   ],
+   "finished_at": "2025-05-04",
+   "first_seen": "2026-12-13",
+   "asin": "B0BXQTW6JZ",
+   "title": "[5巻] 准教授・高槻彰良の推察5 生者は語り死者は踊る",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "5"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 490,
+   "cover": "https://m.media-amazon.com/images/I/51i6x1IeL1L._SL500_.jpg",
+   "purchase_date": "2025-05-01",
+   "release_date": "2023-07-21",
+   "summary": "大学2年の夏。尚哉は「嘘が歪んで聞こえる」自らの耳と、その原因となった「死者の祭」の真実を探るべく、高槻・佐々倉と長野の旧小山村へ向かう。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-05-04"
+  },
+  "B0BCV3CY82": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-13",
+   "asin": "B0BCV3CY82",
+   "title": "[1巻] 憧れの作家は人間じゃありませんでした",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "関 雄"
+   ],
+   "series": [
+    {
+     "title": "憧れの作家は人間じゃありませんでした",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 417,
+   "cover": "https://m.media-amazon.com/images/I/51t1HcWsFqL._SL500_.jpg",
+   "purchase_date": "2025-04-26",
+   "release_date": "2022-12-23",
+   "summary": "文芸編集者2年目の瀬名あさひは、憧れの作家・御崎禅の担当となる。映画好きで意気投合するものの、彼は実は吸血鬼であり、人外の存在が起こした事件について、警察に協力していることがわかる。",
+   "percent": 0.0,
+   "finished": false
+  },
+  "B0BJDQ4D69": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-04-25"
+   ],
+   "finished_at": "2025-04-25",
+   "first_seen": "2026-12-13",
+   "asin": "B0BJDQ4D69",
+   "title": "[2巻] 准教授・高槻彰良の推察2 怪異は狭間に宿る",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 509,
+   "cover": "https://m.media-amazon.com/images/I/51M25luNzKL._SL500_.jpg",
+   "purchase_date": "2025-04-21",
+   "release_date": "2023-04-28",
+   "summary": "怪異収集家の准教授・高槻彰良と、その助手で嘘を聞き分ける大学生・深町尚哉のもとに、「学校の怪談」の調査依頼が舞い込んできた！どうやら、町の小学校で「コックリさんの呪い」なる噂があるらしい。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-04-25"
+  },
+  "B0BJDNCX91": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-04-21"
+   ],
+   "finished_at": "2025-04-21",
+   "first_seen": "2026-12-13",
+   "asin": "B0BJDNCX91",
+   "title": "[1巻] 准教授・高槻彰良の推察 民俗学かく語りき",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "澤村 御影"
+   ],
+   "narrators": [
+    "鳥本 佳吾"
+   ],
+   "series": [
+    {
+     "title": "准教授・高槻彰良の推察",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 485,
+   "cover": "https://m.media-amazon.com/images/I/51mqz4Ho4KL._SL500_.jpg",
+   "purchase_date": "2025-04-18",
+   "release_date": "2023-03-24",
+   "summary": "「怪異は、現象と解釈によって成り立つんだよ、深町くん」人の嘘がわかる耳を持ち、それゆえに孤独になってしまった大学生・深町尚哉。",
+   "percent": 96.0,
+   "finished": true,
+   "last_listened": "2025-04-21"
+  },
+  "B0BJK8TBYZ": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-06-15"
+   ],
+   "finished_at": "2025-06-15",
+   "first_seen": "2026-12-13",
+   "asin": "B0BJK8TBYZ",
+   "title": "変な絵",
+   "subtitle": null,
+   "authors": [
+    "雨穴"
+   ],
+   "narrators": [
+    "小林裕介",
+    "祐仙勇",
+    "沢井真知",
+    "多田啓太",
+    "宿輪優花"
+   ],
+   "series": [
+    {
+     "title": "変な　シリーズ",
+     "sequence": "変な絵"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 426,
+   "cover": "https://m.media-amazon.com/images/I/517AwVSzomL._SL500_.jpg",
+   "purchase_date": "2025-04-10",
+   "release_date": "2023-03-24",
+   "summary": "デビュー作『変な家』が大ヒットし、映画化も決定！　人気急上昇中のホラー作家・雨穴が手がける２作目のテーマは“変な絵”。",
+   "percent": 99.0,
+   "finished": true,
+   "last_listened": "2025-06-15"
+  },
+  "B0CTKJDY68": {
+   "started": null,
+   "started_before_tracking": true,
+   "listened_days": [
+    "2025-06-15"
+   ],
+   "finished_at": "2026-10-17",
+   "first_seen": "2026-12-13",
+   "asin": "B0CTKJDY68",
+   "title": "変な家２　〜11の間取り図〜",
+   "subtitle": null,
+   "authors": [
+    "雨穴"
+   ],
+   "narrators": [
+    "小林 裕介",
+    "祐仙 勇",
+    "沢井 真知",
+    "小林 直人",
+    "佐田 直啓"
+   ],
+   "series": [
+    {
+     "title": "変な　シリーズ",
+     "sequence": "変な家 2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 490,
+   "cover": "https://m.media-amazon.com/images/I/416k75CJsML._SL500_.jpg",
+   "purchase_date": "2025-04-08",
+   "release_date": "2024-07-05",
+   "summary": "雨穴最新作！『変な家』第２弾！14万字超、完全書き下ろし！あなたは、この「11の間取り」の謎が解けますか？",
+   "percent": 0.0,
+   "finished": true,
+   "last_listened": "2025-06-15"
+  }
+ },
+ "updated_at": "2026-12-13"
+}
