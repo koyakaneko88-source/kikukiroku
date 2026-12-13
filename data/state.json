@@ -1178,14 +1178,14 @@
    ],
    "series": [
     {
-     "asin": "B0H2KZ19PX",
-     "title": "From GOAT Vol.3",
-     "sequence": ""
-    },
-    {
      "asin": "B0CP9YF7R1",
      "title": "ぎんなみ商店街の事件簿",
      "sequence": "白雪姫と五枚の絵"
+    },
+    {
+     "asin": "B0H2KZ19PX",
+     "title": "From GOAT Vol.3",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -1963,14 +1963,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGHGZ34J",
-     "title": "｢館｣シリーズ",
-     "sequence": ""
-    },
-    {
      "asin": "B0GGZ3KK3Q",
      "title": "時計館の殺人",
      "sequence": "下"
+    },
+    {
+     "asin": "B0GGHGZ34J",
+     "title": "｢館｣シリーズ",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -2010,14 +2010,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGHGZ34J",
-     "title": "｢館｣シリーズ",
-     "sequence": ""
-    },
-    {
      "asin": "B0GGZ3KK3Q",
      "title": "時計館の殺人",
      "sequence": "上"
+    },
+    {
+     "asin": "B0GGHGZ34J",
+     "title": "｢館｣シリーズ",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -4713,10 +4713,12 @@
    }
   },
   "B0BCVW5LVB": {
-   "started": null,
+   "started": "2025-06-14",
    "started_before_tracking": false,
-   "listened_days": [],
-   "finished_at": null,
+   "listened_days": [
+    "2025-06-14"
+   ],
+   "finished_at": "2026-12-13",
    "first_seen": "2026-12-13",
    "asin": "B0BCVW5LVB",
    "title": "[3巻] 憧れの作家は人間じゃありませんでした3",
@@ -4744,12 +4746,13 @@
    "release_date": "2023-03-03",
    "summary": "文芸編集者のあさひは、作家の御崎禅の所へ通いつめた結果……ついに第一章があがった！ 出来は非常に良く、ラストが楽しみの毎日。しかし、異捜の依頼は容赦なく御崎の下に振ってきており……。",
    "percent": 0.0,
-   "finished": false,
+   "finished": true,
    "spine": {
     "bg": "#5a2c30",
     "fg": "#f3e7cc",
     "foil": "#d9b46a"
-   }
+   },
+   "last_listened": "2025-06-14"
   },
   "B0BCTGR7RG": {
    "started": null,
@@ -4794,10 +4797,12 @@
    }
   },
   "B0CYBCT2XP": {
-   "started": null,
+   "started": "2025-05-29",
    "started_before_tracking": false,
-   "listened_days": [],
-   "finished_at": null,
+   "listened_days": [
+    "2025-05-29"
+   ],
+   "finished_at": "2026-12-13",
    "first_seen": "2026-12-13",
    "asin": "B0CYBCT2XP",
    "title": "[10巻] 准教授・高槻彰良の推察10 帰る家は何処に",
@@ -4826,18 +4831,21 @@
    "release_date": "2024-08-02",
    "summary": "青和大学の夏休み。他の学生たちが就活関連で慌ただしそうにする中、尚哉は遠山の事務所でバイトをすることになる。そんな折、高槻のもとをフリーライターの飯沼が訪れた。",
    "percent": 0.0,
-   "finished": false,
+   "finished": true,
    "spine": {
     "bg": "#b17b55",
     "fg": "#f3e7cc",
     "foil": "#d9b46a"
-   }
+   },
+   "last_listened": "2025-05-29"
   },
   "B0CJBK3Z9P": {
-   "started": null,
+   "started": "2025-05-24",
    "started_before_tracking": false,
-   "listened_days": [],
-   "finished_at": null,
+   "listened_days": [
+    "2025-05-24"
+   ],
+   "finished_at": "2026-12-13",
    "first_seen": "2026-12-13",
    "asin": "B0CJBK3Z9P",
    "title": "[番外編2巻] 准教授・高槻彰良の推察EX2",
@@ -4865,12 +4873,13 @@
    "release_date": "2024-03-15",
    "summary": "その日、高槻が扱ったのは、電話にまつわる都市伝説。中でも有名な「メリーさんの電話」についての講義が終わったあと、尚哉は友人の難波から、話があると誘われる。",
    "percent": 0.0,
-   "finished": false,
+   "finished": true,
    "spine": {
     "bg": "#5d515b",
     "fg": "#f3e7cc",
     "foil": "#d9b46a"
-   }
+   },
+   "last_listened": "2025-05-24"
   },
   "B0CJBCJXNN": {
    "started": null,
@@ -4999,10 +5008,12 @@
    }
   },
   "B0BXR3VDYX": {
-   "started": null,
+   "started": "2025-05-09",
    "started_before_tracking": false,
-   "listened_days": [],
-   "finished_at": null,
+   "listened_days": [
+    "2025-05-09"
+   ],
+   "finished_at": "2026-12-13",
    "first_seen": "2026-12-13",
    "asin": "B0BXR3VDYX",
    "title": "[番外編] 准教授・高槻彰良の推察EX",
@@ -5030,12 +5041,13 @@
    "release_date": "2023-09-15",
    "summary": "高槻の研究室に、市松人形を抱いた日本史の三谷教授が訪ねてきた。蚤の市で手に入れたその人形の写真をブログにアップしたところ、元の持ち主の孫を名乗る人物から連絡があった。",
    "percent": 0.0,
-   "finished": false,
+   "finished": true,
    "spine": {
     "bg": "#182b50",
     "fg": "#f3e7cc",
     "foil": "#d9b46a"
-   }
+   },
+   "last_listened": "2025-05-09"
   },
   "B0BXQTW6JZ": {
    "started": null,
