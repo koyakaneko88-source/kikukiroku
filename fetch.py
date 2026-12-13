@@ -83,22 +83,34 @@ def safe(label, fn, *args):
         return fn(*args)
     except Exception as e:
         print(f"warn: {label} 取得失敗 ({type(e).__name__}: {e})", file=sys.stderr)
+        DEBUG.setdefault("errors", []).append(f"{label}: {type(e).__name__}: {str(e)[:300]}")
         return None
 
 
 DEBUG: dict = {}
 
 
+def _try_stats(client, label, **params):
+    try:
+        r = client.get("1.0/stats/aggregates", **params)
+        DEBUG.setdefault("stats_ok", {})[label] = r
+        return r
+    except Exception as e:
+        DEBUG.setdefault("errors", []).append(f"{label} {params}: {type(e).__name__}: {str(e)[:300]}")
+        return None
+
+
 def fetch_stats(client, state: dict, today: dt.date) -> None:
-    start = (today - dt.timedelta(days=59)).isoformat()
-    r = client.get(
-        "1.0/stats/aggregates",
-        daily_listening_interval_duration="60",
-        daily_listening_interval_start_date=start,
-        store="Audible",
-    )
-    DEBUG["daily"] = r
-    merge_daily_stats(state, r)
+    # 日ごと（直近30日）。Audibleの受け付ける形が分からないので何通りか試す
+    start = (today - dt.timedelta(days=29)).isoformat()
+    for label, store in (("daily", "Audible"), ("daily_nostore", None)):
+        params = dict(daily_listening_interval_duration="30", daily_listening_interval_start_date=start)
+        if store:
+            params["store"] = store
+        r = _try_stats(client, label, **params)
+        if r is not None:
+            merge_daily_stats(state, r)
+            break
 
     if state.get("monthly_minutes"):
         years = sorted({today.year, (today - dt.timedelta(days=31)).year})
@@ -106,14 +118,13 @@ def fetch_stats(client, state: dict, today: dt.date) -> None:
         first = min((b.get("purchase_date") or today.isoformat())[:4] for b in state["books"].values())
         years = range(int(first), today.year + 1)
     for y in years:
-        r = client.get(
-            "1.0/stats/aggregates",
-            monthly_listening_interval_duration="12",
-            monthly_listening_interval_start_date=f"{y}-01",
-            store="Audible",
-        )
-        DEBUG.setdefault("monthly", r)
-        merge_monthly_stats(state, r)
+        r = _try_stats(client, f"monthly{y}", monthly_listening_interval_duration="12",
+                       monthly_listening_interval_start_date=f"{y}-01", store="Audible")
+        if r is None:
+            r = _try_stats(client, f"monthly{y}_nostore", monthly_listening_interval_duration="12",
+                           monthly_listening_interval_start_date=f"{y}-01")
+        if r is not None:
+            merge_monthly_stats(state, r)
 
 
 def fetch_series(client, state: dict, today: str) -> None:
@@ -132,7 +143,7 @@ def fetch_series(client, state: dict, today: str) -> None:
             catalogs[sasin] = client.get(f"1.0/catalog/products/{sasin}", response_groups="relationships,product_attrs")
         except Exception as e:
             print(f"warn: シリーズ {sasin} 取得失敗 ({e})", file=sys.stderr)
-    DEBUG["series"] = next(iter(catalogs.values()), None)
+    DEBUG["series_count"] = len(catalogs)
 
     missing = sorted({
         r["asin"]
