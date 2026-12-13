@@ -230,6 +230,55 @@
   .yearchips.fit { overflow: visible; gap: 6px; }
   .yearchips.fit button { flex: 1; padding: 8px 2px; font-size: 15px; white-space: nowrap; }
   .more { font: inherit; font-size: 15px; color: var(--accent); background: none; border: 0; padding: 8px 0 0; }
+
+  /* 傾向（デザイン改善） */
+  .hero { background: #9c4424; color: #fff8f0; border-radius: 20px; padding: 18px 18px 16px; margin-bottom: 16px;
+    box-shadow: 0 6px 18px rgba(120,50,20,.18); }
+  .hero .period { font-size: 14px; opacity: .85; letter-spacing: .05em; }
+  .hero .figs { display: flex; gap: 22px; align-items: baseline; margin: 4px 0 10px; flex-wrap: wrap; }
+  .hero .fig { font-size: 44px; font-weight: 800; line-height: 1.05; }
+  .hero .fig small { font-size: 16px; font-weight: 600; margin-left: 3px; opacity: .9; }
+  .hero p { margin: 0; font-family: var(--mincho); font-size: calc(17px * var(--fs)); line-height: 1.75; }
+  .hero p b { color: #ffd9a8; font-weight: 700; }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+  .tile { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .tile .label { color: var(--sub); font-size: calc(13px * var(--fs)); line-height: 1.4; }
+  .tile .num { font-size: 28px; font-weight: 800; color: var(--accent); line-height: 1.2; margin-top: 4px; }
+  .tile .num small { font-size: 14px; color: var(--sub); font-weight: 500; margin-left: 2px; }
+  .sec-h { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+  .sec-h h3 { margin: 0; }
+  .sec-h span { color: var(--sub); font-size: calc(13px * var(--fs)); }
+  .rank { display: grid; grid-template-columns: 30px minmax(0,1fr) auto; gap: 10px; align-items: center; width: 100%;
+    font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid var(--line); padding: 10px 0; text-align: left; }
+  .rank:last-of-type { border-bottom: 0; }
+  .rank .no { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 15px;
+    background: var(--paper); color: var(--sub); }
+  .rank.top .no { background: var(--accent); color: #fff; }
+  .rank .who { min-width: 0; }
+  .rank .nm { font-weight: 700; font-size: calc(16px * var(--fs)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .rank .covers { display: flex; margin-top: 5px; height: 34px; }
+  .rank .covers img, .rank .covers i { width: 34px; height: 34px; border-radius: 4px; object-fit: cover; background: var(--line);
+    border: 2px solid var(--card); margin-left: -8px; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+  .rank .covers img:first-child, .rank .covers i:first-child { margin-left: 0; }
+  .rank .cnt { text-align: right; }
+  .rank .cnt b { font-size: 22px; color: var(--accent); }
+  .rank .cnt small { display: block; color: var(--sub); font-size: 12px; }
+  .stack { display: flex; height: 26px; border-radius: 8px; overflow: hidden; margin: 4px 0 14px; }
+  .stack span { height: 100%; }
+  .legend { display: grid; gap: 8px; }
+  .legend div { display: grid; grid-template-columns: 14px minmax(0,1fr) auto; gap: 8px; align-items: center; font-size: calc(15px * var(--fs)); }
+  .legend i { width: 14px; height: 14px; border-radius: 4px; }
+  .legend .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .legend b { font-size: 16px; }
+  .legend small { color: var(--sub); margin-left: 4px; font-size: 12px; }
+  .cols { display: flex; align-items: flex-end; gap: 8px; height: 150px; }
+  .cols .c { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+  .cols .v { font-size: 13px; font-weight: 700; color: var(--sub); margin-bottom: 4px; white-space: nowrap; }
+  .cols .b { width: 100%; max-width: 46px; border-radius: 8px 8px 3px 3px; background: #e2c3b2; }
+  .cols .c.best .b { background: var(--accent); }
+  .cols .c.best .v { color: var(--accent); }
+  .cols .k { font-size: calc(13px * var(--fs)); color: var(--sub); margin-top: 6px; text-align: center; line-height: 1.3; white-space: nowrap; }
+  .cols .c.best .k { color: var(--ink); font-weight: 700; }
 </style>
 </head>
 <body>
@@ -618,47 +667,78 @@ function hbars(rows, opts = {}) {
   return `<div class="hbars">${html}</div>${more}`;
 }
 
+const GENRE_COLORS = ["#b5562f", "#d4952b", "#6f8f5a", "#4f6f8f", "#8a5a83", "#a08a6a", "#c9b9a6"];
+
+function rankList(rows, id, books, keyFn) {
+  if (!rows.length) return `<div class="hint">まだデータがありません</div>`;
+  const limit = showAll[id] ? rows.length : 5;
+  const html = rows.slice(0, limit).map((r, i) => {
+    const cov = books.filter(b => keyFn(b).includes(r.name) && b.cover).slice(0, 5)
+      .map(b => `<img src="${esc(b.cover)}" alt="" loading="lazy">`).join("");
+    return `<button class="rank ${i < 3 ? "top" : ""}" data-search="${esc(r.name)}">
+      <span class="no">${i + 1}</span>
+      <span class="who"><div class="nm">${esc(r.name)}</div><div class="covers">${cov}</div></span>
+      <span class="cnt"><b>${r.count}</b>冊<small>${hrs(r.min)}</small></span>
+    </button>`;
+  }).join("");
+  const more = rows.length > limit ? `<button class="more" data-more="${id}">もっと見る（全${rows.length}人）</button>`
+    : showAll[id] && rows.length > 5 ? `<button class="more" data-more="${id}">少なく表示</button>` : "";
+  return html + more;
+}
+
+function genreStack(rows, total) {
+  if (!rows.length) return `<div class="hint">まだデータがありません</div>`;
+  const top = rows.slice(0, 6);
+  const rest = rows.slice(6).reduce((a, r) => a + r.count, 0);
+  if (rest) top.push({ name: "その他", count: rest });
+  const segs = top.map((g, i) => `<span style="width:${g.count / total * 100}%;background:${GENRE_COLORS[i]}"></span>`).join("");
+  const leg = top.map((g, i) => `<div><i style="background:${GENRE_COLORS[i]}"></i><span class="nm">${esc(g.name)}</span>
+      <span><b>${Math.round(g.count / total * 100)}%</b><small>${g.count}冊</small></span></div>`).join("");
+  return `<div class="stack">${segs}</div><div class="legend">${leg}</div>`;
+}
+
+function colChart(rows) {
+  const max = Math.max(...rows.map(r => r.value), 1);
+  const best = rows.reduce((a, r) => r.value > a.value ? r : a, rows[0]);
+  return `<div class="cols">${rows.map(r => `<div class="c ${r === best && r.value ? "best" : ""}">
+      <div class="v">${r.label}</div>
+      <div class="b" style="height:${Math.max(4, Math.round(r.value / max * 105))}px"></div>
+      <div class="k">${r.name}</div></div>`).join("")}</div>`;
+}
+
 function renderTrend() {
   const r = periodRange(trendPeriod);
   const done = BOOKS.filter(b => b.finished && inRange(b.finished_at, r));
   const totalMin = done.reduce((a, b) => a + (b.length_min || 0), 0);
-
   const authors = rankBy(done, b => b.authors || []);
   const narrators = rankBy(done, b => b.narrators || []);
-  const genresTop = rankBy(done, b => [(b.genres || [])[0]]);
   const genresSub = rankBy(done, b => [(b.genres || []).slice(-1)[0]]);
 
-  // 長さ
-  const buckets = [["5時間未満", 0, 300], ["5〜10時間", 300, 600], ["10〜15時間", 600, 900], ["15時間以上", 900, 1e9]];
+  const buckets = [["〜5時間", 0, 300], ["5〜10時間", 300, 600], ["10〜15時間", 600, 900], ["15時間〜", 900, 1e9]];
   const lenRows = buckets.map(([name, lo, hi]) => {
     const c = done.filter(b => (b.length_min || 0) >= lo && (b.length_min || 0) < hi).length;
-    return { name, value: c, label: `<b>${c}</b>冊` };
+    return { name, value: c, label: `${c}冊` };
   });
 
-  // ペース
   const buyToDone = done.filter(b => b.purchase_date).map(b => daysBetween(b.purchase_date, b.finished_at)).filter(d => d >= 0);
   const startToDone = done.filter(b => b.started).map(b => daysBetween(b.started, b.finished_at)).filter(d => d >= 0);
   const unread = BOOKS.filter(b => !started(b));
+  const unreadOld = unread.filter(b => b.purchase_date && daysBetween(b.purchase_date, todayJST()) > 182).length;
   const months = Object.entries(DATA.monthly_minutes || {}).filter(([m]) => inRange(m + "-15", [r[0].slice(0, 7) + "-01", r[1]]));
   const monthAvg = months.length ? Math.round(months.reduce((a, [, v]) => a + v, 0) / months.length) : null;
 
-  // 曜日（1日ごとの記録がある日だけ）
   const wd = [0, 0, 0, 0, 0, 0, 0], wn = [0, 0, 0, 0, 0, 0, 0];
-  const dailyDays = Object.keys(DAILY).filter(d => inRange(d, r));
+  const dailyDays = Object.keys(DAILY).filter(d => inRange(d, r)).sort();
   if (dailyDays.length) {
-    const first = dailyDays.sort()[0];
-    for (let d = first; d <= (r[1] < todayJST() ? r[1] : todayJST()); d = addDays(d, 1)) {
-      const w = parse(d).getUTCDay(); wd[w] += DAILY[d] || 0; wn[w] += 1;
-    }
+    const last = r[1] < todayJST() ? r[1] : todayJST();
+    for (let d = dailyDays[0]; d <= last; d = addDays(d, 1)) { const w = parse(d).getUTCDay(); wd[w] += DAILY[d] || 0; wn[w] += 1; }
   }
-  const wdOrder = [1, 2, 3, 4, 5, 6, 0];
-  const wdRows = wdOrder.map(w => {
+  const wdRows = [1, 2, 3, 4, 5, 6, 0].map(w => {
     const avg = wn[w] ? Math.round(wd[w] / wn[w]) : 0;
-    return { name: WD[w] + "曜日", value: avg, label: `<b>${length(avg)}</b>` };
+    return { name: WD[w], value: avg, label: avg >= 60 ? `${Math.round(avg / 6) / 10}h` : `${avg}分` };
   });
-  const bestWd = wdRows.slice().sort((a, b) => b.value - a.value)[0];
+  const bestWd = wdRows.reduce((a, x) => x.value > a.value ? x : a, wdRows[0]);
 
-  // ★
   const rated = BOOKS.filter(b => note(b.asin).stars > 0);
   function starRank(keyFn) {
     const m = {};
@@ -668,62 +748,60 @@ function renderTrend() {
       m[k].sum += note(b.asin).stars; m[k].n += 1;
     }
     return Object.values(m).map(x => ({ name: x.name, value: x.sum / x.n, label: `<b>★${(x.sum / x.n).toFixed(1)}</b>（${x.n}冊）` }))
-      .sort((a, b) => b.value - a.value || b.label.localeCompare(a.label));
+      .sort((a, b) => b.value - a.value);
   }
 
-  // ひとこと
   const parts = [];
   if (done.length) {
-    parts.push(`${r[2]}は <b>${done.length}冊</b>（約${Math.round(totalMin / 60)}時間分）聴き終えました。`);
     if (genresSub[0]) parts.push(`いちばん多いジャンルは <b>${esc(genresSub[0].name)}</b>（${Math.round(genresSub[0].count / done.length * 100)}%）。`);
-    if (authors[0] && authors[0].count > 1) parts.push(`よく聴いた著者は <b>${esc(authors[0].name)}</b>さん（${authors[0].count}冊）`
-      + (narrators[0] && narrators[0].count > 1 ? `、ナレーターは <b>${esc(narrators[0].name)}</b>さん（${narrators[0].count}冊）です。` : "です。"));
-    if (bestWd && bestWd.value > 0) parts.push(`<b>${bestWd.name}</b>によく聴いています。`);
-  } else {
-    parts.push(`${r[2]}に聴き終えた本はまだありません。`);
-  }
+    if (authors[0] && authors[0].count > 1) parts.push(`よく聴いた著者は <b>${esc(authors[0].name)}</b>さん`
+      + (narrators[0] && narrators[0].count > 1 ? `、ナレーターは <b>${esc(narrators[0].name)}</b>さん。` : "。"));
+    if (bestWd && bestWd.value > 0) parts.push(`<b>${bestWd.name}曜日</b>によく聴いています。`);
+  } else parts.push(`この期間に聴き終えた本はまだありません。`);
 
   document.getElementById("main").innerHTML = `
     <div class="yearchips fit">${TREND_PERIODS.map(([k, l]) => `<button data-tp="${k}" aria-pressed="${trendPeriod === k}">${l}</button>`).join("")}</div>
-    <div class="lead">${parts.join("")}</div>
 
-    <div class="panel">
-      <div class="kv">
-        <div><div class="label">聴き終えた本</div><div class="num">${done.length}<small>冊</small></div></div>
-        <div><div class="label">その長さの合計</div><div class="num">${Math.round(totalMin / 60)}<small>時間</small></div></div>
-        <div><div class="label">1冊の平均の長さ</div><div class="num">${done.length ? (Math.round(totalMin / done.length / 6) / 10) : 0}<small>時間</small></div></div>
-        <div><div class="label">月の平均 聴いた時間</div><div class="num">${monthAvg != null ? Math.round(monthAvg / 60) : "—"}<small>${monthAvg != null ? "時間" : ""}</small></div></div>
-      </div>
+    <div class="hero">
+      <div class="period">${esc(r[2])}に聴き終えた本</div>
+      <div class="figs"><div class="fig">${done.length}<small>冊</small></div><div class="fig">${Math.round(totalMin / 60)}<small>時間分</small></div></div>
+      <p>${parts.join("")}</p>
     </div>
 
-    <div class="panel"><h3>よく聴いた著者</h3><div class="hint">聴き終えた冊数の多い順・名前を押すとその人の本</div>
-      ${hbars(authors.map(a => ({ name: a.name, value: a.count, label: `<b>${a.count}</b>冊・${hrs(a.min)}` })), { id: "au", search: true })}</div>
-
-    <div class="panel"><h3>よく聴いたナレーター</h3><div class="hint">名前を押すとその人の本</div>
-      ${hbars(narrators.map(a => ({ name: a.name, value: a.count, label: `<b>${a.count}</b>冊・${hrs(a.min)}` })), { id: "na", search: true })}</div>
-
-    <div class="panel"><h3>ジャンル</h3><div class="hint">聴き終えた本に占める割合</div>
-      ${hbars(genresSub.map(g => ({ name: g.name, value: g.count, label: `<b>${Math.round(g.count / Math.max(1, done.length) * 100)}%</b>・${g.count}冊` })), { id: "ge", limit: 8 })}
-      ${genresTop.length > 1 ? `<div class="hint" style="margin-top:14px">大きな分類</div>${hbars(genresTop.map(g => ({ name: g.name, value: g.count, label: `<b>${Math.round(g.count / Math.max(1, done.length) * 100)}%</b>` })), { id: "gt", limit: 5 })}` : ""}</div>
-
-    <div class="panel"><h3>本の長さ</h3><div class="hint">どのくらいの長さの本をよく聴くか</div>
-      ${hbars(lenRows, { id: "len" })}</div>
-
-    <div class="panel"><h3>聴き方のペース</h3>
-      <div class="kv">
-        <div><div class="label">買ってから聴き終えるまで</div><div class="num">${median(buyToDone) ?? "—"}<small>${buyToDone.length ? "日" : ""}</small></div></div>
-        <div><div class="label">聴き始めてから聴き終えるまで</div><div class="num">${median(startToDone) ?? "—"}<small>${startToDone.length ? "日" : ""}</small></div></div>
-        <div><div class="label">まだ聴いていない本</div><div class="num">${unread.length}<small>冊</small></div></div>
-        <div><div class="label">そのうち買って半年以上</div><div class="num">${unread.filter(b => b.purchase_date && daysBetween(b.purchase_date, todayJST()) > 182).length}<small>冊</small></div></div>
-      </div>
-      <div class="hint" style="margin-top:10px">日数は真ん中の値（中央値）です。「聴き始めてから」は記録を始めた${esc(jp(DATA.tracking_since, true))}以降に聴き始めた本だけで、増えていきます。</div>
-      ${dailyDays.length ? `<h3 style="margin-top:16px">曜日ごとの平均</h3>${hbars(wdRows, { id: "wd" })}<div class="hint" style="margin-top:6px">直近${dailyDays.length}日分の記録から</div>` : ""}
+    <div class="tiles">
+      <div class="tile"><div class="label">1冊の平均の長さ</div><div class="num">${done.length ? Math.round(totalMin / done.length / 6) / 10 : 0}<small>時間</small></div></div>
+      <div class="tile"><div class="label">月の平均 聴いた時間</div><div class="num">${monthAvg != null ? Math.round(monthAvg / 60) : "—"}<small>${monthAvg != null ? "時間" : ""}</small></div></div>
     </div>
 
-    <div class="panel"><h3>★の傾向</h3>
+    <div class="panel"><div class="sec-h"><h3>よく聴いた著者</h3><span>押すとその人の本</span></div>
+      ${rankList(authors, "au", done, b => b.authors || [])}</div>
+
+    <div class="panel"><div class="sec-h"><h3>よく聴いたナレーター</h3><span>押すとその人の本</span></div>
+      ${rankList(narrators, "na", done, b => b.narrators || [])}</div>
+
+    <div class="panel"><div class="sec-h"><h3>ジャンル</h3><span>聴き終えた本の割合</span></div>
+      ${genreStack(genresSub, Math.max(1, done.length))}</div>
+
+    <div class="panel"><div class="sec-h"><h3>本の長さ</h3><span>よく聴く長さ</span></div>
+      ${done.length ? colChart(lenRows) : `<div class="hint">まだデータがありません</div>`}</div>
+
+    ${dailyDays.length ? `<div class="panel"><div class="sec-h"><h3>曜日ごとの平均</h3><span>直近${dailyDays.length}日分から</span></div>
+      ${colChart(wdRows)}</div>` : ""}
+
+    <div class="panel"><div class="sec-h"><h3>聴き方のペース</h3><span>日数は中央値</span></div>
+      <div class="tiles" style="margin:0">
+        <div class="tile"><div class="label">買ってから<br>聴き終えるまで</div><div class="num">${median(buyToDone) ?? "—"}<small>${buyToDone.length ? "日" : ""}</small></div></div>
+        <div class="tile"><div class="label">聴き始めてから<br>聴き終えるまで</div><div class="num">${median(startToDone) ?? "—"}<small>${startToDone.length ? "日" : ""}</small></div></div>
+        <div class="tile"><div class="label">まだ聴いていない本</div><div class="num">${unread.length}<small>冊</small></div></div>
+        <div class="tile"><div class="label">そのうち<br>買って半年以上</div><div class="num">${unreadOld}<small>冊</small></div></div>
+      </div>
+      ${startToDone.length ? "" : `<div class="hint" style="margin-top:10px">「聴き始めてから」は${esc(jp(DATA.tracking_since, true))}以降に聴き始めた本から計算します。</div>`}
+    </div>
+
+    <div class="panel"><div class="sec-h"><h3>★の傾向</h3></div>
       ${rated.length >= 3 ? `<div class="hint">★の平均が高い著者</div>${hbars(starRank(b => b.authors || []), { id: "sa", search: true, limit: 5 })}
         <div class="hint" style="margin-top:14px">★の平均が高いジャンル</div>${hbars(starRank(b => [(b.genres || []).slice(-1)[0]]), { id: "sg", limit: 5 })}`
-      : `<div class="hint">本の詳細画面で★を付けると、ここに「好きな著者・ジャンル」の傾向が出ます（3冊から）。今は${rated.length}冊です。</div>`}
+      : `<div class="hint">本の詳細画面で★を付けると、好きな著者・ジャンルの傾向がここに出ます（3冊から。今は${rated.length}冊）。</div>`}
     </div>`;
 
   document.querySelectorAll("[data-tp]").forEach(b => b.onclick = () => { trendPeriod = b.dataset.tp; renderTrend(); });
