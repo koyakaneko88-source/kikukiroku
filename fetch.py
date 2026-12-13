@@ -173,14 +173,22 @@ def fetch_series(client, state: dict, today: str) -> None:
         state["series_updated"] = today
 
 
-def build_page(state: dict) -> None:
-    html = TEMPLATE.read_text(encoding="utf-8")
-    data = json.dumps(state, ensure_ascii=False).replace("</", "<\\/")
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(html.replace("/*__DATA__*/null", data), encoding="utf-8")
+def _write(template: Path, out: Path, data: str) -> None:
+    html = template.read_text(encoding="utf-8")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(html.replace("/*__DATA__*/null", data), encoding="utf-8")
     for f in ASSETS.glob("*"):
-        shutil.copy(f, OUT.parent / f.name)
-    print(f"ページを作成: {OUT}")
+        shutil.copy(f, out.parent / f.name)
+    print(f"ページを作成: {out}")
+
+
+def build_page(state: dict) -> None:
+    data = json.dumps(state, ensure_ascii=False).replace("</", "<\\/")
+    _write(TEMPLATE, OUT, data)
+    # 確認用（お母さまのページに出す前に見る）: preview/template.html → site/preview/
+    preview = ROOT / "preview" / "template.html"
+    if preview.exists():
+        _write(preview, OUT.parent / "preview" / "index.html", data)
 
 
 def main() -> None:

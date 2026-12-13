@@ -30,3 +30,7 @@
 - 更新が止まった → Actions の実行結果を見る。ログイン切れなら 1〜2 をやり直す
 - 手元で画面だけ確かめる → `python fetch.py --build` で `site/index.html` ができる
 - テスト → `pytest`
+
+## 確認用ページ
+- `preview/template.html` を直すと https://koyakaneko88-source.github.io/kikukiroku/preview/ に出る（お母さまのページは変わらない）
+- OK なら `preview/template.html` を `template.html` にコピーして反映
