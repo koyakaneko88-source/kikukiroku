@@ -206,6 +206,30 @@
   .chart.dense { gap: 2px; }
   .chart.dense .v { font-size: 10px; letter-spacing: -.04em; }
   .meta b { white-space: nowrap; }
+
+  /* 傾向 */
+  .tabs { gap: 6px; padding: 10px 12px; }
+  .tabs button { font-size: 16px; padding: 11px 2px; }
+  .lead { font-family: var(--mincho); font-size: calc(18px * var(--fs)); line-height: 1.7; background: var(--accent-soft);
+    border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; }
+  .lead b { color: var(--accent); }
+  .hbars { display: flex; flex-direction: column; gap: 9px; }
+  .hbar { display: grid; grid-template-columns: minmax(0, 7.5em) 1fr auto; align-items: center; gap: 8px;
+    width: 100%; font: inherit; color: inherit; background: none; border: 0; padding: 0; text-align: left; }
+  .hbar .nm { font-size: calc(15px * var(--fs)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hbar .tr { height: 14px; background: var(--paper); border-radius: 99px; overflow: hidden; }
+  .hbar .tr span { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+  .hbar .val { font-size: calc(14px * var(--fs)); color: var(--sub); white-space: nowrap; text-align: right; min-width: 3.2em; }
+  .hbar .val b { color: var(--ink); }
+  button.hbar:active .nm { color: var(--accent); }
+  .panel .hint { color: var(--sub); font-size: calc(14px * var(--fs)); margin: -4px 0 10px; }
+  .kv { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .kv .label { color: var(--sub); font-size: calc(14px * var(--fs)); }
+  .kv .num { font-size: 26px; font-weight: 800; color: var(--accent); line-height: 1.25; }
+  .kv .num small { font-size: 14px; color: var(--sub); font-weight: 400; margin-left: 2px; }
+  .yearchips.fit { overflow: visible; gap: 6px; }
+  .yearchips.fit button { flex: 1; padding: 8px 2px; font-size: 15px; white-space: nowrap; }
+  .more { font: inherit; font-size: 15px; color: var(--accent); background: none; border: 0; padding: 8px 0 0; }
 </style>
 </head>
 <body>
@@ -220,6 +244,7 @@
   <button role="tab" data-tab="week" aria-selected="true">今週</button>
   <button role="tab" data-tab="all" aria-selected="false">これまで</button>
   <button role="tab" data-tab="sum" aria-selected="false">まとめ</button>
+  <button role="tab" data-tab="trend" aria-selected="false">傾向</button>
 </nav>
 <main id="main"></main>
 
@@ -548,6 +573,163 @@ function renderSum() {
   document.querySelectorAll("[data-y]").forEach(b => b.onclick = () => { sumYear = Number(b.dataset.y); renderSum(); });
 }
 
+// ---- 傾向 ----
+let trendPeriod = "year";
+const TREND_PERIODS = [["year", "今年"], ["last", "去年"], ["3m", "直近3か月"], ["all", "全期間"]];
+const showAll = {};
+
+function periodRange(p) {
+  const t = todayJST(), y = Number(t.slice(0, 4));
+  if (p === "year") return [`${y}-01-01`, t, `${y}年`];
+  if (p === "last") return [`${y - 1}-01-01`, `${y - 1}-12-31`, `${y - 1}年`];
+  if (p === "3m") return [addDays(t, -91), t, "直近3か月"];
+  return ["0000-00-00", "9999-99-99", "これまで"];
+}
+function inRange(d, r) { return d && d >= r[0] && d <= r[1]; }
+function median(a) {
+  if (!a.length) return null;
+  const s = a.slice().sort((x, y) => x - y), m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : Math.round((s[m - 1] + s[m]) / 2);
+}
+function daysBetween(a, b) { return Math.round((parse(b) - parse(a)) / 86400000); }
+function hrs(min) { return min >= 60 ? `${Math.round(min / 60)}時間` : `${min}分`; }
+
+function rankBy(books, keyFn) {
+  const m = {};
+  for (const b of books) for (const k of keyFn(b)) {
+    if (!k) continue;
+    m[k] = m[k] || { name: k, count: 0, min: 0 };
+    m[k].count += 1; m[k].min += b.length_min || 0;
+  }
+  return Object.values(m).sort((a, b) => b.count - a.count || b.min - a.min);
+}
+function hbars(rows, opts = {}) {
+  if (!rows.length) return `<div class="hint">まだデータがありません</div>`;
+  const id = opts.id, limit = showAll[id] ? rows.length : (opts.limit || 10);
+  const max = Math.max(...rows.map(r => r.value), 1);
+  const html = rows.slice(0, limit).map(r => {
+    const tag = opts.search ? `button class="hbar" data-search="${esc(r.name)}"` : `div class="hbar"`;
+    return `<${tag}><span class="nm">${esc(r.name)}</span>
+      <span class="tr"><span style="width:${Math.max(2, Math.round(r.value / max * 100))}%"></span></span>
+      <span class="val">${r.label}</span></${opts.search ? "button" : "div"}>`;
+  }).join("");
+  const more = rows.length > limit ? `<button class="more" data-more="${id}">もっと見る（全${rows.length}）</button>`
+    : showAll[id] && rows.length > (opts.limit || 10) ? `<button class="more" data-more="${id}">少なく表示</button>` : "";
+  return `<div class="hbars">${html}</div>${more}`;
+}
+
+function renderTrend() {
+  const r = periodRange(trendPeriod);
+  const done = BOOKS.filter(b => b.finished && inRange(b.finished_at, r));
+  const totalMin = done.reduce((a, b) => a + (b.length_min || 0), 0);
+
+  const authors = rankBy(done, b => b.authors || []);
+  const narrators = rankBy(done, b => b.narrators || []);
+  const genresTop = rankBy(done, b => [(b.genres || [])[0]]);
+  const genresSub = rankBy(done, b => [(b.genres || []).slice(-1)[0]]);
+
+  // 長さ
+  const buckets = [["5時間未満", 0, 300], ["5〜10時間", 300, 600], ["10〜15時間", 600, 900], ["15時間以上", 900, 1e9]];
+  const lenRows = buckets.map(([name, lo, hi]) => {
+    const c = done.filter(b => (b.length_min || 0) >= lo && (b.length_min || 0) < hi).length;
+    return { name, value: c, label: `<b>${c}</b>冊` };
+  });
+
+  // ペース
+  const buyToDone = done.filter(b => b.purchase_date).map(b => daysBetween(b.purchase_date, b.finished_at)).filter(d => d >= 0);
+  const startToDone = done.filter(b => b.started).map(b => daysBetween(b.started, b.finished_at)).filter(d => d >= 0);
+  const unread = BOOKS.filter(b => !started(b));
+  const months = Object.entries(DATA.monthly_minutes || {}).filter(([m]) => inRange(m + "-15", [r[0].slice(0, 7) + "-01", r[1]]));
+  const monthAvg = months.length ? Math.round(months.reduce((a, [, v]) => a + v, 0) / months.length) : null;
+
+  // 曜日（1日ごとの記録がある日だけ）
+  const wd = [0, 0, 0, 0, 0, 0, 0], wn = [0, 0, 0, 0, 0, 0, 0];
+  const dailyDays = Object.keys(DAILY).filter(d => inRange(d, r));
+  if (dailyDays.length) {
+    const first = dailyDays.sort()[0];
+    for (let d = first; d <= (r[1] < todayJST() ? r[1] : todayJST()); d = addDays(d, 1)) {
+      const w = parse(d).getUTCDay(); wd[w] += DAILY[d] || 0; wn[w] += 1;
+    }
+  }
+  const wdOrder = [1, 2, 3, 4, 5, 6, 0];
+  const wdRows = wdOrder.map(w => {
+    const avg = wn[w] ? Math.round(wd[w] / wn[w]) : 0;
+    return { name: WD[w] + "曜日", value: avg, label: `<b>${length(avg)}</b>` };
+  });
+  const bestWd = wdRows.slice().sort((a, b) => b.value - a.value)[0];
+
+  // ★
+  const rated = BOOKS.filter(b => note(b.asin).stars > 0);
+  function starRank(keyFn) {
+    const m = {};
+    for (const b of rated) for (const k of keyFn(b)) {
+      if (!k) continue;
+      m[k] = m[k] || { name: k, sum: 0, n: 0 };
+      m[k].sum += note(b.asin).stars; m[k].n += 1;
+    }
+    return Object.values(m).map(x => ({ name: x.name, value: x.sum / x.n, label: `<b>★${(x.sum / x.n).toFixed(1)}</b>（${x.n}冊）` }))
+      .sort((a, b) => b.value - a.value || b.label.localeCompare(a.label));
+  }
+
+  // ひとこと
+  const parts = [];
+  if (done.length) {
+    parts.push(`${r[2]}は <b>${done.length}冊</b>（約${Math.round(totalMin / 60)}時間分）聴き終えました。`);
+    if (genresSub[0]) parts.push(`いちばん多いジャンルは <b>${esc(genresSub[0].name)}</b>（${Math.round(genresSub[0].count / done.length * 100)}%）。`);
+    if (authors[0] && authors[0].count > 1) parts.push(`よく聴いた著者は <b>${esc(authors[0].name)}</b>さん（${authors[0].count}冊）`
+      + (narrators[0] && narrators[0].count > 1 ? `、ナレーターは <b>${esc(narrators[0].name)}</b>さん（${narrators[0].count}冊）です。` : "です。"));
+    if (bestWd && bestWd.value > 0) parts.push(`<b>${bestWd.name}</b>によく聴いています。`);
+  } else {
+    parts.push(`${r[2]}に聴き終えた本はまだありません。`);
+  }
+
+  document.getElementById("main").innerHTML = `
+    <div class="yearchips fit">${TREND_PERIODS.map(([k, l]) => `<button data-tp="${k}" aria-pressed="${trendPeriod === k}">${l}</button>`).join("")}</div>
+    <div class="lead">${parts.join("")}</div>
+
+    <div class="panel">
+      <div class="kv">
+        <div><div class="label">聴き終えた本</div><div class="num">${done.length}<small>冊</small></div></div>
+        <div><div class="label">その長さの合計</div><div class="num">${Math.round(totalMin / 60)}<small>時間</small></div></div>
+        <div><div class="label">1冊の平均の長さ</div><div class="num">${done.length ? (Math.round(totalMin / done.length / 6) / 10) : 0}<small>時間</small></div></div>
+        <div><div class="label">月の平均 聴いた時間</div><div class="num">${monthAvg != null ? Math.round(monthAvg / 60) : "—"}<small>${monthAvg != null ? "時間" : ""}</small></div></div>
+      </div>
+    </div>
+
+    <div class="panel"><h3>よく聴いた著者</h3><div class="hint">聴き終えた冊数の多い順・名前を押すとその人の本</div>
+      ${hbars(authors.map(a => ({ name: a.name, value: a.count, label: `<b>${a.count}</b>冊・${hrs(a.min)}` })), { id: "au", search: true })}</div>
+
+    <div class="panel"><h3>よく聴いたナレーター</h3><div class="hint">名前を押すとその人の本</div>
+      ${hbars(narrators.map(a => ({ name: a.name, value: a.count, label: `<b>${a.count}</b>冊・${hrs(a.min)}` })), { id: "na", search: true })}</div>
+
+    <div class="panel"><h3>ジャンル</h3><div class="hint">聴き終えた本に占める割合</div>
+      ${hbars(genresSub.map(g => ({ name: g.name, value: g.count, label: `<b>${Math.round(g.count / Math.max(1, done.length) * 100)}%</b>・${g.count}冊` })), { id: "ge", limit: 8 })}
+      ${genresTop.length > 1 ? `<div class="hint" style="margin-top:14px">大きな分類</div>${hbars(genresTop.map(g => ({ name: g.name, value: g.count, label: `<b>${Math.round(g.count / Math.max(1, done.length) * 100)}%</b>` })), { id: "gt", limit: 5 })}` : ""}</div>
+
+    <div class="panel"><h3>本の長さ</h3><div class="hint">どのくらいの長さの本をよく聴くか</div>
+      ${hbars(lenRows, { id: "len" })}</div>
+
+    <div class="panel"><h3>聴き方のペース</h3>
+      <div class="kv">
+        <div><div class="label">買ってから聴き終えるまで</div><div class="num">${median(buyToDone) ?? "—"}<small>${buyToDone.length ? "日" : ""}</small></div></div>
+        <div><div class="label">聴き始めてから聴き終えるまで</div><div class="num">${median(startToDone) ?? "—"}<small>${startToDone.length ? "日" : ""}</small></div></div>
+        <div><div class="label">まだ聴いていない本</div><div class="num">${unread.length}<small>冊</small></div></div>
+        <div><div class="label">そのうち買って半年以上</div><div class="num">${unread.filter(b => b.purchase_date && daysBetween(b.purchase_date, todayJST()) > 182).length}<small>冊</small></div></div>
+      </div>
+      <div class="hint" style="margin-top:10px">日数は真ん中の値（中央値）です。「聴き始めてから」は記録を始めた${esc(jp(DATA.tracking_since, true))}以降に聴き始めた本だけで、増えていきます。</div>
+      ${dailyDays.length ? `<h3 style="margin-top:16px">曜日ごとの平均</h3>${hbars(wdRows, { id: "wd" })}<div class="hint" style="margin-top:6px">直近${dailyDays.length}日分の記録から</div>` : ""}
+    </div>
+
+    <div class="panel"><h3>★の傾向</h3>
+      ${rated.length >= 3 ? `<div class="hint">★の平均が高い著者</div>${hbars(starRank(b => b.authors || []), { id: "sa", search: true, limit: 5 })}
+        <div class="hint" style="margin-top:14px">★の平均が高いジャンル</div>${hbars(starRank(b => [(b.genres || []).slice(-1)[0]]), { id: "sg", limit: 5 })}`
+      : `<div class="hint">本の詳細画面で★を付けると、ここに「好きな著者・ジャンル」の傾向が出ます（3冊から）。今は${rated.length}冊です。</div>`}
+    </div>`;
+
+  document.querySelectorAll("[data-tp]").forEach(b => b.onclick = () => { trendPeriod = b.dataset.tp; renderTrend(); });
+  document.querySelectorAll("[data-more]").forEach(b => b.onclick = () => { showAll[b.dataset.more] = !showAll[b.dataset.more]; renderTrend(); });
+}
+
 // ---- 詳細（本・シリーズ） ----
 function row(label, value) { return value ? `<div><dt>${label}</dt><dd>${value}</dd></div>` : ""; }
 function nameLinks(names) { return (names || []).map(n => `<button class="link" data-search="${esc(n)}">${esc(n)}</button>`).join(""); }
@@ -687,7 +869,7 @@ document.getElementById("fontbtn").onclick = () => {
 
 // ---- タブ ----
 let tab = "week";
-function rerender() { tab === "week" ? renderWeek() : tab === "all" ? renderAll() : renderSum(); }
+function rerender() { ({ week: renderWeek, all: renderAll, sum: renderSum, trend: renderTrend })[tab](); }
 function setTab(t) {
   tab = t;
   document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === t));
