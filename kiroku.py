@@ -67,7 +67,8 @@ def normalize_item(item: dict) -> dict:
         "authors": _names(item.get("authors")),
         "narrators": _names(item.get("narrators")),
         "series": [
-            {"title": s.get("title"), "sequence": s.get("sequence")}
+            {"asin": s.get("asin"), "title": s.get("title"), "sequence": s.get("sequence")}
+            if s.get("asin") else {"title": s.get("title"), "sequence": s.get("sequence")}
             for s in (item.get("series") or [])
             if s.get("title")
         ],
@@ -136,3 +137,57 @@ def update_state(state: dict, items: list[dict], last_positions: dict, today: st
 
     state["updated_at"] = today
     return state
+
+
+def _minutes(ms) -> int:
+    return round((ms or 0) / 60000)
+
+
+def merge_daily_stats(state: dict, resp: dict) -> None:
+    """日ごとの聴いた時間（ミリ秒）を分にして記録に足す。0分の日は入れない。"""
+    daily = state.setdefault("daily_minutes", {})
+    for row in resp.get("aggregated_daily_listening_stats") or []:
+        day, mins = row.get("interval_identifier"), _minutes(row.get("aggregated_sum"))
+        if day and mins > 0:
+            daily[day] = mins
+    state["daily_minutes"] = dict(sorted(daily.items()))
+
+
+def merge_monthly_stats(state: dict, resp: dict) -> None:
+    monthly = state.setdefault("monthly_minutes", {})
+    for row in resp.get("aggregated_monthly_listening_stats") or []:
+        month, mins = row.get("interval_identifier"), _minutes(row.get("aggregated_sum"))
+        if month and mins > 0:
+            monthly[month] = mins
+    state["monthly_minutes"] = dict(sorted(monthly.items()))
+
+
+def _seq_key(v):
+    try:
+        return (0, float(v.get("sort") or v.get("sequence") or 0))
+    except ValueError:
+        return (1, str(v.get("sequence")))
+
+
+def build_series(series_asin: str, catalog: dict, products: dict, fallback_title: str = "") -> dict:
+    """シリーズの全巻（持っていない巻も含む）を巻順に並べる。
+
+    catalog: catalog/products/{series_asin}?response_groups=relationships の応答
+    products: {asin: catalog の商品情報}（題名・表紙用）
+    """
+    prod = catalog.get("product") or {}
+    children = [
+        r for r in prod.get("relationships") or []
+        if r.get("relationship_to_product") == "child" and r.get("asin")
+    ]
+    children.sort(key=_seq_key)
+    items = []
+    for r in children:
+        p = products.get(r["asin"]) or {}
+        items.append({
+            "asin": r["asin"],
+            "sequence": r.get("sequence"),
+            "title": p.get("title") or r.get("title"),
+            "cover": _cover(p),
+        })
+    return {"asin": series_asin, "title": prod.get("title") or fallback_title, "items": items}

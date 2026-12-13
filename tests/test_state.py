@@ -104,3 +104,44 @@ def test_books_removed_from_library_are_kept():
     state = update_state({}, [item(pct=50)], {}, "2026-12-13")
     state = update_state(state, [], {}, "2026-12-14")
     assert "A1" in state["books"]
+
+
+from kiroku import merge_daily_stats, merge_monthly_stats, build_series
+
+
+def test_normalize_keeps_series_asin():
+    b = normalize_item(item(series=[{"asin": "S1", "title": "シリーズX", "sequence": "2"}]))
+    assert b["series"] == [{"asin": "S1", "title": "シリーズX", "sequence": "2"}]
+
+
+def test_merge_daily_stats_converts_ms_to_minutes_and_keeps_old():
+    state = {"daily_minutes": {"2026-11-01": 30}}
+    resp = {"aggregated_daily_listening_stats": [
+        {"interval_identifier": "2026-12-12", "aggregated_sum": 5_400_000},
+        {"interval_identifier": "2026-12-13", "aggregated_sum": 0},
+    ]}
+    merge_daily_stats(state, resp)
+    assert state["daily_minutes"] == {"2026-11-01": 30, "2026-12-12": 90}
+
+
+def test_merge_monthly_stats():
+    state = {}
+    resp = {"aggregated_monthly_listening_stats": [
+        {"interval_identifier": "2026-11", "aggregated_sum": 36_000_000},
+        {"interval_identifier": "2026-12", "aggregated_sum": 60_000},
+    ]}
+    merge_monthly_stats(state, resp)
+    assert state["monthly_minutes"] == {"2026-11": 600, "2026-12": 1}
+
+
+def test_build_series_orders_children_and_fills_titles():
+    catalog = {"product": {"title": "シリーズX", "relationships": [
+        {"asin": "B3", "relationship_to_product": "child", "relationship_type": "series", "sequence": "3", "sort": "3"},
+        {"asin": "B1", "relationship_to_product": "child", "relationship_type": "series", "sequence": "1", "sort": "1"},
+        {"asin": "P0", "relationship_to_product": "parent", "relationship_type": "series"},
+    ]}}
+    products = {"B3": {"title": "三巻", "product_images": {"500": "c3"}}}
+    s = build_series("S1", catalog, products, fallback_title="X")
+    assert s["title"] == "シリーズX"
+    assert [v["asin"] for v in s["items"]] == ["B1", "B3"]
+    assert s["items"][1] == {"asin": "B3", "sequence": "3", "title": "三巻", "cover": "c3"}

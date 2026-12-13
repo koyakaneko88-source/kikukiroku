@@ -129,16 +129,83 @@
   .summary { color: var(--sub); font-size: 16px; }
   .summary p { margin: .4em 0; }
   .note { color: var(--sub); font-size: 14px; margin-top: 18px; }
+
+  /* 追加分 */
+  header { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  .fontbtn {
+    flex: none; font: inherit; font-size: 15px; font-weight: 700; padding: 8px 12px; margin-top: 4px;
+    border-radius: 12px; border: 2px solid var(--line); background: var(--card); color: var(--ink);
+  }
+  .tabs button { font-size: 18px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 14px; }
+  .panel h3 { font-family: var(--mincho); font-size: 19px; margin: 0 0 10px; }
+  .big { font-size: 30px; font-weight: 800; color: var(--accent); line-height: 1.2; }
+  .big small { font-size: 16px; color: var(--sub); font-weight: 400; margin-left: 4px; }
+  .stats { display: flex; gap: 12px; }
+  .stats > div { flex: 1; }
+  .stats .label { color: var(--sub); font-size: 15px; }
+  .chart { display: flex; align-items: flex-end; gap: 4px; height: 130px; margin-top: 12px; }
+  .chart .col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; min-width: 0; }
+  .chart .v { font-size: 11px; color: var(--sub); margin-bottom: 2px; white-space: nowrap; }
+  .chart .b { width: 100%; max-width: 30px; background: var(--accent); border-radius: 5px 5px 0 0; min-height: 0; }
+  .chart .b.zero { background: var(--line); height: 3px !important; }
+  .chart .k { font-size: 13px; color: var(--sub); margin-top: 4px; }
+  .chart .k.today { color: var(--accent); font-weight: 800; }
+  .chart .f { font-size: 12px; color: var(--green); font-weight: 700; height: 16px; }
+  .stars-sm { color: #d4952b; font-size: 15px; letter-spacing: 1px; margin-left: 4px; }
+  .rate { display: flex; gap: 4px; margin: 6px 0 10px; }
+  .rate button {
+    font: inherit; font-size: 40px; line-height: 1; width: 54px; height: 54px; padding: 0;
+    background: none; border: 0; color: var(--line);
+  }
+  .rate button.on { color: #d4952b; }
+  textarea.memo {
+    width: 100%; font: inherit; font-size: 18px; padding: 12px; min-height: 110px;
+    border-radius: 12px; border: 2px solid var(--line); background: #fff; resize: vertical;
+  }
+  .save {
+    width: 100%; font: inherit; font-size: 19px; font-weight: 700; padding: 14px; margin-top: 10px;
+    border-radius: 999px; border: 0; background: var(--accent); color: #fff;
+  }
+  .save:disabled { opacity: .5; }
+  .saved-msg { text-align: center; font-size: 16px; margin-top: 8px; min-height: 1.6em; }
+  .saved-msg.ok { color: var(--green); font-weight: 700; }
+  .saved-msg.ng { color: #b23a3a; font-weight: 700; }
+  .memo-view { white-space: pre-wrap; font-size: 15px; color: var(--ink); margin-top: 6px;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .link {
+    font: inherit; font-size: 17px; color: var(--accent); background: var(--accent-soft); border: 0;
+    border-radius: 8px; padding: 2px 10px; margin: 2px 4px 2px 0; text-align: left;
+  }
+  .srow { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; font: inherit; color: inherit;
+    padding: 10px 0; border: 0; border-bottom: 1px solid var(--line); background: none; }
+  .srow:last-child { border-bottom: 0; }
+  .srow .vol { flex: none; width: 3.2em; font-weight: 800; color: var(--sub); text-align: center; }
+  .srow img, .srow .ph { flex: none; width: 56px; height: 56px; border-radius: 6px; object-fit: cover; background: var(--line); }
+  .srow .t { flex: 1; min-width: 0; font-size: 16px; }
+  .srow .st { font-size: 14px; font-weight: 700; }
+  .st.done { color: var(--green); } .st.reading { color: var(--accent); } .st.have { color: var(--sub); } .st.no { color: #a39a8f; font-weight: 400; }
+  .srow.notowned .t { color: #a39a8f; }
+  .series-card .next { font-size: 15px; margin-top: 4px; }
+  .yearchips { display: flex; gap: 8px; overflow-x: auto; margin: 12px 0; padding-bottom: 4px; }
+  .yearchips button { flex: none; font: inherit; font-size: 17px; padding: 8px 16px; border-radius: 999px;
+    border: 2px solid var(--line); background: var(--card); color: var(--ink); }
+  .yearchips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+  .section-title { font-family: var(--mincho); font-weight: 600; font-size: 20px; margin: 24px 4px 10px; }
 </style>
 </head>
 <body>
 <header>
-  <h1>きくきろく</h1>
-  <div class="updated" id="updated"></div>
+  <div>
+    <h1>きくきろく</h1>
+    <div class="updated" id="updated"></div>
+  </div>
+  <button class="fontbtn" id="fontbtn">文字 大きく</button>
 </header>
 <nav class="tabs" role="tablist">
-  <button role="tab" id="tab-week" aria-selected="true">今週</button>
-  <button role="tab" id="tab-all" aria-selected="false">これまで</button>
+  <button role="tab" data-tab="week" aria-selected="true">今週</button>
+  <button role="tab" data-tab="all" aria-selected="false">これまで</button>
+  <button role="tab" data-tab="sum" aria-selected="false">まとめ</button>
 </nav>
 <main id="main"></main>
 
@@ -153,9 +220,7 @@ const BOOKS = Object.values(DATA.books || {});
 const WD = ["日", "月", "火", "水", "木", "金", "土"];
 
 // ---- 日付（日本時間の 'YYYY-MM-DD' 文字列で扱う） ----
-function todayJST() {
-  return new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date());
-}
+function todayJST() { return new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date()); }
 function parse(d) { const [y, m, dd] = d.split("-").map(Number); return new Date(Date.UTC(y, m - 1, dd)); }
 function fmt(d) { return d.toISOString().slice(0, 10); }
 function addDays(s, n) { const d = parse(s); d.setUTCDate(d.getUTCDate() + n); return fmt(d); }
@@ -173,16 +238,20 @@ function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 function length(min) {
-  if (!min) return "";
+  if (!min) return "0分";
   const h = Math.floor(min / 60), m = min % 60;
   return h ? `${h}時間${m ? m + "分" : ""}` : `${m}分`;
+}
+function hoursShort(min) {
+  if (!min) return "";
+  return min >= 60 ? `${Math.round(min / 6) / 10}h` : `${min}分`;
 }
 function startedText(b) {
   if (b.started) return jp(b.started);
   if (b.started_before_tracking) return `${jp(DATA.tracking_since)}より前`;
   return "まだ聴いていません";
 }
-function series(b) {
+function seriesText(b) {
   return (b.series || []).map(s => s.sequence ? `${s.title}（${s.sequence}巻）` : s.title).join("、");
 }
 function cover(b, cls) {
@@ -191,15 +260,72 @@ function cover(b, cls) {
 function progress(b) {
   if (b.finished) {
     return `<div class="bar done"><span style="width:100%"></span></div>
-      <div class="pct"><span class="done-label">聴き終えました</span>${b.finished_at ? `　${jpShort(b.finished_at)}` : ""}</div>`;
+      <div class="pct"><span class="done-label">聴き終えました</span>${b.finished_at ? `　${jp(b.finished_at)}` : ""}</div>`;
   }
   const p = Math.max(0, Math.min(100, b.percent || 0));
   return `<div class="bar"><span style="width:${p}%"></span></div><div class="pct">${Math.round(p)}% まで</div>`;
+}
+function started(b) { return b.finished || b.percent > 0; }
+
+// ---- 星とメモ（Googleスプレッドシートに保存。無ければこの端末だけ） ----
+const params = new URLSearchParams(location.search);
+if (params.get("k")) localStorage.setItem("kk_key", params.get("k"));
+const KEY = localStorage.getItem("kk_key") || "";
+const API = KEY ? `https://script.google.com/macros/s/${encodeURIComponent(KEY)}/exec` : "";
+let NOTES = {};
+try { NOTES = JSON.parse(localStorage.getItem("kk_notes") || "{}"); } catch (e) {}
+function note(asin) { return NOTES[asin] || { stars: 0, memo: "" }; }
+function starsSmall(asin) {
+  const n = note(asin).stars;
+  return n ? `<span class="stars-sm" aria-label="星${n}つ">${"★".repeat(n)}</span>` : "";
+}
+async function loadNotes() {
+  if (!API) return;
+  try {
+    const r = await fetch(API, { cache: "no-store" });
+    const data = await r.json();
+    if (data && typeof data === "object" && !data.error) {
+      NOTES = data;
+      localStorage.setItem("kk_notes", JSON.stringify(NOTES));
+      rerender();
+    }
+  } catch (e) { /* 電波が無いときは手元の分を表示 */ }
+}
+async function saveNote(asin, stars, memo) {
+  NOTES[asin] = { stars, memo, updated: new Date().toISOString() };
+  localStorage.setItem("kk_notes", JSON.stringify(NOTES));
+  if (!API) return "local";
+  const b = DATA.books[asin] || {};
+  const r = await fetch(API, {
+    method: "POST",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify({ asin, title: b.title || "", stars, memo }),
+  });
+  const res = await r.json();
+  if (!res.ok) throw new Error(res.error || "保存失敗");
+  return "ok";
 }
 
 // ---- 今週 ----
 let weekStart = mondayOf(todayJST());
 const firstDay = DATA.tracking_since ? mondayOf(DATA.tracking_since) : weekStart;
+const DAILY = DATA.daily_minutes || {};
+
+function weekChart(days) {
+  const mins = days.map(d => DAILY[d] || 0);
+  const total = mins.reduce((a, b) => a + b, 0);
+  const max = Math.max(...mins, 1);
+  const today = todayJST();
+  const cols = days.map((d, i) => `<div class="col">
+      <div class="v">${hoursShort(mins[i])}</div>
+      <div class="b ${mins[i] ? "" : "zero"}" style="height:${Math.round(mins[i] / max * 90)}px"></div>
+      <div class="k ${d === today ? "today" : ""}">${WD[parse(d).getUTCDay()]}</div>
+    </div>`).join("");
+  return `<div class="panel">
+      <div class="stats"><div><div class="label">聴いた時間</div><div class="big">${length(total)}</div></div></div>
+      <div class="chart">${cols}</div>
+    </div>`;
+}
 
 function renderWeek() {
   const end = addDays(weekStart, 6);
@@ -216,7 +342,7 @@ function renderWeek() {
       ${cover(b, "cover")}
       <div class="info">
         <div class="title">${esc(b.title)}</div>
-        <div class="author">${esc((b.authors || []).join("、"))}</div>
+        <div class="author">${esc((b.authors || []).join("、"))}${starsSmall(b.asin)}</div>
         <div class="meta">聞き始め <b>${esc(startedText(b))}</b></div>
         <div class="days" aria-label="聴いた曜日">${dots}</div>
         ${progress(b)}
@@ -224,20 +350,23 @@ function renderWeek() {
     </button>`;
   }).join("");
 
+  const hasDaily = Object.keys(DAILY).length > 0;
   document.getElementById("main").innerHTML = `
     <div class="weeknav">
-      <button id="prev" aria-label="前の週" ${weekStart <= firstDay ? "disabled" : ""}>‹</button>
+      <button id="prev" aria-label="前の週" ${weekStart <= firstDay && !hasDaily ? "disabled" : ""}>‹</button>
       <div class="range">${isThis ? "今週" : "この週"}<small>${jp(weekStart)} 〜 ${jp(end)}</small></div>
       <button id="next" aria-label="次の週" ${isThis ? "disabled" : ""}>›</button>
     </div>
-    ${cards || `<div class="empty">${isThis ? "今週はまだ聴いていません" : "この週は聴いていません"}</div>`}`;
+    ${hasDaily ? weekChart(days) : ""}
+    ${cards || `<div class="empty">${weekStart < firstDay ? "この週の本の記録はありません<br><small>（" + esc(jp(DATA.tracking_since, true)) + "から記録しています）</small>" : isThis ? "今週はまだ聴いていません" : "この週は聴いていません"}</div>`}`;
   document.getElementById("prev").onclick = () => { weekStart = addDays(weekStart, -7); renderWeek(); };
   document.getElementById("next").onclick = () => { weekStart = addDays(weekStart, 7); renderWeek(); };
 }
 
 // ---- これまで ----
-let query = "", filter = "all";
-const FILTERS = [["all", "すべて"], ["reading", "聴いている途中"], ["done", "聴き終えた"], ["unread", "まだ"]];
+let query = "", filter = "all", sort = "recent";
+const FILTERS = [["all", "すべて"], ["reading", "聴いている途中"], ["done", "聴き終えた"], ["unread", "まだ"], ["noted", "★・メモあり"]];
+const SORTS = [["recent", "最近聴いた順"], ["stars", "★の多い順"]];
 
 function sortKey(b) { return b.last_listened || b.finished_at || b.purchase_date || ""; }
 
@@ -246,26 +375,31 @@ function renderAll() {
   const list = BOOKS.filter(b => {
     if (filter === "reading" && (b.finished || !(b.percent > 0))) return false;
     if (filter === "done" && !b.finished) return false;
-    if (filter === "unread" && (b.finished || b.percent > 0)) return false;
+    if (filter === "unread" && started(b)) return false;
+    if (filter === "noted" && !(note(b.asin).stars || note(b.asin).memo)) return false;
     if (!q) return true;
-    const hay = [b.title, b.subtitle, ...(b.authors || []), ...(b.narrators || []), series(b)].join(" ").toLowerCase();
+    const hay = [b.title, b.subtitle, ...(b.authors || []), ...(b.narrators || []), seriesText(b), note(b.asin).memo].join(" ").toLowerCase();
     return hay.includes(q);
-  }).sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
+  });
+  if (sort === "stars") list.sort((a, b) => (note(b.asin).stars - note(a.asin).stars) || sortKey(b).localeCompare(sortKey(a)));
+  else list.sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
 
   let html = "", month = "";
   for (const b of list) {
-    const k = sortKey(b).slice(0, 7);
+    const k = sort === "recent" ? sortKey(b).slice(0, 7) : "";
     if (k && k !== month) {
       month = k;
       html += `<div class="month">${Number(k.slice(0, 4))}年${Number(k.slice(5))}月</div>`;
     }
+    const n = note(b.asin);
     html += `<button class="card" data-asin="${esc(b.asin)}">
       ${cover(b, "cover")}
       <div class="info">
         <div class="title">${esc(b.title)}</div>
-        <div class="author">${esc((b.authors || []).join("、"))}</div>
-        ${b.percent > 0 || b.finished ? `<div class="meta">聞き始め <b>${esc(startedText(b))}</b></div>` : `<div class="meta" style="color:var(--sub)">まだ聴いていません</div>`}
-        ${b.percent > 0 || b.finished ? progress(b) : ""}
+        <div class="author">${esc((b.authors || []).join("、"))}${starsSmall(b.asin)}</div>
+        ${started(b) ? `<div class="meta">聞き始め <b>${esc(startedText(b))}</b></div>` : `<div class="meta" style="color:var(--sub)">まだ聴いていません</div>`}
+        ${started(b) ? progress(b) : ""}
+        ${n.memo ? `<div class="memo-view">📝 ${esc(n.memo)}</div>` : ""}
       </div>
     </button>`;
   }
@@ -273,34 +407,174 @@ function renderAll() {
   const main = document.getElementById("main");
   const keepFocus = document.activeElement && document.activeElement.id === "q";
   main.innerHTML = `
-    <input class="search" id="q" type="search" placeholder="題名・著者・シリーズでさがす" value="${esc(query)}">
+    <input class="search" id="q" type="search" placeholder="題名・著者・ナレーター・メモでさがす" value="${esc(query)}">
     <div class="chips">${FILTERS.map(([k, l]) => `<button data-f="${k}" aria-pressed="${filter === k}">${l}</button>`).join("")}</div>
+    <div class="chips">${SORTS.map(([k, l]) => `<button data-s="${k}" aria-pressed="${sort === k}">${l}</button>`).join("")}</div>
     <div class="count">${list.length} 冊</div>
     ${html || `<div class="empty">見つかりませんでした</div>`}`;
   const input = document.getElementById("q");
   input.oninput = e => { query = e.target.value; renderAll(); };
   if (keepFocus) { input.focus(); input.setSelectionRange(query.length, query.length); }
   main.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { filter = b.dataset.f; renderAll(); });
+  main.querySelectorAll("[data-s]").forEach(b => b.onclick = () => { sort = b.dataset.s; renderAll(); });
 }
 
-// ---- 詳細 ----
+// ---- シリーズ ----
+// Audibleの全巻情報があればそれを、無ければ持っている巻だけでまとめる
+function allSeries() {
+  const out = {};
+  for (const [id, s] of Object.entries(DATA.series || {})) out[id] = { id, title: s.title, items: s.items };
+  for (const b of BOOKS) {
+    for (const s of b.series || []) {
+      const id = s.asin || "t:" + s.title;
+      if (out[id]) continue;
+      out[id] = out[id] || { id, title: s.title, items: [] };
+    }
+  }
+  for (const b of BOOKS) {
+    for (const s of b.series || []) {
+      const id = s.asin || "t:" + s.title;
+      const ser = out[id];
+      if (DATA.series && DATA.series[id]) continue;
+      if (!ser.items.some(v => v.asin === b.asin)) ser.items.push({ asin: b.asin, sequence: s.sequence, title: b.title, cover: b.cover });
+    }
+  }
+  for (const s of Object.values(out)) {
+    if (!(DATA.series && DATA.series[s.id])) s.items.sort((a, b) => parseFloat(a.sequence || 0) - parseFloat(b.sequence || 0));
+  }
+  return out;
+}
+function seriesStatus(v) {
+  const b = DATA.books[v.asin];
+  if (!b) return { cls: "no", text: "まだ持っていません", owned: false };
+  if (b.finished) return { cls: "done", text: "聴き終えた", owned: true };
+  if (b.percent > 0) return { cls: "reading", text: `聴いている途中（${Math.round(b.percent)}%）`, owned: true };
+  return { cls: "have", text: "持っている・まだ聴いていない", owned: true };
+}
+function seriesSummary(s) {
+  const done = s.items.filter(v => DATA.books[v.asin] && DATA.books[v.asin].finished).length;
+  const next = s.items.find(v => !(DATA.books[v.asin] && DATA.books[v.asin].finished));
+  const last = Math.max(0, ...s.items.map(v => DATA.books[v.asin] ? sortKey(DATA.books[v.asin]) : "").map(x => x ? Date.parse(x) : 0));
+  return { done, next, last };
+}
+
+// ---- まとめ ----
+let sumYear = Number(todayJST().slice(0, 4));
+
+function renderSum() {
+  const monthly = DATA.monthly_minutes || {};
+  const finishedBy = {};
+  for (const b of BOOKS) if (b.finished && b.finished_at) {
+    const m = b.finished_at.slice(0, 7);
+    finishedBy[m] = (finishedBy[m] || 0) + 1;
+  }
+  const years = [...new Set([...Object.keys(monthly), ...Object.keys(finishedBy)].map(m => Number(m.slice(0, 4))))].sort((a, b) => b - a);
+  if (!years.includes(sumYear) && years.length) sumYear = years[0];
+
+  const months = [...Array(12)].map((_, i) => `${sumYear}-${String(i + 1).padStart(2, "0")}`);
+  const mins = months.map(m => monthly[m] || 0);
+  const fins = months.map(m => finishedBy[m] || 0);
+  const yearMin = mins.reduce((a, b) => a + b, 0);
+  const yearFin = fins.reduce((a, b) => a + b, 0);
+  const max = Math.max(...mins, 1);
+  const thisMonth = todayJST().slice(0, 7);
+  const hasMin = Object.keys(monthly).length > 0;
+  const cols = months.map((m, i) => `<div class="col">
+      <div class="v">${hasMin ? hoursShort(mins[i]).replace(/\.\dh$/, "h") : ""}</div>
+      <div class="b ${mins[i] || (!hasMin && fins[i]) ? "" : "zero"}" style="height:${hasMin ? Math.round(mins[i] / max * 70) : fins[i] * 12}px"></div>
+      <div class="k ${m === thisMonth ? "today" : ""}">${i + 1}</div>
+      <div class="f">${fins[i] ? fins[i] + "冊" : ""}</div>
+    </div>`).join("");
+
+  const totalFin = BOOKS.filter(b => b.finished).length;
+  const totalMin = Object.values(monthly).reduce((a, b) => a + b, 0);
+
+  const series = Object.values(allSeries())
+    .map(s => ({ ...s, ...seriesSummary(s) }))
+    .filter(s => s.items.some(v => DATA.books[v.asin]))
+    .sort((a, b) => b.last - a.last);
+  const seriesHtml = series.map(s => {
+    const nb = s.next && DATA.books[s.next.asin];
+    const nextText = !s.next ? `<span class="st done">全巻 聴き終えました</span>`
+      : `次は ${s.next.sequence ? esc(s.next.sequence) + "巻" : ""}「${esc(s.next.title || "")}」<span class="st ${seriesStatus(s.next).cls}">（${nb ? (nb.percent > 0 ? "聴いている途中" : "持っています") : "まだ持っていません"}）</span>`;
+    return `<button class="card series-card" data-series="${esc(s.id)}">
+      ${cover(s.items.find(v => v.cover) || {}, "cover")}
+      <div class="info">
+        <div class="title">${esc(s.title)}</div>
+        <div class="author">全${s.items.length}巻のうち ${s.done}巻 聴き終えた</div>
+        <div class="bar done"><span style="width:${Math.round(s.done / Math.max(1, s.items.length) * 100)}%"></span></div>
+        <div class="next">${nextText}</div>
+      </div>
+    </button>`;
+  }).join("");
+
+  document.getElementById("main").innerHTML = `
+    <div class="yearchips">${years.map(y => `<button data-y="${y}" aria-pressed="${y === sumYear}">${y}年</button>`).join("")}</div>
+    <div class="panel">
+      <h3>${sumYear}年</h3>
+      <div class="stats">
+        <div><div class="label">聴き終えた本</div><div class="big">${yearFin}<small>冊</small></div></div>
+        ${hasMin ? `<div><div class="label">聴いた時間</div><div class="big">${Math.round(yearMin / 60)}<small>時間</small></div></div>` : ""}
+      </div>
+      <div class="chart">${cols}</div>
+      <div class="pct" style="text-align:center">${hasMin ? "棒は月ごとの聴いた時間、緑の数字は聴き終えた冊数" : "棒は月ごとの聴き終えた冊数"}</div>
+    </div>
+    <div class="panel">
+      <h3>これまで全部</h3>
+      <div class="stats">
+        <div><div class="label">聴き終えた本</div><div class="big">${totalFin}<small>冊</small></div></div>
+        ${hasMin ? `<div><div class="label">聴いた時間</div><div class="big">${Math.round(totalMin / 60)}<small>時間</small></div></div>` : `<div><div class="label">持っている本</div><div class="big">${BOOKS.length}<small>冊</small></div></div>`}
+      </div>
+    </div>
+    ${seriesHtml ? `<div class="section-title">シリーズ</div>${seriesHtml}` : ""}`;
+  document.querySelectorAll("[data-y]").forEach(b => b.onclick = () => { sumYear = Number(b.dataset.y); renderSum(); });
+}
+
+// ---- 詳細（本・シリーズ） ----
 function row(label, value) { return value ? `<div><dt>${label}</dt><dd>${value}</dd></div>` : ""; }
+function nameLinks(names) { return (names || []).map(n => `<button class="link" data-search="${esc(n)}">${esc(n)}</button>`).join(""); }
+
+function showSheet(html, state, push) {
+  document.getElementById("detail").innerHTML = html;
+  const sheet = document.getElementById("sheet");
+  sheet.classList.add("open"); sheet.scrollTop = 0;
+  document.body.style.overflow = "hidden";
+  if (push) history.pushState(state, "", location.search + "#" + state.id);
+}
+function closeSheet() {
+  document.getElementById("sheet").classList.remove("open");
+  document.body.style.overflow = "";
+}
 
 function openBook(asin, push = true) {
   const b = DATA.books[asin];
   if (!b) return;
   const days = (b.listened_days || []).slice().reverse();
-  document.getElementById("detail").innerHTML = `
+  const n = note(asin);
+  const seriesLinks = (b.series || []).map(s => {
+    const id = s.asin || "t:" + s.title;
+    return `<button class="link" data-series="${esc(id)}">${esc(s.title)}${s.sequence ? `（${esc(s.sequence)}巻）` : ""} ›</button>`;
+  }).join("");
+  showSheet(`
     ${b.cover ? `<img class="big-cover" src="${esc(b.cover)}" alt="">` : ""}
     <h2>${esc(b.title)}</h2>
     ${b.subtitle ? `<div class="subtitle">${esc(b.subtitle)}</div>` : ""}
-    ${b.percent > 0 || b.finished ? progress(b) : ""}
+    ${started(b) ? progress(b) : ""}
+
+    <div class="panel" style="margin-top:16px">
+      <h3>わたしの評価とメモ</h3>
+      <div class="rate" id="rate">${[1, 2, 3, 4, 5].map(i => `<button data-star="${i}" class="${i <= n.stars ? "on" : ""}" aria-label="星${i}つ">★</button>`).join("")}</div>
+      <textarea class="memo" id="memo" maxlength="1000" placeholder="感想や、覚えておきたいことを書けます">${esc(n.memo)}</textarea>
+      <button class="save" id="save">保存する</button>
+      <div class="saved-msg" id="savedmsg"></div>
+    </div>
+
     <dl>
-      ${row("著者", esc((b.authors || []).join("、")))}
-      ${row("ナレーター", esc((b.narrators || []).join("、")))}
+      ${row("著者", nameLinks(b.authors))}
+      ${row("ナレーター", nameLinks(b.narrators))}
       ${row("ジャンル", esc((b.genres || []).join(" › ")))}
-      ${row("シリーズ", esc(series(b)))}
-      ${row("長さ", esc(length(b.length_min)))}
+      ${row("シリーズ", seriesLinks)}
+      ${row("長さ", b.length_min ? esc(length(b.length_min)) : "")}
     </dl>
     <dl>
       ${row("購入した日", esc(jp(b.purchase_date, true)))}
@@ -310,35 +584,105 @@ function openBook(asin, push = true) {
       ${row("聴いた日", days.length ? `<div class="daylist">${days.map(d => `<span>${jpShort(d)}</span>`).join("")}</div>` : "")}
     </dl>
     ${b.summary ? `<div class="summary"><p>${esc(b.summary.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim())}</p></div>` : ""}
-    <p class="note">「聞き始め」と「聴いた日」は、${esc(jp(DATA.tracking_since, true))}から毎日記録しています。</p>`;
-  const sheet = document.getElementById("sheet");
-  sheet.classList.add("open"); sheet.scrollTop = 0;
-  document.body.style.overflow = "hidden";
-  if (push) history.pushState({ asin }, "", "#" + asin);
+    <p class="note">「聞き始め」と「聴いた日」は、${esc(jp(DATA.tracking_since, true))}から毎日記録しています。著者やナレーターの名前を押すと、その人の本を探せます。</p>`,
+    { view: "book", id: asin }, push);
+
+  let stars = n.stars;
+  const rate = document.getElementById("rate");
+  rate.querySelectorAll("button").forEach(btn => btn.onclick = () => {
+    const v = Number(btn.dataset.star);
+    stars = stars === v ? 0 : v;  // 同じ星をもう一度押すと消える
+    rate.querySelectorAll("button").forEach(x => x.classList.toggle("on", Number(x.dataset.star) <= stars));
+  });
+  document.getElementById("save").onclick = async () => {
+    const btn = document.getElementById("save"), msg = document.getElementById("savedmsg");
+    btn.disabled = true; msg.className = "saved-msg"; msg.textContent = "保存しています…";
+    try {
+      const r = await saveNote(asin, stars, document.getElementById("memo").value.trim());
+      msg.className = "saved-msg ok";
+      msg.textContent = r === "local" ? "このiPhoneに保存しました" : "保存しました ✓";
+    } catch (e) {
+      msg.className = "saved-msg ng";
+      msg.textContent = "保存できませんでした。電波のよいところでもう一度押してください";
+    }
+    btn.disabled = false;
+  };
 }
-function closeBook() {
-  document.getElementById("sheet").classList.remove("open");
-  document.body.style.overflow = "";
+
+function openSeries(id, push = true) {
+  const s = allSeries()[id];
+  if (!s) return;
+  const sum = seriesSummary(s);
+  const rows = s.items.map(v => {
+    const st = seriesStatus(v);
+    const img = v.cover ? `<img src="${esc(v.cover)}" alt="" loading="lazy">` : `<div class="ph"></div>`;
+    const inner = `<div class="vol">${v.sequence ? esc(v.sequence) + "巻" : ""}</div>${img}
+      <div class="t">${esc(v.title || "")}<div class="st ${st.cls}">${st.text}</div></div>`;
+    return st.owned ? `<button class="srow" data-asin="${esc(v.asin)}">${inner}</button>` : `<div class="srow notowned">${inner}</div>`;
+  }).join("");
+  showSheet(`
+    <h2>${esc(s.title)}</h2>
+    <div class="subtitle">全${s.items.length}巻のうち ${sum.done}巻 聴き終えた</div>
+    <div class="panel">${rows}</div>
+    ${DATA.series && DATA.series[id] ? "" : `<p class="note">持っている巻だけを表示しています。</p>`}`,
+    { view: "series", id }, push);
 }
-document.getElementById("close").onclick = () => history.state && history.state.asin ? history.back() : closeBook();
-window.addEventListener("popstate", e => e.state && e.state.asin ? openBook(e.state.asin, false) : closeBook());
-document.getElementById("main").addEventListener("click", e => {
-  const c = e.target.closest(".card");
+
+function openView(st) {
+  if (!st) return closeSheet();
+  if (st.view === "book") openBook(st.id, false);
+  if (st.view === "series") openSeries(st.id, false);
+}
+document.getElementById("close").onclick = () => history.state && history.state.view ? history.back() : closeSheet();
+window.addEventListener("popstate", e => openView(e.state));
+
+document.addEventListener("click", e => {
+  const s = e.target.closest("[data-search]");
+  if (s) {
+    query = s.dataset.search; filter = "all";
+    if (history.state && history.state.view) {
+      // 詳細を閉じてから「これまで」で検索
+      const back = () => { window.removeEventListener("popstate", back); setTab("all"); };
+      window.addEventListener("popstate", back);
+      history.back();
+    } else setTab("all");
+    return;
+  }
+  const ser = e.target.closest("[data-series]");
+  if (ser) return openSeries(ser.dataset.series);
+  const c = e.target.closest("[data-asin]");
   if (c) openBook(c.dataset.asin);
 });
 
+// ---- 文字の大きさ ----
+const ZOOMS = [1, 1.15, 1.3];
+let zoom = Number(localStorage.getItem("kk_zoom") || 1);
+function applyZoom() {
+  document.body.style.zoom = zoom;
+  document.getElementById("fontbtn").textContent = zoom >= ZOOMS[ZOOMS.length - 1] ? "文字 ふつう" : "文字 大きく";
+}
+document.getElementById("fontbtn").onclick = () => {
+  zoom = ZOOMS[(ZOOMS.indexOf(zoom) + 1) % ZOOMS.length] || 1;
+  localStorage.setItem("kk_zoom", zoom);
+  applyZoom();
+};
+
 // ---- タブ ----
+let tab = "week";
+function rerender() { tab === "week" ? renderWeek() : tab === "all" ? renderAll() : renderSum(); }
 function setTab(t) {
-  document.getElementById("tab-week").setAttribute("aria-selected", t === "week");
-  document.getElementById("tab-all").setAttribute("aria-selected", t === "all");
-  t === "week" ? renderWeek() : renderAll();
+  tab = t;
+  document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === t));
+  rerender();
   window.scrollTo(0, 0);
 }
-document.getElementById("tab-week").onclick = () => setTab("week");
-document.getElementById("tab-all").onclick = () => setTab("all");
+document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => setTab(b.dataset.tab));
 
 document.getElementById("updated").textContent = DATA.updated_at ? `${jp(DATA.updated_at)} 更新` : "まだデータがありません";
+applyZoom();
+history.replaceState(null, "", location.pathname + location.search);
 setTab("week");
+loadNotes();
 </script>
 </body>
 </html>

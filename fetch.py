@@ -16,7 +16,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from kiroku import JST, update_state
+from kiroku import JST, build_series, merge_daily_stats, merge_monthly_stats, update_state
 
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "data" / "state.json"
@@ -77,6 +77,92 @@ def fetch_last_positions(client, asins: list[str]) -> dict:
     return out
 
 
+def safe(label, fn, *args):
+    """追加情報の取得は失敗しても全体を止めない。"""
+    try:
+        return fn(*args)
+    except Exception as e:
+        print(f"warn: {label} 取得失敗 ({type(e).__name__}: {e})", file=sys.stderr)
+        return None
+
+
+DEBUG: dict = {}
+
+
+def fetch_stats(client, state: dict, today: dt.date) -> None:
+    start = (today - dt.timedelta(days=59)).isoformat()
+    r = client.get(
+        "1.0/stats/aggregates",
+        daily_listening_interval_duration="60",
+        daily_listening_interval_start_date=start,
+        store="Audible",
+    )
+    DEBUG["daily"] = r
+    merge_daily_stats(state, r)
+
+    if state.get("monthly_minutes"):
+        years = sorted({today.year, (today - dt.timedelta(days=31)).year})
+    else:  # 初回は購入した最初の年から全部
+        first = min((b.get("purchase_date") or today.isoformat())[:4] for b in state["books"].values())
+        years = range(int(first), today.year + 1)
+    for y in years:
+        r = client.get(
+            "1.0/stats/aggregates",
+            monthly_listening_interval_duration="12",
+            monthly_listening_interval_start_date=f"{y}-01",
+            store="Audible",
+        )
+        DEBUG.setdefault("monthly", r)
+        merge_monthly_stats(state, r)
+
+
+def fetch_series(client, state: dict, today: str) -> None:
+    """シリーズの全巻一覧（1日1回）。"""
+    if state.get("series_updated") == today:
+        return
+    wanted = {}
+    for b in state["books"].values():
+        for s in b.get("series") or []:
+            if s.get("asin"):
+                wanted[s["asin"]] = s.get("title") or ""
+    owned = set(state["books"])
+    catalogs = {}
+    for sasin in wanted:
+        try:
+            catalogs[sasin] = client.get(f"1.0/catalog/products/{sasin}", response_groups="relationships,product_attrs")
+        except Exception as e:
+            print(f"warn: シリーズ {sasin} 取得失敗 ({e})", file=sys.stderr)
+    DEBUG["series"] = next(iter(catalogs.values()), None)
+
+    missing = sorted({
+        r["asin"]
+        for c in catalogs.values()
+        for r in (c.get("product") or {}).get("relationships") or []
+        if r.get("relationship_to_product") == "child" and r.get("asin") and r["asin"] not in owned
+    })
+    products = {}
+    for i in range(0, len(missing), 40):
+        chunk = missing[i : i + 40]
+        try:
+            r = client.get("1.0/catalog/products", asins=",".join(chunk),
+                           response_groups="product_attrs,media", image_sizes="500")
+            for p in r.get("products") or []:
+                products[p["asin"]] = p
+        except Exception as e:
+            print(f"warn: 未購入の巻の情報 取得失敗 ({e})", file=sys.stderr)
+    for asin, b in state["books"].items():  # 持っている巻はライブラリの情報を使う
+        products.setdefault(asin, {"title": b["title"], "product_images": {"500": b.get("cover")}})
+
+    series = {}
+    for sasin, cat in catalogs.items():
+        s = build_series(sasin, cat, products, fallback_title=wanted[sasin])
+        if s["items"]:
+            series[sasin] = s
+    if series:
+        state["series"] = series
+        state["series_updated"] = today
+
+
 def build_page(state: dict) -> None:
     html = TEMPLATE.read_text(encoding="utf-8")
     data = json.dumps(state, ensure_ascii=False).replace("</", "<\\/")
@@ -97,8 +183,14 @@ def main() -> None:
             # 聴いていない本は再生日時が無いので、進み具合のある本だけ問い合わせる
             asins = [it["asin"] for it in items if (it.get("percent_complete") or 0) > 0 or it.get("is_finished")]
             positions = fetch_last_positions(client, asins)
-        today = dt.datetime.now(JST).date().isoformat()
-        state = update_state(state, items, positions, today)
+            today_d = dt.datetime.now(JST).date()
+            today = today_d.isoformat()
+            state = update_state(state, items, positions, today)
+            safe("聴いた時間", fetch_stats, client, state, today_d)
+            safe("シリーズ", fetch_series, client, state, today)
+        # 取得結果の形を確かめるための一時ファイル（確認が済んだら消す）
+        (ROOT / "data" / "debug.json").write_text(
+            json.dumps(DEBUG, ensure_ascii=False, indent=1)[:20000], encoding="utf-8")
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"{len(items)} 冊を取得しました（{today}）")
