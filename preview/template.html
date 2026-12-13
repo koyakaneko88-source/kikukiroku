@@ -279,6 +279,95 @@
   .cols .c.best .v { color: var(--accent); }
   .cols .k { font-size: calc(13px * var(--fs)); color: var(--sub); margin-top: 6px; text-align: center; line-height: 1.3; white-space: nowrap; }
   .cols .c.best .k { color: var(--ink); font-weight: 700; }
+
+  /* ---- 本棚 ---- */
+  .tabs button { font-size: min(16px, 3.9vw); }
+  .room { margin: 4px -16px -8px; padding: 26px 0 40px; background: radial-gradient(120% 60% at 50% 0%, #2a1d14 0%, #120c08 55%, #0a0705 100%);
+    min-height: 70vh; }
+  .room h2 { margin: 0; text-align: center; font-family: var(--mincho); color: #d9b46a; font-size: 30px; letter-spacing: .32em; font-weight: 600;
+    text-shadow: 0 1px 0 #6d531f, 0 0 18px rgba(217,180,106,.25); }
+  .room .sub { text-align: center; color: #9b8462; font-size: calc(13px * var(--fs)); margin: 6px 0 22px; letter-spacing: .1em; }
+  .shelf { margin: 0 0 34px; }
+  .shelf-label { display: flex; justify-content: space-between; padding: 0 20px 6px; color: #c9ab78; font-family: var(--mincho);
+    font-size: calc(15px * var(--fs)); }
+  .shelf-label small { color: #8c785a; font-family: var(--gothic); font-size: calc(12px * var(--fs)); }
+  .row { display: flex; align-items: flex-end; gap: 3px; padding: 14px 18px 0; overflow-x: auto; scrollbar-width: none;
+    -webkit-box-reflect: below 16px linear-gradient(transparent 62%, rgba(255,255,255,.16)); }
+  .row::-webkit-scrollbar { display: none; }
+  .spine { position: relative; flex: none; border: 0; padding: 10px 0 8px; margin: 0; cursor: pointer; color: #f1e6cf;
+    border-radius: 3px 3px 1px 1px; font: inherit; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    box-shadow: inset 2px 0 2px rgba(255,255,255,.18), inset -3px 0 4px rgba(0,0,0,.45), 0 -1px 0 rgba(255,255,255,.08);
+    transition: transform .25s ease; transform-origin: bottom center; }
+  .spine::before, .spine::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: rgba(217,180,106,.55); }
+  .spine::before { top: 7px; } .spine::after { bottom: 22px; }
+  .spine:active, .spine:focus-visible { transform: translateY(-10px); outline: none; }
+  .spine .t { writing-mode: vertical-rl; font-family: var(--mincho); font-size: 13px; line-height: 1; letter-spacing: .08em;
+    overflow: hidden; max-height: calc(100% - 26px); white-space: nowrap; text-overflow: ellipsis; margin-top: 4px;
+    text-shadow: 0 1px 1px rgba(0,0,0,.5); }
+  .spine .d { font-size: 9px; color: #e2c27e; letter-spacing: 0; white-space: nowrap; }
+  .spine.reading { box-shadow: inset 2px 0 2px rgba(255,255,255,.18), inset -3px 0 4px rgba(0,0,0,.45), 0 0 0 1.5px #d9b46a; }
+  .board { height: 16px; margin: 0 10px; border-radius: 2px; position: relative; z-index: 1;
+    background: linear-gradient(180deg, #8a5a32 0%, #6b4423 35%, #4a2d17 100%);
+    box-shadow: 0 10px 18px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,220,170,.25); }
+  .board::after { content: ""; position: absolute; inset: 0; border-radius: 2px; opacity: .35;
+    background: repeating-linear-gradient(90deg, transparent 0 37px, rgba(40,20,8,.5) 37px 38px, transparent 38px 91px, rgba(40,20,8,.35) 91px 92px); }
+  .reflect-gap { height: 26px; }
+
+  /* ---- 本（表紙・ページ） ---- */
+  .flip { position: fixed; inset: 0; z-index: 30; background: radial-gradient(100% 70% at 50% 30%, #2a1d14, #0a0705 75%);
+    display: none; flex-direction: column; align-items: center; padding: calc(env(safe-area-inset-top) + 10px) 10px 20px; overflow: hidden; }
+  .flip.open { display: flex; }
+  .flip .fbar { width: 100%; max-width: 900px; display: flex; align-items: center; gap: 10px; }
+  .flip .back { font: inherit; font-size: 16px; font-weight: 700; color: #f1e6cf; background: rgba(255,255,255,.08); border: 1px solid rgba(217,180,106,.4);
+    border-radius: 999px; padding: 9px 16px; }
+  .flip .when { flex: 1; text-align: center; color: #d9b46a; font-family: var(--mincho); font-size: calc(15px * var(--fs)); padding-right: 40px; }
+  .stage { flex: 1; width: 100%; display: grid; place-items: center; perspective: 1800px; touch-action: pan-y; }
+  .book { position: relative; transform-style: preserve-3d; }
+  .page, .leaf .face { position: absolute; top: 0; width: var(--pw); height: var(--ph); overflow: hidden;
+    background: linear-gradient(180deg, #f6ecd6, #efe1c2); color: #2b2118; }
+  .page.l, .leaf.l { left: 0; } .page.r, .leaf.r { left: var(--pw); }
+  .single .page.r, .single .leaf.r { left: 0; }
+  .page.l::after, .face.l::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(270deg, rgba(60,35,10,.28), transparent 9%); }
+  .page.r::after, .face.r::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(90deg, rgba(60,35,10,.28), transparent 9%); }
+  .single .page.r::after, .single .face.r::after { background: linear-gradient(90deg, rgba(60,35,10,.18), transparent 5%); }
+  .book .page, .leaf .face { box-shadow: 0 18px 40px rgba(0,0,0,.55); }
+  .leaf { position: absolute; top: 0; width: var(--pw); height: var(--ph); transform-style: preserve-3d; transform-origin: left center;
+    transition: transform .7s cubic-bezier(.3,.1,.25,1); }
+  .leaf .face { left: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+  .leaf .face.back { transform: rotateY(180deg); }
+  .pg { position: absolute; inset: 0; padding: 22px 20px 30px 24px; overflow-y: auto; font-size: calc(15px * var(--fs)); line-height: 1.75; }
+  .pg h4 { font-family: var(--mincho); font-size: calc(19px * var(--fs)); margin: 0 0 12px; line-height: 1.4; color: #3a2a1c; }
+  .pg ul { margin: 0; padding-left: 1.1em; }
+  .pg li { margin-bottom: 6px; }
+  .pg .k { color: #8a7458; font-size: calc(12px * var(--fs)); display: block; line-height: 1.3; }
+  .pg .dc::first-letter { float: left; font-family: var(--mincho); font-size: 3.4em; line-height: .9; padding: 4px 8px 0 0; color: #c4622d; font-weight: 700; }
+  .pg .stars { color: #c98a1f; font-size: 30px; letter-spacing: 4px; }
+  .pg .stars .off { color: #d9c9a8; }
+  .pg .memo { white-space: pre-wrap; font-family: var(--mincho); }
+  .pg .btn { display: inline-block; margin-top: 14px; font: inherit; font-weight: 700; color: #fff; background: #b5562f; border: 0;
+    border-radius: 999px; padding: 10px 18px; }
+  .pg .folio { position: absolute; bottom: 10px; left: 0; right: 0; text-align: center; color: #a08b6a; font-size: 12px; }
+  .pg .days { display: flex; flex-wrap: wrap; gap: 5px; }
+  .pg .days span { background: #e7d6b3; border-radius: 6px; padding: 1px 8px; font-size: calc(13px * var(--fs)); }
+  .bcover { position: absolute; top: 0; left: 0; width: var(--pw); height: var(--ph); border: 0; padding: 0; font: inherit; cursor: pointer;
+    border-radius: 4px 10px 10px 4px; color: #d9b46a; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+    background: linear-gradient(90deg, rgba(0,0,0,.35) 0 10px, transparent 14px), linear-gradient(160deg, #2c2150 0%, #1a1838 55%, #111329 100%);
+    box-shadow: 0 22px 50px rgba(0,0,0,.7), inset 0 0 0 7px #1a1838, inset 0 0 0 8.5px rgba(217,180,106,.55);
+    transform-origin: left center; transition: transform .8s cubic-bezier(.3,.1,.25,1), opacity .8s; }
+  .bcover .brand { font-family: var(--mincho); letter-spacing: .35em; font-size: 15px; }
+  .bcover img { width: 58%; aspect-ratio: 1; object-fit: cover; border-radius: 3px; box-shadow: 0 6px 18px rgba(0,0,0,.6); border: 2px solid rgba(217,180,106,.6); }
+  .bcover .ct { font-family: var(--mincho); font-size: calc(18px * var(--fs)); color: #f1e2bd; padding: 0 22px; line-height: 1.5;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .bcover .cd { font-size: 14px; color: #bfa36a; }
+  .bcover .tap { font-size: 12px; color: #8f7d5a; }
+  .bcover.opened { transform: rotateY(-110deg); opacity: 0; pointer-events: none; }
+  .nav { display: flex; gap: 14px; align-items: center; margin-top: 10px; color: #bfa36a; font-size: 14px; }
+  .nav button { font: inherit; font-size: 22px; width: 52px; height: 52px; border-radius: 50%; color: #f1e6cf;
+    background: rgba(255,255,255,.08); border: 1px solid rgba(217,180,106,.4); }
+  .nav button:disabled { opacity: .25; }
+  @media (prefers-reduced-motion: reduce) { .leaf, .bcover, .spine { transition: none; } }
 </style>
 </head>
 <body>
@@ -294,12 +383,19 @@
   <button role="tab" data-tab="all" aria-selected="false">これまで</button>
   <button role="tab" data-tab="sum" aria-selected="false">まとめ</button>
   <button role="tab" data-tab="trend" aria-selected="false">傾向</button>
+  <button role="tab" data-tab="shelf" aria-selected="false">本棚</button>
 </nav>
 <main id="main"></main>
 
 <div class="sheet" id="sheet" role="dialog" aria-modal="true">
   <div class="sheet-top"><button class="close" id="close">‹ もどる</button></div>
   <div class="detail" id="detail"></div>
+</div>
+
+<div class="flip" id="flip" role="dialog" aria-modal="true">
+  <div class="fbar"><button class="back" id="flipBack">← 本棚に戻る</button><div class="when" id="flipWhen"></div></div>
+  <div class="stage" id="stage"></div>
+  <div class="nav"><button id="fPrev" aria-label="前のページ">‹</button><span id="fPos"></span><button id="fNext" aria-label="次のページ">›</button></div>
 </div>
 
 <script>
@@ -808,6 +904,167 @@ function renderTrend() {
   document.querySelectorAll("[data-more]").forEach(b => b.onclick = () => { showAll[b.dataset.more] = !showAll[b.dataset.more]; renderTrend(); });
 }
 
+// ---- 本棚 ----
+const SPINE_COLORS = ["#2b4a7e", "#6b4226", "#2f5d46", "#57386f", "#1f2c52", "#7a2f2f", "#3b5a6b", "#7d6233", "#4a3b5c", "#2d4f3a"];
+function hash(s) { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
+function spine(b, dateLabel) {
+  const h = hash(b.asin);
+  const w = Math.max(20, Math.min(34, Math.round((b.length_min || 480) / 28)));
+  const ht = 132 + (h % 5) * 8;
+  const c = SPINE_COLORS[h % SPINE_COLORS.length];
+  return `<button class="spine ${b.finished ? "" : "reading"}" data-book="${esc(b.asin)}" aria-label="${esc(b.title)}"
+    style="width:${w}px;height:${ht}px;background:linear-gradient(90deg, ${c} 0%, ${c} 70%, rgba(0,0,0,.25) 100%), ${c}">
+    <span class="t">${esc(b.title)}</span><span class="d">${esc(dateLabel)}</span></button>`;
+}
+function renderShelf() {
+  const reading = BOOKS.filter(b => !b.finished && b.percent > 0).sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
+  const byMonth = {};
+  for (const b of BOOKS.filter(b => b.finished && b.finished_at)) (byMonth[b.finished_at.slice(0, 7)] ||= []).push(b);
+  const months = Object.keys(byMonth).sort().reverse();
+  const shelf = (label, count, books, dateFn) => `<section class="shelf">
+      <div class="shelf-label"><span>${label}</span><small>${count}冊</small></div>
+      <div class="row">${books.map(b => spine(b, dateFn(b))).join("")}</div>
+      <div class="board"></div><div class="reflect-gap"></div></section>`;
+  let html = "";
+  if (reading.length) html += shelf("いま聴いている本", reading.length, reading, b => `${Math.round(b.percent)}%`);
+  for (const m of months) {
+    const list = byMonth[m].sort((a, b) => a.finished_at.localeCompare(b.finished_at));
+    html += shelf(`${Number(m.slice(0, 4))}年${Number(m.slice(5))}月`, list.length, list, b => jpShort(b.finished_at));
+  }
+  document.getElementById("main").innerHTML = `<div class="room">
+      <h2>BOOKSHELF</h2><div class="sub">聴き終えた本が、月ごとに並びます</div>
+      ${html || `<div class="sub">聴き終えた本はまだありません</div>`}</div>`;
+}
+
+// 本を開く：表紙 → ページ（めくり）
+let FB = null;
+function bookPages(b) {
+  const n = note(b.asin);
+  const rows = [["著者", (b.authors || []).join("、")], ["ナレーター", (b.narrators || []).join("、")],
+    ["ジャンル", (b.genres || []).slice(-1)[0]], ["シリーズ", seriesText(b)], ["長さ", b.length_min ? length(b.length_min) : ""],
+    ["購入した日", jp(b.purchase_date, true)], ["聞き始め", startedText(b)],
+    ["聴き終えた日", b.finished ? (b.finished_at ? jp(b.finished_at, true) : "記録より前") : `まだ（${Math.round(b.percent || 0)}%）`]]
+    .filter(r => r[1]);
+  const summary = (b.summary || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  const days = (b.listened_days || []).slice().reverse();
+  return [
+    `<h4>この本の記録</h4><ul style="list-style:none;padding:0">${rows.map(([k, v]) => `<li><span class="k">${k}</span>${esc(v)}</li>`).join("")}</ul>`,
+    `<h4>${esc(b.title)}</h4><p class="dc">${esc(summary || "あらすじの情報はありません。")}</p>`,
+    `<h4>わたしの評価とメモ</h4>
+      <div class="stars">${[1, 2, 3, 4, 5].map(i => `<span class="${i <= n.stars ? "" : "off"}">★</span>`).join("")}</div>
+      <p class="memo">${n.memo ? esc(n.memo) : "まだメモはありません。"}</p>
+      <button class="btn" data-edit="${esc(b.asin)}">★とメモを書く・直す</button>`,
+    `<h4>聴いた日</h4>${days.length ? `<div class="days">${days.map(d => `<span>${jpShort(d)}</span>`).join("")}</div>`
+      : `<p>${esc(jp(DATA.tracking_since, true))}から記録しています。この本はまだ記録がありません。</p>`}
+      <p style="margin-top:22px;color:#8a7458">— おわり —</p>`,
+  ];
+}
+function layout() {
+  const W = window.innerWidth, H = window.innerHeight;
+  const spread = W >= 700;
+  const ph = Math.min(H - 190, spread ? 620 : 640);
+  const pw = spread ? Math.min((W - 40) / 2, ph * 0.72) : Math.min(W - 32, 440);
+  return { spread, pw: Math.round(pw), ph: Math.round(ph) };
+}
+function openFlip(asin, push = true) {
+  const b = DATA.books[asin];
+  if (!b) return;
+  FB = { b, pages: bookPages(b), i: -1, busy: false };
+  document.getElementById("flipWhen").textContent = b.finished && b.finished_at ? `${jp(b.finished_at, true)}に聴き終えた本` : "いま聴いている本";
+  document.getElementById("flip").classList.add("open");
+  document.body.style.overflow = "hidden";
+  drawFlip();
+  if (push) history.pushState({ view: "flip", id: asin }, "", location.search + "#" + asin);
+}
+function closeFlip() { document.getElementById("flip").classList.remove("open"); document.body.style.overflow = ""; FB = null; }
+function pageHtml(idx, side) {
+  if (idx < 0 || idx >= FB.pages.length) return `<div class="pg"></div>`;
+  return `<div class="pg">${FB.pages[idx]}<div class="folio">${idx + 1}</div></div>`;
+}
+function drawFlip() {
+  const L = layout(), st = document.getElementById("stage");
+  const step = L.spread ? 2 : 1;
+  const total = FB.pages.length;
+  const bookW = L.spread ? L.pw * 2 : L.pw;
+  let inner;
+  if (FB.i < 0) {
+    inner = `<button class="bcover" id="cover" style="${L.spread ? `left:${L.pw}px` : ""}">
+      <span class="brand">きくきろく</span>
+      ${FB.b.cover ? `<img src="${esc(FB.b.cover)}" alt="">` : ""}
+      <span class="ct">${esc(FB.b.title)}</span>
+      <span class="cd">— ${esc((FB.b.authors || []).join("、"))} —</span>
+      <span class="tap">押すとひらきます</span></button>`;
+  } else if (L.spread) {
+    inner = `<div class="page l">${pageHtml(FB.i)}</div><div class="page r">${pageHtml(FB.i + 1)}</div>`;
+  } else {
+    inner = `<div class="page r">${pageHtml(FB.i)}</div>`;
+  }
+  st.innerHTML = `<div class="book ${L.spread ? "" : "single"}" id="book" style="--pw:${L.pw}px;--ph:${L.ph}px;width:${bookW}px;height:${L.ph}px">${inner}</div>`;
+  const pos = FB.i < 0 ? "表紙" : L.spread ? `${FB.i + 1}–${Math.min(FB.i + 2, total)} / ${total}` : `${FB.i + 1} / ${total}`;
+  document.getElementById("fPos").textContent = pos;
+  document.getElementById("fPrev").disabled = FB.i < 0;
+  document.getElementById("fNext").disabled = FB.i + step >= total;
+  const cv = document.getElementById("cover");
+  if (cv) cv.onclick = () => turn(1);
+}
+function turn(dir) {
+  if (!FB || FB.busy) return;
+  const L = layout(), step = L.spread ? 2 : 1, total = FB.pages.length;
+  const book = document.getElementById("book");
+  if (FB.i < 0) {  // 表紙をひらく
+    if (dir < 0) return;
+    FB.busy = true;
+    const cv = document.getElementById("cover");
+    cv.classList.add("opened");
+    setTimeout(() => { FB.i = 0; FB.busy = false; drawFlip(); }, 450);
+    return;
+  }
+  if (dir > 0 && FB.i + step >= total) return;
+  if (dir < 0 && FB.i - step < -1) return;
+  if (dir < 0 && FB.i === 0) { FB.i = -1; drawFlip(); return; }  // 表紙に戻る
+  FB.busy = true;
+  const next = FB.i + dir * step;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // 下に「めくった後」を敷き、上の1枚を回転させる
+  if (L.spread) {
+    book.innerHTML = dir > 0
+      ? `<div class="page l">${pageHtml(FB.i)}</div><div class="page r">${pageHtml(next + 1)}</div>
+         <div class="leaf r"><div class="face r">${pageHtml(FB.i + 1)}</div><div class="face l back">${pageHtml(next)}</div></div>`
+      : `<div class="page l">${pageHtml(next)}</div><div class="page r">${pageHtml(FB.i + 1)}</div>
+         <div class="leaf r" style="transform:rotateY(-180deg)"><div class="face r">${pageHtml(next + 1)}</div><div class="face l back">${pageHtml(FB.i)}</div></div>`;
+  } else {
+    book.innerHTML = dir > 0
+      ? `<div class="page r">${pageHtml(next)}</div>
+         <div class="leaf r"><div class="face r">${pageHtml(FB.i)}</div><div class="face r back"><div class="pg"></div></div></div>`
+      : `<div class="page r">${pageHtml(FB.i)}</div>
+         <div class="leaf r" style="transform:rotateY(-180deg)"><div class="face r">${pageHtml(next)}</div><div class="face r back"><div class="pg"></div></div></div>`;
+  }
+  const leaf = book.querySelector(".leaf");
+  leaf.getBoundingClientRect();
+  leaf.style.transform = dir > 0 ? "rotateY(-180deg)" : "rotateY(0deg)";
+  setTimeout(() => { FB.i = next; FB.busy = false; drawFlip(); }, reduce ? 0 : 720);
+}
+(() => {
+  const st = document.getElementById("stage");
+  let x0 = null, y0 = 0;
+  st.addEventListener("pointerdown", e => { x0 = e.clientX; y0 = e.clientY; });
+  st.addEventListener("pointerup", e => {
+    if (x0 === null || !FB) return;
+    const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
+    if (e.target.closest("button")) return;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) return turn(dx < 0 ? 1 : -1);
+    if (Math.abs(dx) < 8 && Math.abs(dy) < 8) {  // タップ：右半分で次、左半分で前
+      const r = st.getBoundingClientRect();
+      turn(e.clientX > r.left + r.width / 2 ? 1 : -1);
+    }
+  });
+  document.getElementById("fNext").onclick = () => turn(1);
+  document.getElementById("fPrev").onclick = () => turn(-1);
+  document.getElementById("flipBack").onclick = () => history.state && history.state.view === "flip" ? history.back() : closeFlip();
+  window.addEventListener("resize", () => { if (FB && !FB.busy) drawFlip(); });
+  window.addEventListener("keydown", e => { if (!FB) return; if (e.key === "ArrowRight") turn(1); if (e.key === "ArrowLeft") turn(-1); if (e.key === "Escape") document.getElementById("flipBack").click(); });
+})();
+
 // ---- 詳細（本・シリーズ） ----
 function row(label, value) { return value ? `<div><dt>${label}</dt><dd>${value}</dd></div>` : ""; }
 function nameLinks(names) { return (names || []).map(n => `<button class="link" data-search="${esc(n)}">${esc(n)}</button>`).join(""); }
@@ -907,7 +1164,9 @@ function openSeries(id, push = true) {
 }
 
 function openView(st) {
-  if (!st) return closeSheet();
+  if (!st) { closeFlip(); return closeSheet(); }
+  if (st.view === "flip") { closeSheet(); return openFlip(st.id, false); }
+  closeFlip();
   if (st.view === "book") openBook(st.id, false);
   if (st.view === "series") openSeries(st.id, false);
 }
@@ -915,6 +1174,10 @@ document.getElementById("close").onclick = () => history.state && history.state.
 window.addEventListener("popstate", e => openView(e.state));
 
 document.addEventListener("click", e => {
+  const sp = e.target.closest("[data-book]");
+  if (sp) return openFlip(sp.dataset.book);
+  const ed = e.target.closest("[data-edit]");
+  if (ed) { closeFlip(); return openBook(ed.dataset.edit, true); }
   const s = e.target.closest("[data-search]");
   if (s) {
     query = s.dataset.search; filter = "all";
@@ -947,7 +1210,7 @@ document.getElementById("fontbtn").onclick = () => {
 
 // ---- タブ ----
 let tab = "week";
-function rerender() { ({ week: renderWeek, all: renderAll, sum: renderSum, trend: renderTrend })[tab](); }
+function rerender() { ({ week: renderWeek, all: renderAll, sum: renderSum, trend: renderTrend, shelf: renderShelf })[tab](); }
 function setTab(t) {
   tab = t;
   document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === t));
