@@ -182,6 +182,22 @@ def _write(template: Path, out: Path, data: str) -> None:
     print(f"ページを作成: {out}")
 
 
+def fill_spines(state: dict) -> None:
+    """背表紙の色がまだ無い本だけ、表紙の画像から色を作る（一度作れば保存される）。"""
+    import httpx
+    from spine_colors import spine_from_bytes
+
+    todo = [b for b in state.get("books", {}).values() if b.get("cover") and not b.get("spine")]
+    with httpx.Client(timeout=15, follow_redirects=True) as http:
+        for b in todo:
+            try:
+                r = http.get(b["cover"])
+                r.raise_for_status()
+                b["spine"] = spine_from_bytes(r.content)
+            except Exception as e:
+                print(f"warn: 背表紙の色 {b.get('title')} ({e})", file=sys.stderr)
+
+
 def build_page(state: dict) -> None:
     data = json.dumps(state, ensure_ascii=False).replace("</", "<\\/")
     _write(TEMPLATE, OUT, data)
@@ -193,7 +209,10 @@ def build_page(state: dict) -> None:
 
 def main() -> None:
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
-    if "--build" not in sys.argv:
+    if "--spines" in sys.argv:  # 手元で背表紙の色だけ作る
+        fill_spines(state)
+        STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    elif "--build" not in sys.argv:
         import audible
 
         with audible.Client(auth=load_auth()) as client:
@@ -206,6 +225,7 @@ def main() -> None:
             state = update_state(state, items, positions, today)
             safe("聴いた時間", fetch_stats, client, state, today_d)
             safe("シリーズ", fetch_series, client, state, today)
+            safe("背表紙の色", fill_spines, state)
         for msg in DEBUG.get("errors", []):
             print("warn:", msg, file=sys.stderr)
         STATE.parent.mkdir(parents=True, exist_ok=True)

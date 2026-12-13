@@ -1,1 +1,2 @@
 audible==0.13.1
+pillow>=10

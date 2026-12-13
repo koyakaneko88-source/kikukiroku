@@ -145,3 +145,23 @@ def test_build_series_orders_children_and_fills_titles():
     assert s["title"] == "シリーズX"
     assert [v["asin"] for v in s["items"]] == ["B1", "B3"]
     assert s["items"][1] == {"asin": "B3", "sequence": "3", "title": "三巻", "cover": "c3"}
+
+
+def test_dominant_color_skips_white_margin():
+    from PIL import Image
+    from spine_colors import dominant_color
+    im = Image.new("RGB", (100, 100), (250, 250, 250))
+    for x in range(10, 90):
+        for y in range(30, 100):
+            im.putpixel((x, y), (30, 60, 140))
+    r, g, b = dominant_color(im)
+    assert b > r and b > 100
+
+
+def test_spine_style_text_contrast():
+    from spine_colors import spine_style
+    dark = spine_style((20, 20, 30))
+    light = spine_style((240, 220, 120))
+    assert dark["fg"] == "#f3e7cc"
+    assert light["fg"] == "#2a1d12"
+    assert dark["bg"].startswith("#") and len(dark["bg"]) == 7

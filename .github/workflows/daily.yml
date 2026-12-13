@@ -6,7 +6,7 @@ on:
   workflow_dispatch:          # 手動でも実行できる
   push:                       # 画面やプログラムを直したらすぐ反映
     branches: [main]
-    paths: ["template.html", "preview/**", "fetch.py", "kiroku.py", "assets/**"]
+    paths: ["template.html", "preview/**", "fetch.py", "kiroku.py", "spine_colors.py", "assets/**"]
 
 permissions:
   contents: write
