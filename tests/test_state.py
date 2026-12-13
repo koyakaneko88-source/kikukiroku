@@ -1,0 +1,106 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from kiroku import normalize_item, update_state, to_jst_date
+
+
+def item(asin="A1", pct=0, finished=False, **kw):
+    base = {
+        "asin": asin,
+        "title": "本のタイトル",
+        "authors": [{"name": "著者A"}],
+        "narrators": [{"name": "読み手B"}],
+        "series": [{"title": "シリーズX", "sequence": "2"}],
+        "runtime_length_min": 605,
+        "product_images": {"500": "https://example.com/c.jpg"},
+        "category_ladders": [{"ladder": [{"name": "文学・フィクション"}, {"name": "日本文学"}]}],
+        "purchase_date": "2026-11-30T15:30:00.000Z",
+        "percent_complete": pct,
+        "is_finished": finished,
+    }
+    base.update(kw)
+    return base
+
+
+def test_normalize_extracts_details():
+    b = normalize_item(item())
+    assert b["authors"] == ["著者A"]
+    assert b["narrators"] == ["読み手B"]
+    assert b["series"] == [{"title": "シリーズX", "sequence": "2"}]
+    assert b["genres"] == ["文学・フィクション", "日本文学"]
+    assert b["length_min"] == 605
+    assert b["cover"] == "https://example.com/c.jpg"
+    assert b["purchase_date"] == "2026-12-01"  # JST
+
+
+def test_to_jst_date_handles_audible_formats():
+    assert to_jst_date("2026-12-10 16:00:00.123") == "2026-12-11"
+    assert to_jst_date("2026-12-10T01:00:00Z") == "2026-12-10"
+    assert to_jst_date(None) is None
+
+
+def test_first_run_marks_in_progress_books_as_before_tracking():
+    state = update_state({}, [item(pct=40)], {"A1": "2026-12-12 03:00:00"}, "2026-12-13")
+    b = state["books"]["A1"]
+    assert state["tracking_since"] == "2026-12-13"
+    assert b["started"] is None
+    assert b["started_before_tracking"] is True
+    assert b["listened_days"] == ["2026-12-12"]
+
+
+def test_first_run_unstarted_book_has_no_start():
+    state = update_state({}, [item(pct=0)], {}, "2026-12-13")
+    b = state["books"]["A1"]
+    assert b["started"] is None
+    assert b["started_before_tracking"] is False
+    assert b["listened_days"] == []
+
+
+def test_later_run_records_start_when_progress_moves():
+    state = update_state({}, [item(pct=0)], {}, "2026-12-13")
+    state = update_state(state, [item(pct=3)], {"A1": "2026-12-14 12:00:00"}, "2026-12-15")
+    b = state["books"]["A1"]
+    assert b["started"] == "2026-12-14"
+    assert b["listened_days"] == ["2026-12-14"]
+
+
+def test_new_book_started_after_tracking_uses_today_without_position():
+    state = update_state({}, [], {}, "2026-12-13")
+    state = update_state(state, [item(asin="B2", pct=5)], {}, "2026-12-16")
+    assert state["books"]["B2"]["started"] == "2026-12-16"
+
+
+def test_listened_days_accumulate_without_duplicates():
+    state = update_state({}, [item(pct=10)], {"A1": "2026-12-12 03:00:00"}, "2026-12-13")
+    state = update_state(state, [item(pct=20)], {"A1": "2026-12-12 05:00:00"}, "2026-12-13")
+    state = update_state(state, [item(pct=30)], {"A1": "2026-12-14 05:00:00"}, "2026-12-14")
+    assert state["books"]["A1"]["listened_days"] == ["2026-12-12", "2026-12-14"]
+
+
+def test_finished_date_recorded_once():
+    state = update_state({}, [item(pct=0)], {}, "2026-12-13")
+    state = update_state(state, [item(pct=100, finished=True)], {"A1": "2026-12-15 10:00:00"}, "2026-12-16")
+    state = update_state(state, [item(pct=100, finished=True)], {"A1": "2026-12-15 10:00:00"}, "2026-12-20")
+    assert state["books"]["A1"]["finished_at"] == "2026-12-15"
+
+
+def test_finished_before_tracking_without_date():
+    state = update_state({}, [item(pct=100, finished=True)], {}, "2026-12-13")
+    b = state["books"]["A1"]
+    assert b["finished"] is True
+    assert b["finished_at"] is None
+    assert b["started_before_tracking"] is True
+
+
+def test_finished_at_from_api_listening_status():
+    it = item(pct=100, finished=True, listening_status={"finished_at_timestamp": "2026-10-01T12:00:00Z"})
+    state = update_state({}, [it], {}, "2026-12-13")
+    assert state["books"]["A1"]["finished_at"] == "2026-10-01"
+
+
+def test_books_removed_from_library_are_kept():
+    state = update_state({}, [item(pct=50)], {}, "2026-12-13")
+    state = update_state(state, [], {}, "2026-12-14")
+    assert "A1" in state["books"]

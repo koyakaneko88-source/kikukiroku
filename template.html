@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="きくきろく">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f5efe4">
+<title>きくきろく</title>
+<style>
+  :root {
+    --paper: #f5efe4;
+    --card: #fffcf6;
+    --ink: #2b2622;
+    --sub: #6f655b;
+    --line: #e4d9c7;
+    --accent: #b5562f;
+    --accent-soft: #f1ddd0;
+    --green: #4f7a4a;
+    --radius: 16px;
+    --mincho: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif;
+    --gothic: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: var(--gothic); font-size: 18px; line-height: 1.6;
+    padding: env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 24px);
+  }
+  header { padding: 22px 20px 6px; }
+  h1 { font-family: var(--mincho); font-size: 28px; margin: 0; letter-spacing: .08em; font-weight: 600; }
+  .updated { color: var(--sub); font-size: 15px; margin-top: 2px; }
+
+  .tabs {
+    position: sticky; top: 0; z-index: 5; display: flex; gap: 8px;
+    padding: 12px 16px; background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+  .tabs button {
+    flex: 1; font: inherit; font-size: 19px; font-weight: 700; padding: 12px 0;
+    border-radius: 999px; border: 2px solid var(--line); background: var(--card); color: var(--sub);
+  }
+  .tabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  main { padding: 8px 16px; max-width: 640px; margin: 0 auto; }
+
+  .weeknav { display: flex; align-items: center; justify-content: space-between; margin: 10px 0 14px; }
+  .weeknav button {
+    font: inherit; font-size: 26px; width: 52px; height: 52px; border-radius: 50%;
+    border: 2px solid var(--line); background: var(--card); color: var(--ink);
+  }
+  .weeknav button:disabled { opacity: .3; }
+  .weeknav .range { text-align: center; font-weight: 700; font-size: 18px; }
+  .weeknav .range small { display: block; font-weight: 400; color: var(--sub); font-size: 15px; }
+
+  .card {
+    display: flex; gap: 14px; width: 100%; text-align: left; font: inherit; color: inherit;
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 14px; margin-bottom: 12px; box-shadow: 0 1px 0 rgba(0,0,0,.03);
+  }
+  .card:active { background: #fbf3e6; }
+  .cover {
+    flex: none; width: 84px; height: 84px; border-radius: 8px; object-fit: cover;
+    background: var(--line); box-shadow: 0 2px 6px rgba(60,40,20,.18);
+  }
+  .info { min-width: 0; flex: 1; }
+  .title {
+    font-family: var(--mincho); font-weight: 600; font-size: 19px; line-height: 1.4;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .author { color: var(--sub); font-size: 15px; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .meta { font-size: 16px; margin-top: 6px; }
+  .meta b { color: var(--accent); font-weight: 700; }
+
+  .bar { height: 10px; border-radius: 99px; background: var(--line); overflow: hidden; margin-top: 8px; }
+  .bar span { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+  .bar.done span { background: var(--green); }
+  .pct { font-size: 15px; color: var(--sub); margin-top: 3px; }
+  .done-label { color: var(--green); font-weight: 700; }
+
+  .days { display: flex; gap: 5px; margin-top: 8px; }
+  .days i {
+    font-style: normal; width: 26px; height: 26px; border-radius: 50%; font-size: 13px;
+    display: grid; place-items: center; border: 1.5px solid var(--line); color: var(--sub);
+  }
+  .days i.on { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+
+  .empty { text-align: center; color: var(--sub); padding: 40px 10px; font-size: 18px; }
+
+  .search {
+    width: 100%; font: inherit; font-size: 18px; padding: 12px 16px; margin: 12px 0 10px;
+    border-radius: 12px; border: 2px solid var(--line); background: var(--card);
+  }
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 8px; }
+  .chips button {
+    flex: none; font: inherit; font-size: 16px; padding: 8px 14px; border-radius: 999px;
+    border: 2px solid var(--line); background: var(--card); color: var(--ink);
+  }
+  .chips button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 700; }
+  .count { color: var(--sub); font-size: 15px; margin: 0 2px 10px; }
+  .month { font-family: var(--mincho); font-weight: 600; font-size: 18px; margin: 20px 4px 10px; color: var(--sub); }
+
+  /* 詳細 */
+  .sheet { position: fixed; inset: 0; z-index: 20; background: var(--paper); overflow-y: auto; display: none; }
+  .sheet.open { display: block; }
+  .sheet-top {
+    position: sticky; top: 0; background: var(--paper); padding: calc(env(safe-area-inset-top) + 10px) 16px 10px;
+    border-bottom: 1px solid var(--line); z-index: 1;
+  }
+  .close {
+    font: inherit; font-size: 18px; font-weight: 700; padding: 10px 20px; border-radius: 999px;
+    border: 2px solid var(--line); background: var(--card); color: var(--ink);
+  }
+  .detail { padding: 20px; max-width: 640px; margin: 0 auto; }
+  .detail .big-cover { display: block; width: 62%; max-width: 260px; aspect-ratio: 1; object-fit: cover; margin: 6px auto 18px; border-radius: 10px; box-shadow: 0 6px 18px rgba(60,40,20,.25); background: var(--line); }
+  .detail h2 { font-family: var(--mincho); font-size: 24px; line-height: 1.45; margin: 0 0 4px; }
+  .detail .subtitle { color: var(--sub); margin-bottom: 14px; }
+  dl { margin: 14px 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 16px; }
+  dl div { display: flex; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+  dl div:last-child { border-bottom: 0; }
+  dt { flex: none; width: 6.5em; color: var(--sub); font-size: 16px; }
+  dd { margin: 0; font-size: 17px; }
+  .daylist { display: flex; flex-wrap: wrap; gap: 6px; }
+  .daylist span { background: var(--accent-soft); color: var(--accent); border-radius: 8px; padding: 2px 9px; font-size: 15px; }
+  .summary { color: var(--sub); font-size: 16px; }
+  .summary p { margin: .4em 0; }
+  .note { color: var(--sub); font-size: 14px; margin-top: 18px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>きくきろく</h1>
+  <div class="updated" id="updated"></div>
+</header>
+<nav class="tabs" role="tablist">
+  <button role="tab" id="tab-week" aria-selected="true">今週</button>
+  <button role="tab" id="tab-all" aria-selected="false">これまで</button>
+</nav>
+<main id="main"></main>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true">
+  <div class="sheet-top"><button class="close" id="close">‹ もどる</button></div>
+  <div class="detail" id="detail"></div>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null || { books: {} };
+const BOOKS = Object.values(DATA.books || {});
+const WD = ["日", "月", "火", "水", "木", "金", "土"];
+
+// ---- 日付（日本時間の 'YYYY-MM-DD' 文字列で扱う） ----
+function todayJST() {
+  return new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date());
+}
+function parse(d) { const [y, m, dd] = d.split("-").map(Number); return new Date(Date.UTC(y, m - 1, dd)); }
+function fmt(d) { return d.toISOString().slice(0, 10); }
+function addDays(s, n) { const d = parse(s); d.setUTCDate(d.getUTCDate() + n); return fmt(d); }
+function mondayOf(s) { const d = parse(s); const w = (d.getUTCDay() + 6) % 7; return addDays(s, -w); }
+function jp(s, withYear) {
+  if (!s) return "";
+  const d = parse(s);
+  const y = d.getUTCFullYear(), now = Number(todayJST().slice(0, 4));
+  const ys = withYear || y !== now ? `${y}年` : "";
+  return `${ys}${d.getUTCMonth() + 1}月${d.getUTCDate()}日（${WD[d.getUTCDay()]}）`;
+}
+function jpShort(s) { const d = parse(s); return `${d.getUTCMonth() + 1}/${d.getUTCDate()}`; }
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function length(min) {
+  if (!min) return "";
+  const h = Math.floor(min / 60), m = min % 60;
+  return h ? `${h}時間${m ? m + "分" : ""}` : `${m}分`;
+}
+function startedText(b) {
+  if (b.started) return jp(b.started);
+  if (b.started_before_tracking) return `${jp(DATA.tracking_since)}より前`;
+  return "まだ聴いていません";
+}
+function series(b) {
+  return (b.series || []).map(s => s.sequence ? `${s.title}（${s.sequence}巻）` : s.title).join("、");
+}
+function cover(b, cls) {
+  return b.cover ? `<img class="${cls}" src="${esc(b.cover)}" alt="" loading="lazy">` : `<div class="${cls}"></div>`;
+}
+function progress(b) {
+  if (b.finished) {
+    return `<div class="bar done"><span style="width:100%"></span></div>
+      <div class="pct"><span class="done-label">聴き終えました</span>${b.finished_at ? `　${jpShort(b.finished_at)}` : ""}</div>`;
+  }
+  const p = Math.max(0, Math.min(100, b.percent || 0));
+  return `<div class="bar"><span style="width:${p}%"></span></div><div class="pct">${Math.round(p)}% まで</div>`;
+}
+
+// ---- 今週 ----
+let weekStart = mondayOf(todayJST());
+const firstDay = DATA.tracking_since ? mondayOf(DATA.tracking_since) : weekStart;
+
+function renderWeek() {
+  const end = addDays(weekStart, 6);
+  const days = [...Array(7)].map((_, i) => addDays(weekStart, i));
+  const isThis = weekStart === mondayOf(todayJST());
+  const list = BOOKS
+    .filter(b => (b.listened_days || []).some(d => d >= weekStart && d <= end))
+    .sort((a, b) => (b.last_listened || "").localeCompare(a.last_listened || ""));
+
+  const cards = list.map(b => {
+    const heard = new Set(b.listened_days || []);
+    const dots = days.map(d => `<i class="${heard.has(d) ? "on" : ""}">${WD[parse(d).getUTCDay()]}</i>`).join("");
+    return `<button class="card" data-asin="${esc(b.asin)}">
+      ${cover(b, "cover")}
+      <div class="info">
+        <div class="title">${esc(b.title)}</div>
+        <div class="author">${esc((b.authors || []).join("、"))}</div>
+        <div class="meta">聞き始め <b>${esc(startedText(b))}</b></div>
+        <div class="days" aria-label="聴いた曜日">${dots}</div>
+        ${progress(b)}
+      </div>
+    </button>`;
+  }).join("");
+
+  document.getElementById("main").innerHTML = `
+    <div class="weeknav">
+      <button id="prev" aria-label="前の週" ${weekStart <= firstDay ? "disabled" : ""}>‹</button>
+      <div class="range">${isThis ? "今週" : "この週"}<small>${jp(weekStart)} 〜 ${jp(end)}</small></div>
+      <button id="next" aria-label="次の週" ${isThis ? "disabled" : ""}>›</button>
+    </div>
+    ${cards || `<div class="empty">${isThis ? "今週はまだ聴いていません" : "この週は聴いていません"}</div>`}`;
+  document.getElementById("prev").onclick = () => { weekStart = addDays(weekStart, -7); renderWeek(); };
+  document.getElementById("next").onclick = () => { weekStart = addDays(weekStart, 7); renderWeek(); };
+}
+
+// ---- これまで ----
+let query = "", filter = "all";
+const FILTERS = [["all", "すべて"], ["reading", "聴いている途中"], ["done", "聴き終えた"], ["unread", "まだ"]];
+
+function sortKey(b) { return b.last_listened || b.finished_at || b.purchase_date || ""; }
+
+function renderAll() {
+  const q = query.trim().toLowerCase();
+  const list = BOOKS.filter(b => {
+    if (filter === "reading" && (b.finished || !(b.percent > 0))) return false;
+    if (filter === "done" && !b.finished) return false;
+    if (filter === "unread" && (b.finished || b.percent > 0)) return false;
+    if (!q) return true;
+    const hay = [b.title, b.subtitle, ...(b.authors || []), ...(b.narrators || []), series(b)].join(" ").toLowerCase();
+    return hay.includes(q);
+  }).sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
+
+  let html = "", month = "";
+  for (const b of list) {
+    const k = sortKey(b).slice(0, 7);
+    if (k && k !== month) {
+      month = k;
+      html += `<div class="month">${Number(k.slice(0, 4))}年${Number(k.slice(5))}月</div>`;
+    }
+    html += `<button class="card" data-asin="${esc(b.asin)}">
+      ${cover(b, "cover")}
+      <div class="info">
+        <div class="title">${esc(b.title)}</div>
+        <div class="author">${esc((b.authors || []).join("、"))}</div>
+        ${b.percent > 0 || b.finished ? `<div class="meta">聞き始め <b>${esc(startedText(b))}</b></div>` : `<div class="meta" style="color:var(--sub)">まだ聴いていません</div>`}
+        ${b.percent > 0 || b.finished ? progress(b) : ""}
+      </div>
+    </button>`;
+  }
+
+  const main = document.getElementById("main");
+  const keepFocus = document.activeElement && document.activeElement.id === "q";
+  main.innerHTML = `
+    <input class="search" id="q" type="search" placeholder="題名・著者・シリーズでさがす" value="${esc(query)}">
+    <div class="chips">${FILTERS.map(([k, l]) => `<button data-f="${k}" aria-pressed="${filter === k}">${l}</button>`).join("")}</div>
+    <div class="count">${list.length} 冊</div>
+    ${html || `<div class="empty">見つかりませんでした</div>`}`;
+  const input = document.getElementById("q");
+  input.oninput = e => { query = e.target.value; renderAll(); };
+  if (keepFocus) { input.focus(); input.setSelectionRange(query.length, query.length); }
+  main.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { filter = b.dataset.f; renderAll(); });
+}
+
+// ---- 詳細 ----
+function row(label, value) { return value ? `<div><dt>${label}</dt><dd>${value}</dd></div>` : ""; }
+
+function openBook(asin, push = true) {
+  const b = DATA.books[asin];
+  if (!b) return;
+  const days = (b.listened_days || []).slice().reverse();
+  document.getElementById("detail").innerHTML = `
+    ${b.cover ? `<img class="big-cover" src="${esc(b.cover)}" alt="">` : ""}
+    <h2>${esc(b.title)}</h2>
+    ${b.subtitle ? `<div class="subtitle">${esc(b.subtitle)}</div>` : ""}
+    ${b.percent > 0 || b.finished ? progress(b) : ""}
+    <dl>
+      ${row("著者", esc((b.authors || []).join("、")))}
+      ${row("ナレーター", esc((b.narrators || []).join("、")))}
+      ${row("ジャンル", esc((b.genres || []).join(" › ")))}
+      ${row("シリーズ", esc(series(b)))}
+      ${row("長さ", esc(length(b.length_min)))}
+    </dl>
+    <dl>
+      ${row("購入した日", esc(jp(b.purchase_date, true)))}
+      ${row("聞き始め", esc(startedText(b)))}
+      ${row("最後に聴いた日", esc(jp(b.last_listened)))}
+      ${row("聴き終えた日", b.finished ? esc(b.finished_at ? jp(b.finished_at, true) : "記録より前") : "")}
+      ${row("聴いた日", days.length ? `<div class="daylist">${days.map(d => `<span>${jpShort(d)}</span>`).join("")}</div>` : "")}
+    </dl>
+    ${b.summary ? `<div class="summary"><p>${esc(b.summary.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim())}</p></div>` : ""}
+    <p class="note">「聞き始め」と「聴いた日」は、${esc(jp(DATA.tracking_since, true))}から毎日記録しています。</p>`;
+  const sheet = document.getElementById("sheet");
+  sheet.classList.add("open"); sheet.scrollTop = 0;
+  document.body.style.overflow = "hidden";
+  if (push) history.pushState({ asin }, "", "#" + asin);
+}
+function closeBook() {
+  document.getElementById("sheet").classList.remove("open");
+  document.body.style.overflow = "";
+}
+document.getElementById("close").onclick = () => history.state && history.state.asin ? history.back() : closeBook();
+window.addEventListener("popstate", e => e.state && e.state.asin ? openBook(e.state.asin, false) : closeBook());
+document.getElementById("main").addEventListener("click", e => {
+  const c = e.target.closest(".card");
+  if (c) openBook(c.dataset.asin);
+});
+
+// ---- タブ ----
+function setTab(t) {
+  document.getElementById("tab-week").setAttribute("aria-selected", t === "week");
+  document.getElementById("tab-all").setAttribute("aria-selected", t === "all");
+  t === "week" ? renderWeek() : renderAll();
+  window.scrollTo(0, 0);
+}
+document.getElementById("tab-week").onclick = () => setTab("week");
+document.getElementById("tab-all").onclick = () => setTab("all");
+
+document.getElementById("updated").textContent = DATA.updated_at ? `${jp(DATA.updated_at)} 更新` : "まだデータがありません";
+setTab("week");
+</script>
+</body>
+</html>

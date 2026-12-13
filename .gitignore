@@ -1,0 +1,4 @@
+auth.json
+__pycache__/
+.venv/
+site/
