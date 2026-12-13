@@ -1,65 +1,276 @@
 {
- "series": {
-  "product": {
-   "asin": "B0CNR4JMSV",
-   "asset_details": [],
-   "content_delivery_type": "BookSeries",
-   "content_type": "Product",
-   "format_type": "unabridged",
-   "has_children": false,
-   "is_adult_product": false,
-   "is_listenable": false,
-   "is_purchasability_suppressed": false,
-   "is_vvab": false,
-   "issue_date": "2200-01-01",
-   "language": "japanese",
-   "publication_datetime": "2200-01-01T00:00:00Z",
-   "relationships": [
+ "stats_ok": {
+  "daily": {
+   "aggregated_daily_listening_stats": [
     {
-     "asin": "B07L3Q5JF4",
-     "relationship_to_product": "child",
-     "relationship_type": "series",
-     "sequence": "2",
-     "sku": "BK_RRJI_000533JP",
-     "sku_lite": "BK_RRJI_000533",
-     "sort": "2"
+     "aggregated_sum": 4704740.0,
+     "interval_identifier": "2026-11-14",
+     "unit": "Milliseconds"
     },
     {
-     "asin": "B01M06GWC4",
-     "relationship_to_product": "child",
-     "relationship_type": "series",
-     "sequence": "1",
-     "sku": "BK_RRJI_000490JP",
-     "sku_lite": "BK_RRJI_000490",
-     "sort": "1"
+     "aggregated_sum": 4524665.0,
+     "interval_identifier": "2026-11-15",
+     "unit": "Milliseconds"
     },
     {
-     "asin": "B07L3PZZWL",
-     "relationship_to_product": "child",
-     "relationship_type": "series",
-     "sequence": "3",
-     "sku": "BK_RRJI_000534JP",
-     "sku_lite": "BK_RRJI_000534",
-     "sort": "3"
+     "aggregated_sum": 6115291.0,
+     "interval_identifier": "2026-11-16",
+     "unit": "Milliseconds"
     },
     {
-     "asin": "B09H25ZCJ8",
-     "relationship_to_product": "child",
-     "relationship_type": "series",
-     "sequence": "4",
-     "sku": "BK_RRJI_001551JP",
-     "sku_lite": "BK_RRJI_001551",
-     "sort": "4"
+     "aggregated_sum": 11873836.0,
+     "interval_identifier": "2026-11-17",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 7645238.0,
+     "interval_identifier": "2026-11-18",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 11498497.0,
+     "interval_identifier": "2026-11-19",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 6134463.0,
+     "interval_identifier": "2026-11-20",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 9095853.0,
+     "interval_identifier": "2026-11-21",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 2336021.0,
+     "interval_identifier": "2026-11-22",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 4896100.0,
+     "interval_identifier": "2026-11-23",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 10757048.0,
+     "interval_identifier": "2026-11-24",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 5534503.0,
+     "interval_identifier": "2026-11-25",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 5703619.0,
+     "interval_identifier": "2026-11-26",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 3405146.0,
+     "interval_identifier": "2026-11-27",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 7237164.0,
+     "interval_identifier": "2026-11-28",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 3776120.0,
+     "interval_identifier": "2026-11-29",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 8732497.0,
+     "interval_identifier": "2026-11-30",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 6974981.0,
+     "interval_identifier": "2026-12-01",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 3679838.0,
+     "interval_identifier": "2026-12-02",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 4246656.0,
+     "interval_identifier": "2026-12-03",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 3365630.0,
+     "interval_identifier": "2026-12-04",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 5197171.0,
+     "interval_identifier": "2026-12-05",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 11376318.0,
+     "interval_identifier": "2026-12-06",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 6755640.0,
+     "interval_identifier": "2026-12-07",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 4383746.0,
+     "interval_identifier": "2026-12-08",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 5160242.0,
+     "interval_identifier": "2026-12-09",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 9189442.0,
+     "interval_identifier": "2026-12-10",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 4060576.0,
+     "interval_identifier": "2026-12-11",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 10841771.0,
+     "interval_identifier": "2026-12-12",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 4821014.0,
+     "interval_identifier": "2026-12-13",
+     "unit": "Milliseconds"
     }
-   ],
-   "release_date": "2200-01-01",
-   "sku": "SE_RIES_085033JP",
-   "sku_lite": "SE_RIES_085033"
+   ]
   },
-  "response_groups": [
-   "relationships",
-   "always-returned",
-   "product_attrs"
-  ]
+  "monthly2025": {
+   "aggregated_monthly_listening_stats": [
+    {
+     "aggregated_sum": 227595533.0,
+     "interval_identifier": "2025-04",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 282732483.0,
+     "interval_identifier": "2025-05",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 271800839.0,
+     "interval_identifier": "2025-06",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 259554040.0,
+     "interval_identifier": "2025-07",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 283825837.0,
+     "interval_identifier": "2025-08",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 257622629.0,
+     "interval_identifier": "2025-09",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 297953697.0,
+     "interval_identifier": "2025-10",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 269013818.0,
+     "interval_identifier": "2025-11",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 286821569.0,
+     "interval_identifier": "2025-12",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 288211416.0,
+     "interval_identifier": "2026-01",
+     "unit": "Milliseconds"
+    }
+   ]
+  },
+  "monthly2026": {
+   "aggregated_monthly_listening_stats": [
+    {
+     "aggregated_sum": 288211416.0,
+     "interval_identifier": "2026-01",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 318538330.0,
+     "interval_identifier": "2026-02",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 253718253.0,
+     "interval_identifier": "2026-03",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 247591166.0,
+     "interval_identifier": "2026-04",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 322301346.0,
+     "interval_identifier": "2026-05",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 267198806.0,
+     "interval_identifier": "2026-06",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 212392182.0,
+     "interval_identifier": "2026-07",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 233308077.0,
+     "interval_identifier": "2026-08",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 272678851.0,
+     "interval_identifier": "2026-09",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 259216855.0,
+     "interval_identifier": "2026-10",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 194478586.0,
+     "interval_identifier": "2026-11",
+     "unit": "Milliseconds"
+    },
+    {
+     "aggregated_sum": 80053025.0,
+     "interval_identifier": "2026-12",
+     "unit": "Milliseconds"
+    }
+   ]
+  }
  }
 }
