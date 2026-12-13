@@ -93,7 +93,6 @@ DEBUG: dict = {}
 def _try_stats(client, label, **params):
     try:
         r = client.get("1.0/stats/aggregates", **params)
-        DEBUG.setdefault("stats_ok", {})[label] = r
         return r
     except Exception as e:
         DEBUG.setdefault("errors", []).append(f"{label} {params}: {type(e).__name__}: {str(e)[:300]}")
@@ -199,9 +198,8 @@ def main() -> None:
             state = update_state(state, items, positions, today)
             safe("聴いた時間", fetch_stats, client, state, today_d)
             safe("シリーズ", fetch_series, client, state, today)
-        # 取得結果の形を確かめるための一時ファイル（確認が済んだら消す）
-        (ROOT / "data" / "debug.json").write_text(
-            json.dumps(DEBUG, ensure_ascii=False, indent=1)[:20000], encoding="utf-8")
+        for msg in DEBUG.get("errors", []):
+            print("warn:", msg, file=sys.stderr)
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"{len(items)} 冊を取得しました（{today}）")
