@@ -1033,14 +1033,14 @@
    ],
    "series": [
     {
-     "asin": "B0H2KZ19PX",
-     "title": "From GOAT Vol.3",
-     "sequence": ""
-    },
-    {
      "asin": "B0CP9YF7R1",
      "title": "ぎんなみ商店街の事件簿",
      "sequence": "白雪姫と五枚の絵"
+    },
+    {
+     "asin": "B0H2KZ19PX",
+     "title": "From GOAT Vol.3",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -1718,14 +1718,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGZ3KK3Q",
-     "title": "時計館の殺人",
-     "sequence": "下"
-    },
-    {
      "asin": "B0GGHGZ34J",
      "title": "｢館｣シリーズ",
      "sequence": ""
+    },
+    {
+     "asin": "B0GGZ3KK3Q",
+     "title": "時計館の殺人",
+     "sequence": "下"
     }
    ],
    "genres": [
@@ -1760,14 +1760,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGZ3KK3Q",
-     "title": "時計館の殺人",
-     "sequence": "上"
-    },
-    {
      "asin": "B0GGHGZ34J",
      "title": "｢館｣シリーズ",
      "sequence": ""
+    },
+    {
+     "asin": "B0GGZ3KK3Q",
+     "title": "時計館の殺人",
+     "sequence": "上"
     }
    ],
    "genres": [
