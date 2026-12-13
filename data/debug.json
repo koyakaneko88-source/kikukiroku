@@ -1,0 +1,65 @@
+{
+ "series": {
+  "product": {
+   "asin": "B0CNR4JMSV",
+   "asset_details": [],
+   "content_delivery_type": "BookSeries",
+   "content_type": "Product",
+   "format_type": "unabridged",
+   "has_children": false,
+   "is_adult_product": false,
+   "is_listenable": false,
+   "is_purchasability_suppressed": false,
+   "is_vvab": false,
+   "issue_date": "2200-01-01",
+   "language": "japanese",
+   "publication_datetime": "2200-01-01T00:00:00Z",
+   "relationships": [
+    {
+     "asin": "B07L3Q5JF4",
+     "relationship_to_product": "child",
+     "relationship_type": "series",
+     "sequence": "2",
+     "sku": "BK_RRJI_000533JP",
+     "sku_lite": "BK_RRJI_000533",
+     "sort": "2"
+    },
+    {
+     "asin": "B01M06GWC4",
+     "relationship_to_product": "child",
+     "relationship_type": "series",
+     "sequence": "1",
+     "sku": "BK_RRJI_000490JP",
+     "sku_lite": "BK_RRJI_000490",
+     "sort": "1"
+    },
+    {
+     "asin": "B07L3PZZWL",
+     "relationship_to_product": "child",
+     "relationship_type": "series",
+     "sequence": "3",
+     "sku": "BK_RRJI_000534JP",
+     "sku_lite": "BK_RRJI_000534",
+     "sort": "3"
+    },
+    {
+     "asin": "B09H25ZCJ8",
+     "relationship_to_product": "child",
+     "relationship_type": "series",
+     "sequence": "4",
+     "sku": "BK_RRJI_001551JP",
+     "sku_lite": "BK_RRJI_001551",
+     "sort": "4"
+    }
+   ],
+   "release_date": "2200-01-01",
+   "sku": "SE_RIES_085033JP",
+   "sku_lite": "SE_RIES_085033"
+  },
+  "response_groups": [
+   "relationships",
+   "always-returned",
+   "product_attrs"
+  ]
+ }
+}
