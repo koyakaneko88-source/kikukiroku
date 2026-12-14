@@ -714,7 +714,7 @@ function renderAll() {
     <div class="count">${list.length} 冊</div>
     ${html || `<div class="empty">見つかりませんでした</div>`}`;
   const input = document.getElementById("q");
-  input.oninput = e => { query = e.target.value; renderAll(); };
+  input.oninput = e => { query = e.target.value; clearTimeout(renderAll.t); renderAll.t = setTimeout(renderAll, 180); };  // 打ち終わってから描き直す
   if (keepFocus) { input.focus(); input.setSelectionRange(query.length, query.length); }
   main.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { filter = b.dataset.f; renderAll(); });
   main.querySelectorAll("[data-s]").forEach(b => b.onclick = () => { sort = b.dataset.s; renderAll(); });
