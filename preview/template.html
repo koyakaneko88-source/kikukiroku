@@ -8,6 +8,9 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#f5efe4">
 <title>きくきろく</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
@@ -23,7 +26,8 @@
     --green: #4f7a4a;
     --radius: 16px;
     --mincho: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif CJK JP", "Noto Serif JP", serif;
-    --gothic: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    --gothic: "BIZ UDPGothic", -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    --ui-head: var(--gothic);
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
@@ -33,7 +37,7 @@
     padding: env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 24px);
   }
   header { padding: 22px 20px 6px; }
-  h1 { font-family: var(--mincho); font-size: 28px; margin: 0; letter-spacing: .08em; font-weight: 600; }
+  h1 { font-family: var(--ui-head); font-size: 28px; margin: 0; letter-spacing: .08em; font-weight: 600; }
   .updated { color: var(--sub); font-size: 15px; margin-top: 2px; }
 
   .tabs {
@@ -70,7 +74,7 @@
   }
   .info { min-width: 0; flex: 1; }
   .title {
-    font-family: var(--mincho); font-weight: 600; font-size: calc(19px * var(--fs)); line-height: 1.4;
+    font-family: var(--ui-head); font-weight: 600; font-size: calc(19px * var(--fs)); line-height: 1.4;
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
   .author { color: var(--sub); font-size: calc(15px * var(--fs)); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -103,7 +107,7 @@
   }
   .chips button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 700; }
   .count { color: var(--sub); font-size: calc(15px * var(--fs)); margin: 0 2px 10px; }
-  .month { font-family: var(--mincho); font-weight: 600; font-size: calc(18px * var(--fs)); margin: 20px 4px 10px; color: var(--sub); }
+  .month { font-family: var(--ui-head); font-weight: 600; font-size: calc(18px * var(--fs)); margin: 20px 4px 10px; color: var(--sub); }
 
   /* 詳細 */
   .sheet { position: fixed; inset: 0; z-index: 20; background: var(--paper); overflow-y: auto; display: none; }
@@ -118,7 +122,7 @@
   }
   .detail { padding: 20px; max-width: 640px; margin: 0 auto; }
   .detail .big-cover { display: block; width: 62%; max-width: 260px; aspect-ratio: 1; object-fit: cover; margin: 6px auto 18px; border-radius: 10px; box-shadow: 0 6px 18px rgba(60,40,20,.25); background: var(--line); }
-  .detail h2 { font-family: var(--mincho); font-size: calc(24px * var(--fs)); line-height: 1.45; margin: 0 0 4px; }
+  .detail h2 { font-family: var(--ui-head); font-size: calc(24px * var(--fs)); line-height: 1.45; margin: 0 0 4px; }
   .detail .subtitle { color: var(--sub); margin-bottom: 14px; }
   dl { margin: 14px 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 16px; }
   dl div { display: flex; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
@@ -139,7 +143,7 @@
   }
   .tabs button { font-size: 18px; }
   .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 14px; }
-  .panel h3 { font-family: var(--mincho); font-size: 19px; margin: 0 0 10px; }
+  .panel h3 { font-family: var(--ui-head); font-size: 19px; margin: 0 0 10px; }
   .big { font-size: 30px; font-weight: 800; color: var(--accent); line-height: 1.2; }
   .big small { font-size: 16px; color: var(--sub); font-weight: 400; margin-left: 4px; }
   .stats { display: flex; gap: 12px; }
@@ -194,7 +198,7 @@
   .yearchips button { flex: none; font: inherit; font-size: 17px; padding: 8px 16px; border-radius: 999px;
     border: 2px solid var(--line); background: var(--card); color: var(--ink); }
   .yearchips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
-  .section-title { font-family: var(--mincho); font-weight: 600; font-size: 20px; margin: 24px 4px 10px; }
+  .section-title { font-family: var(--ui-head); font-weight: 600; font-size: 20px; margin: 24px 4px 10px; }
 
   /* 狭い画面・大きい文字への対策 */
   h1 { white-space: nowrap; }
@@ -210,7 +214,7 @@
   /* 傾向 */
   .tabs { gap: 6px; padding: 10px 12px; }
   .tabs button { font-size: 16px; padding: 11px 2px; }
-  .lead { font-family: var(--mincho); font-size: calc(18px * var(--fs)); line-height: 1.7; background: var(--accent-soft);
+  .lead { font-family: var(--ui-head); font-size: calc(18px * var(--fs)); line-height: 1.7; background: var(--accent-soft);
     border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; }
   .lead b { color: var(--accent); }
   .hbars { display: flex; flex-direction: column; gap: 9px; }
@@ -238,7 +242,7 @@
   .hero .figs { display: flex; gap: 22px; align-items: baseline; margin: 4px 0 10px; flex-wrap: wrap; }
   .hero .fig { font-size: 44px; font-weight: 800; line-height: 1.05; }
   .hero .fig small { font-size: 16px; font-weight: 600; margin-left: 3px; opacity: .9; }
-  .hero p { margin: 0; font-family: var(--mincho); font-size: calc(17px * var(--fs)); line-height: 1.75; }
+  .hero p { margin: 0; font-family: var(--ui-head); font-size: calc(17px * var(--fs)); line-height: 1.75; }
   .hero p b { color: #ffd9a8; font-weight: 700; }
   .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
   .tile { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
@@ -464,7 +468,8 @@
   /* 見出しカード・ブックエンド */
   .bk-div { flex: none; position: relative; width: 22px; height: 122px; background: linear-gradient(90deg, #efe4c8, #e2d3b0); border-radius: 2px;
     box-shadow: 1px 0 2px rgba(0,0,0,.5); display: flex; justify-content: center; padding-top: 10px; margin: 0 2px; }
-  .bk-div span { writing-mode: vertical-rl; font-family: var(--mincho); font-size: 12px; font-weight: 700; color: #4a2e18; letter-spacing: .08em; }
+  .bk-div span { writing-mode: vertical-rl; font-family: var(--mincho); font-size: 12px; font-weight: 700; color: #4a2e18; letter-spacing: .04em;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-height: 108px; width: 1.25em; line-height: 1.25; }
   .bk-div::before { content: ""; position: absolute; top: -12px; right: 0; width: 14px; height: 14px; background: var(--tab, #b5562f); border-radius: 3px 3px 0 0; }
   .bk-end { flex: none; width: 12px; height: 96px; margin-left: auto; border-radius: 2px 2px 0 0;
     background: linear-gradient(90deg, #6d6a66, #b9b5ae 40%, #77736d); box-shadow: -2px 0 4px rgba(0,0,0,.5); }
@@ -474,7 +479,7 @@
   .shelf-sort button { font: inherit; font-size: calc(14px * var(--fs)); padding: 7px 12px; border-radius: 999px; color: #e7d3a8;
     background: rgba(255,255,255,.05); border: 1px solid rgba(217,180,106,.4); }
   .shelf-sort button[aria-pressed="true"] { background: #d9b46a; color: #2a1d12; font-weight: 700; border-color: #d9b46a; }
-  .bk-vol { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); min-width: 15px; height: 15px; padding: 0 3px;
+  .bk-vol { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); min-width: 15px; max-width: calc(100% - 2px); height: 15px; padding: 0 2px; letter-spacing: -.05em;
     border: 1px solid var(--foil); border-radius: 3px; font-size: 10px; line-height: 13px; font-weight: 800; text-align: center;
     color: var(--foil); background: rgba(0,0,0,.28); }
   .bk.flat .bk-vol { left: auto; right: 6px; bottom: 50%; transform: translateY(50%); }
@@ -1045,7 +1050,8 @@ function bookEl(b, dateLabel, opt = {}) {
   const head = seriesHead(b);  // シリーズは代表の巻の色と絵でそろえる
   const h = hash(head.asin), d = bookDims(b);
   const sp = head.spine || { bg: SPINE_COLORS[h % SPINE_COLORS.length], fg: "#f3e7cc", foil: "#d9b46a" };
-  const vol = seriesKey(b) ? ((b.series[0] || {}).sequence || "") : "";
+  const seqRaw = seriesKey(b) ? String((b.series[0] || {}).sequence || "") : "";
+  const vol = /^(\d{1,3}(\.\d)?|[上中下前後])$/.test(seqRaw) ? seqRaw : "";
   const n = note(b.asin);
   const flat = !!opt.flat;
   const W = flat ? Math.round(d.h * 0.7) : d.w, H = flat ? Math.max(14, Math.round(d.w * 0.8)) : d.h;
@@ -1206,7 +1212,8 @@ function bookPages(b) {
     ["購入した日", jp(b.purchase_date, true)], ["聞き始め", startedText(b)],
     ["聴き終えた日", b.finished ? (b.finished_at ? jp(b.finished_at, true) : "記録より前") : `まだ（${Math.round(b.percent || 0)}%）`]]
     .filter(r => r[1]);
-  const summary = (b.summary || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  const summary = (b.summary || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()
+    .replace(/^＊[^。]*(差し替え|修正)[^。]*。\s*(（[^）]*）)?\s*/, "");  // 「＊本タイトルは差し替え…」のお知らせ文は省く
   const days = (b.listened_days || []).slice().reverse();
   return [
     `<h4>この本の記録</h4><ul style="list-style:none;padding:0">${rows.map(([k, v]) => `<li><span class="k">${k}</span>${esc(v)}</li>`).join("")}</ul>`,
