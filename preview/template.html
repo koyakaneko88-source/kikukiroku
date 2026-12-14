@@ -405,6 +405,69 @@
   /* 聴いている途中：付箋（高さ＝進み具合） */
   .spine .tab { position: absolute; right: -4px; width: 7px; height: 12px; background: #f2c94c; border-radius: 0 2px 2px 0;
     box-shadow: 1px 1px 1px rgba(0,0,0,.3); }
+
+  /* ---- 本物の本棚 ---- */
+  .cab { margin: 0 10px; padding: 14px 12px 0; border-radius: 6px 6px 3px 3px;
+    background: linear-gradient(90deg, #4a2e18, #6b4426 6%, #5a3a20 50%, #6b4426 94%, #4a2e18);
+    box-shadow: 0 30px 50px rgba(0,0,0,.6), inset 0 2px 0 rgba(255,220,170,.18); }
+  .cab-row { position: relative; height: 214px; display: flex; flex-direction: column; justify-content: flex-end; overflow: visible;
+    background: linear-gradient(180deg, #24160c 0%, #2e1d10 40%, #3a2614 100%); box-shadow: inset 6px 0 10px rgba(0,0,0,.55), inset -6px 0 10px rgba(0,0,0,.55); }
+  .cab-row::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 46px; z-index: 2; pointer-events: none;
+    background: linear-gradient(180deg, rgba(0,0,0,.6), transparent); }
+  .cab-row::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    background: radial-gradient(80% 70% at 50% 10%, rgba(255,214,150,.13), transparent 65%), linear-gradient(90deg, rgba(0,0,0,.35), transparent 12%, transparent 88%, rgba(0,0,0,.35)); }
+  .cab-in { position: relative; z-index: 1; display: flex; align-items: flex-end; gap: 1px; padding: 0 4px; }
+  .cab-board { position: relative; z-index: 3; height: 18px;
+    background: linear-gradient(180deg, #a06a3c 0 3px, #7b4f2b 3px, #6b4426 60%, #4f321b 100%);
+    box-shadow: 0 6px 10px rgba(0,0,0,.45); margin: 0 -12px; }
+  .cab-board::after { content: ""; position: absolute; inset: 3px 0 0; opacity: .35;
+    background: repeating-linear-gradient(90deg, transparent 0 53px, rgba(40,20,8,.6) 53px 54px, transparent 54px 131px, rgba(40,20,8,.4) 131px 132px); }
+  .cab-foot { height: 14px; margin: 0 -12px; background: linear-gradient(180deg, #4a2e18, #2c1a0d); border-radius: 0 0 3px 3px; }
+
+  .bk { position: relative; flex: none; border: 0; padding: 0; margin: 0; cursor: pointer; font: inherit; color: var(--fg);
+    background: var(--bg); border-radius: 2px 2px 1px 1px; transform-origin: bottom center; transition: transform .25s ease;
+    box-shadow: 1px 0 1px rgba(0,0,0,.55), -1px 0 0 rgba(0,0,0,.35); }
+  .bk:active, .bk:focus-visible { transform: translateY(-12px); outline: none; }
+  .bk-art { position: absolute; inset: 0; border-radius: inherit; background-color: var(--bg); background-size: auto 100%; background-repeat: no-repeat; }
+  .bk-panel { position: absolute; left: 0; right: 0; top: 9%; bottom: 17%; background: var(--bg); display: flex; flex-direction: column;
+    align-items: center; padding: 7px 0 5px; gap: 6px; box-shadow: 0 -1px 0 var(--foil), 0 1px 0 var(--foil); }
+  .bk-t { writing-mode: vertical-rl; font-family: var(--mincho); font-weight: 600; font-size: 13px; line-height: 1; letter-spacing: .06em;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1 1 0; min-height: 0; width: 1.2em; }
+  .bk-a { writing-mode: vertical-rl; font-family: var(--mincho); font-size: 9px; opacity: .8; white-space: nowrap; overflow: hidden; max-height: 40%; flex: none; }
+  .bk-d { position: absolute; left: 0; right: 0; bottom: 5px; text-align: center; font-size: 9px; color: var(--foil); font-weight: 700;
+    text-shadow: 0 1px 2px rgba(0,0,0,.7); }
+  .bk-light { position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+    background: linear-gradient(90deg, rgba(255,255,255,.22) 0, rgba(255,255,255,.05) 14%, transparent 45%, rgba(0,0,0,.12) 75%, rgba(0,0,0,.42) 100%),
+      linear-gradient(180deg, rgba(255,240,210,.14), transparent 30%, transparent 80%, rgba(0,0,0,.25)); }
+  .bk-obi { position: absolute; left: 0; right: 0; bottom: 0; height: 21%; background: #f3efe3; box-shadow: 0 -1px 2px rgba(0,0,0,.35);
+    display: flex; align-items: center; justify-content: center; }
+  .bk-obi span { writing-mode: vertical-rl; font-size: 8px; color: #b3262e; font-weight: 800; letter-spacing: .1em; }
+  .bk .rib, .bk .slip, .bk .tab { z-index: 1; }
+  .bk .rib { position: absolute; top: -18px; width: 5px; height: 26px; left: 30%; z-index: -1;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%); }
+  .bk .rib.s5 { background: #b3262e; } .bk .rib.s4 { background: #c9952b; } .bk .rib.s3, .bk .rib.s2, .bk .rib.s1 { background: #4a6b8a; }
+  .bk .slip { position: absolute; top: -12px; right: 12%; width: 9px; height: 18px; z-index: -1; background: #f4ecd8;
+    background-image: repeating-linear-gradient(180deg, transparent 0 4px, rgba(120,90,50,.35) 4px 5px); transform: rotate(4deg); }
+  .bk .tab { position: absolute; right: -4px; width: 7px; height: 12px; background: #f2c94c; border-radius: 0 2px 2px 0; box-shadow: 1px 1px 1px rgba(0,0,0,.3); z-index: 2; }
+  .bk.lean { margin-left: auto; margin-right: 16px; transform-origin: bottom left; transform: rotate(6deg); }
+  .bk.lean:active { transform: rotate(6deg) translateY(-10px); }
+  .bk.lean + .bk-end { margin-left: 0; }
+  /* 平積み */
+  .bk-stack { flex: none; display: flex; flex-direction: column; align-items: flex-start; gap: 0; margin-left: 6px; }
+  .bk.flat .bk-panel { top: 0; bottom: 0; left: 14%; right: 18%; flex-direction: row; padding: 0 6px; box-shadow: -1px 0 0 var(--foil), 1px 0 0 var(--foil); }
+  .bk.flat .bk-t, .bk.flat .bk-a { writing-mode: horizontal-tb; width: auto; height: auto; line-height: 1.1; }
+  .bk.flat .bk-t { font-size: 11px; display: flex; align-items: center; }
+  .bk.flat .bk-a { display: none; }
+  .bk.flat .bk-d { display: none; }
+  .bk.flat .bk-light { background: linear-gradient(180deg, rgba(255,255,255,.2), transparent 40%, rgba(0,0,0,.35)); }
+  .bk.flat:nth-child(2) { margin-left: 6px; } .bk.flat:nth-child(3) { margin-left: 2px; }
+  /* 見出しカード・ブックエンド */
+  .bk-div { flex: none; position: relative; width: 22px; height: 122px; background: linear-gradient(90deg, #efe4c8, #e2d3b0); border-radius: 2px;
+    box-shadow: 1px 0 2px rgba(0,0,0,.5); display: flex; justify-content: center; padding-top: 10px; margin: 0 2px; }
+  .bk-div span { writing-mode: vertical-rl; font-family: var(--mincho); font-size: 12px; font-weight: 700; color: #4a2e18; letter-spacing: .08em; }
+  .bk-div::before { content: ""; position: absolute; top: -12px; right: 0; width: 14px; height: 14px; background: var(--tab, #b5562f); border-radius: 3px 3px 0 0; }
+  .bk-end { flex: none; width: 12px; height: 96px; margin-left: auto; border-radius: 2px 2px 0 0;
+    background: linear-gradient(90deg, #6d6a66, #b9b5ae 40%, #77736d); box-shadow: -2px 0 4px rgba(0,0,0,.5); }
 </style>
 </head>
 <body>
@@ -944,42 +1007,119 @@ function renderTrend() {
 // ---- 本棚 ----
 const SPINE_COLORS = ["#2b4a7e", "#6b4226", "#2f5d46", "#57386f", "#1f2c52", "#7a2f2f", "#3b5a6b", "#7d6233", "#4a3b5c", "#2d4f3a"];
 function hash(s) { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
-const SPINE_KINDS = ["cloth", "leather", "label", "cloth", "label"];
-function spine(b, dateLabel) {
-  const h = hash(b.asin);
-  const w = Math.max(22, Math.min(36, Math.round((b.length_min || 480) / 26)));
-  const ht = 136 + (h % 5) * 8;
-  const sp = b.spine || { bg: SPINE_COLORS[h % SPINE_COLORS.length], fg: "#f3e7cc", foil: "#d9b46a" };
-  const kind = SPINE_KINDS[(h >> 3) % SPINE_KINDS.length];
-  const n = note(b.asin);
-  const extras = (n.stars ? `<i class="rib s${n.stars}" aria-hidden="true"></i>` : "")
-    + (n.memo ? `<i class="slip" aria-hidden="true"></i>` : "")
-    + (!b.finished && b.percent > 0 ? `<i class="tab" style="top:${Math.round((1 - b.percent / 100) * (ht - 30)) + 8}px" aria-hidden="true"></i>` : "");
-  const author = w >= 26 && (b.authors || [])[0] ? `<span class="a">${esc(b.authors[0])}</span>` : "";
-  const label = `${b.title}${n.stars ? `、★${n.stars}` : ""}${n.memo ? "、メモあり" : ""}`;
-  return `<button class="spine ${kind} ${b.finished ? "" : "reading"}" data-book="${esc(b.asin)}" aria-label="${esc(label)}"
-    style="width:${w}px;height:${ht}px;--bg:${esc(sp.bg)};--fg:${esc(sp.fg)};--foil:${esc(sp.foil)}">
-    ${extras}<span class="t">${esc(b.title)}</span>${author}<span class="d">${esc(dateLabel)}</span></button>`;
+function smallCover(u) { return u ? u.replace(/\._[A-Z]{2}\d+_\.(jpg|jpeg|png)$/i, "._SL160_.$1") : ""; }
+function bookDims(b) {
+  const h = hash(b.asin), f = h % 10;
+  const H = f < 5 ? 150 : f < 7 ? 166 : 182;          // 文庫・新書・単行本くらい
+  const W = Math.max(18, Math.min(40, Math.round((b.length_min || 480) / 24)));
+  return { w: W, h: H };
 }
+function bookEl(b, dateLabel, opt = {}) {
+  const h = hash(b.asin), d = bookDims(b);
+  const sp = b.spine || { bg: SPINE_COLORS[h % SPINE_COLORS.length], fg: "#f3e7cc", foil: "#d9b46a" };
+  const n = note(b.asin);
+  const flat = !!opt.flat;
+  const W = flat ? Math.round(d.h * 0.7) : d.w, H = flat ? Math.max(14, Math.round(d.w * 0.8)) : d.h;
+  const isNew = b.purchase_date && daysBetween(b.purchase_date, todayJST()) <= 21;
+  const extras = flat ? "" : (n.stars ? `<i class="rib s${n.stars}" aria-hidden="true"></i>` : "")
+    + (n.memo ? `<i class="slip" aria-hidden="true"></i>` : "")
+    + (!b.finished && b.percent > 0 ? `<i class="tab" style="top:${Math.round((1 - b.percent / 100) * (H - 30)) + 8}px" aria-hidden="true"></i>` : "");
+  const label = `${b.title}${n.stars ? `、★${n.stars}` : ""}${n.memo ? "、メモあり" : ""}`;
+  const author = !flat && W >= 28 && (b.authors || [])[0] ? `<span class="bk-a">${esc(b.authors[0])}</span>` : "";
+  return `<button class="bk ${flat ? "flat" : ""} ${opt.lean ? "lean" : ""}" data-book="${esc(b.asin)}" aria-label="${esc(label)}"
+    data-cv="${esc(smallCover(b.cover))}" data-x="${5 + (h % 30)}"
+    style="width:${W}px;height:${H}px;--bg:${esc(sp.bg)};--fg:${esc(sp.fg)};--foil:${esc(sp.foil)}">
+    <span class="bk-art"></span>
+    <span class="bk-panel"><span class="bk-t">${esc(b.title)}</span>${author}</span>
+    ${!flat && !isNew && W >= 27 ? `<span class="bk-d">${esc(dateLabel)}</span>` : ""}
+    ${!flat && isNew ? `<span class="bk-obi"><span>新着</span></span>` : ""}
+    <span class="bk-light"></span>${extras}</button>`;
+}
+
+let coverObserver = null;
+function watchCovers(root) {
+  if (coverObserver) coverObserver.disconnect();
+  const load = el => {
+    const u = el.dataset.cv; if (!u) return;
+    const art = el.querySelector(".bk-art");
+    art.style.backgroundImage = `url("${u}")`;
+    art.style.backgroundPosition = el.classList.contains("flat") ? `center ${el.dataset.x}%` : `${el.dataset.x}% 0`;
+    if (el.classList.contains("flat")) art.style.backgroundSize = "100% auto";
+    el.removeAttribute("data-cv");
+  };
+  if (!("IntersectionObserver" in window)) return root.querySelectorAll("[data-cv]").forEach(load);
+  coverObserver = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { load(e.target); coverObserver.unobserve(e.target); } }), { rootMargin: "300px" });
+  root.querySelectorAll("[data-cv]").forEach(el => coverObserver.observe(el));
+}
+
 function renderShelf() {
   const reading = BOOKS.filter(b => !b.finished && b.percent > 0).sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
   const byMonth = {};
   for (const b of BOOKS.filter(b => b.finished && b.finished_at)) (byMonth[b.finished_at.slice(0, 7)] ||= []).push(b);
   const months = Object.keys(byMonth).sort().reverse();
-  const shelf = (label, count, books, dateFn) => `<section class="shelf">
-      <div class="shelf-label"><span>${label}</span><small>${count}冊</small></div>
-      <div class="row">${books.map(b => spine(b, dateFn(b))).join("")}</div>
-      <div class="board"></div><div class="reflect-gap"></div></section>`;
-  let html = "";
-  if (reading.length) html += shelf("いま聴いている本", reading.length, reading, b => `${Math.round(b.percent)}%`);
+  // 並べる順：見出しカード → 本 …
+  const items = [];
+  if (reading.length) { items.push({ div: "いま聴いている", tab: "#f2c94c" }); reading.forEach(b => items.push({ b, d: `${Math.round(b.percent)}%` })); }
   for (const m of months) {
-    const list = byMonth[m].sort((a, b) => a.finished_at.localeCompare(b.finished_at));
-    html += shelf(`${Number(m.slice(0, 4))}年${Number(m.slice(5))}月`, list.length, list, b => jpShort(b.finished_at));
+    items.push({ div: `${Number(m.slice(0, 4))}年${Number(m.slice(5))}月`, tab: "#b5562f" });
+    byMonth[m].sort((a, b) => a.finished_at.localeCompare(b.finished_at)).forEach(b => items.push({ b, d: jpShort(b.finished_at) }));
   }
-  document.getElementById("main").innerHTML = `<div class="room">
-      <h2>BOOKSHELF</h2><div class="sub">聴き終えた本が、月ごとに並びます</div>
-      ${html || `<div class="sub">聴き終えた本はまだありません</div>`}</div>`;
+  const main = document.getElementById("main");
+  main.innerHTML = `<div class="room"><h2>BOOKSHELF</h2><div class="sub">聴き終えた本が、月ごとに並んでいます</div><div class="cab" id="cab"></div></div>`;
+  const cab = document.getElementById("cab");
+  const W = cab.clientWidth - 24 - 8;
+  // 段に詰める（はみ出したら次の段へ。余りが大きければ平積み、少しなら立てかけ＋ブックエンド）
+  const rows = []; let row = [], used = 0;
+  const widthOf = it => it.div ? 26 : bookDims(it.b).w + 1;
+  // i 番目から、幅 left に横にして積める本（最大3冊）
+  const takeStack = (i, left) => {
+    const out = [];
+    for (let j = i; j < items.length && out.length < 3 && items[j].b && Math.round(bookDims(items[j].b).h * 0.7) + 8 <= left; j++) out.push(items[j]);
+    return out;
+  };
+  const close = () => {
+    const left = W - used;
+    if (row.length && left >= 22 && left < 112) {
+      const last = row[row.length - 1]; if (last.b) last.lean = true;
+      row.push({ end: true });
+    }
+    rows.push(row); row = []; used = 0;
+  };
+  for (let i = 0; i < items.length; i++) {
+    const it = items[i], w = widthOf(it);
+    // 本物らしく：2段目から3段ごとに端を平積み、その次の段は立てかけ＋ブックエンド
+    const r = rows.length;
+    if (it.b && row.length > 3 && r % 3 === 1 && used + w > W - 116 && used <= W - 112) {
+      const stack = takeStack(i, W - used);
+      if (stack.length) { i += stack.length - 1; row.push({ stack }); used = W; close(); continue; }
+    }
+    if (it.b && row.length > 3 && r % 3 === 2 && used + w > W - 44) {
+      const last = row[row.length - 1]; if (last.b) last.lean = true;
+      row.push({ end: true }); rows.push(row); row = []; used = 0;
+    }
+    if (used + w > W && row.length) {
+      const left = W - used;
+      // 平積み：次の本から最大3冊、横にして積む
+      if (left >= 112 && it.b) {
+        const stack = takeStack(i, left);
+        if (stack.length) { i += stack.length - 1; row.push({ stack }); used = W; close(); continue; }
+      }
+      close();
+    }
+    row.push(it); used += w;
+  }
+  if (row.length) close();
+  cab.innerHTML = rows.map(r => `<div class="cab-row"><div class="cab-in">${r.map(it =>
+      it.end ? `<i class="bk-end" aria-hidden="true"></i>`
+      : it.div ? `<div class="bk-div" style="--tab:${it.tab}"><span>${esc(it.div)}</span></div>`
+      : it.stack ? `<div class="bk-stack">${it.stack.slice().reverse().map(s => bookEl(s.b, s.d, { flat: true })).join("")}</div>`
+      : bookEl(it.b, it.d, { lean: it.lean })).join("")}</div><div class="cab-board"></div></div>`).join("")
+    + `<div class="cab-foot"></div>`;
+  if (!items.length) cab.innerHTML = `<div class="sub" style="padding:30px">聴き終えた本はまだありません</div>`;
+  watchCovers(cab);
 }
+let shelfW = 0;
+window.addEventListener("resize", () => { if (tab === "shelf" && Math.abs(window.innerWidth - shelfW) > 30) { shelfW = window.innerWidth; renderShelf(); } });
 
 // 本を開く：表紙 → ページ（めくり）
 let FB = null;
