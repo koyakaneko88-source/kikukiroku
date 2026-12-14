@@ -482,6 +482,7 @@
   .bk-vol { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); min-width: 15px; max-width: calc(100% - 2px); height: 15px; padding: 0 2px; letter-spacing: -.05em;
     border: 1px solid var(--foil); border-radius: 3px; font-size: 10px; line-height: 13px; font-weight: 800; text-align: center;
     color: var(--foil); background: rgba(0,0,0,.28); }
+  .bk-vol.v2 { font-size: 8.5px; padding: 0 1px; min-width: 14px; letter-spacing: -.08em; }
   .bk.flat .bk-vol { left: auto; right: 6px; bottom: 50%; transform: translateY(50%); }
   .pile { flex: none; display: flex; flex-direction: column; align-items: center; margin-left: 10px; }
   .pile .bk.flat { margin-left: 0 !important; }
@@ -1066,7 +1067,7 @@ function bookEl(b, dateLabel, opt = {}) {
     style="width:${W}px;height:${H}px;--bg:${esc(sp.bg)};--fg:${esc(sp.fg)};--foil:${esc(sp.foil)}">
     <span class="bk-art"></span>
     <span class="bk-panel"><span class="bk-t">${esc(cleanTitle(b.title))}</span>${author}</span>
-    ${vol && !isNew ? `<span class="bk-vol">${esc(vol)}</span>` : !flat && !isNew && W >= 27 && dateLabel ? `<span class="bk-d">${esc(dateLabel)}</span>` : ""}
+    ${vol && !isNew ? `<span class="bk-vol ${vol.length >= 2 ? "v2" : ""}">${esc(vol)}</span>` : !flat && !isNew && W >= 27 && dateLabel ? `<span class="bk-d">${esc(dateLabel)}</span>` : ""}
     ${!flat && isNew ? `<span class="bk-obi"><span>新着</span></span>` : ""}
     <span class="bk-light"></span>${extras}</button>`;
 }
