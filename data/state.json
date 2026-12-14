@@ -1964,14 +1964,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGZ3KK3Q",
-     "title": "時計館の殺人",
-     "sequence": "下"
-    },
-    {
      "asin": "B0GGHGZ34J",
      "title": "｢館｣シリーズ",
      "sequence": ""
+    },
+    {
+     "asin": "B0GGZ3KK3Q",
+     "title": "時計館の殺人",
+     "sequence": "下"
     }
    ],
    "genres": [
@@ -5310,7 +5310,7 @@
    }
   }
  },
- "updated_at": "2026-12-14",
+ "updated_at": "2026-12-15",
  "series": {
   "B0CNR4JMSV": {
    "asin": "B0CNR4JMSV",
@@ -6278,24 +6278,6 @@
     }
    ]
   },
-  "B0GGZ3KK3Q": {
-   "asin": "B0GGZ3KK3Q",
-   "title": "時計館の殺人",
-   "items": [
-    {
-     "asin": "B0GGHMGGQF",
-     "sequence": "上",
-     "title": "時計館の殺人〈新装改訂版〉（上）",
-     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg"
-    },
-    {
-     "asin": "B0GGHF1SXM",
-     "sequence": "下",
-     "title": "時計館の殺人〈新装改訂版〉（下）",
-     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg"
-    }
-   ]
-  },
   "B0GGHGZ34J": {
    "asin": "B0GGHGZ34J",
    "title": "｢館｣シリーズ",
@@ -6309,6 +6291,24 @@
     {
      "asin": "B0GGHF1SXM",
      "sequence": "",
+     "title": "時計館の殺人〈新装改訂版〉（下）",
+     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg"
+    }
+   ]
+  },
+  "B0GGZ3KK3Q": {
+   "asin": "B0GGZ3KK3Q",
+   "title": "時計館の殺人",
+   "items": [
+    {
+     "asin": "B0GGHMGGQF",
+     "sequence": "上",
+     "title": "時計館の殺人〈新装改訂版〉（上）",
+     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg"
+    },
+    {
+     "asin": "B0GGHF1SXM",
+     "sequence": "下",
      "title": "時計館の殺人〈新装改訂版〉（下）",
      "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg"
     }
@@ -6681,7 +6681,7 @@
    ]
   }
  },
- "series_updated": "2026-12-14",
+ "series_updated": "2026-12-15",
  "daily_minutes": {
   "2026-11-14": 78,
   "2026-11-15": 75,
