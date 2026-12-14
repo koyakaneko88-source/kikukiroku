@@ -2011,14 +2011,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGZ3KK3Q",
-     "title": "時計館の殺人",
-     "sequence": "上"
-    },
-    {
      "asin": "B0GGHGZ34J",
      "title": "｢館｣シリーズ",
      "sequence": ""
+    },
+    {
+     "asin": "B0GGZ3KK3Q",
+     "title": "時計館の殺人",
+     "sequence": "上"
     }
    ],
    "genres": [
