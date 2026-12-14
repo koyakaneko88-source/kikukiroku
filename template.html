@@ -8,6 +8,9 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#f5efe4">
 <title>きくきろく</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Shippori+Mincho:wght@500;700&display=swap">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
@@ -22,8 +25,9 @@
     --accent-soft: #f1ddd0;
     --green: #4f7a4a;
     --radius: 16px;
-    --mincho: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif CJK JP", "Noto Serif JP", serif;
-    --gothic: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    --mincho: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif CJK JP", "Noto Serif JP", serif;
+    --gothic: "BIZ UDPGothic", -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    --ui-head: var(--gothic);
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
@@ -33,7 +37,7 @@
     padding: env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 24px);
   }
   header { padding: 22px 20px 6px; }
-  h1 { font-family: var(--mincho); font-size: 28px; margin: 0; letter-spacing: .08em; font-weight: 600; }
+  h1 { font-family: var(--ui-head); font-size: 28px; margin: 0; letter-spacing: .08em; font-weight: 600; }
   .updated { color: var(--sub); font-size: 15px; margin-top: 2px; }
 
   .tabs {
@@ -70,7 +74,7 @@
   }
   .info { min-width: 0; flex: 1; }
   .title {
-    font-family: var(--mincho); font-weight: 600; font-size: calc(19px * var(--fs)); line-height: 1.4;
+    font-family: var(--ui-head); font-weight: 600; font-size: calc(19px * var(--fs)); line-height: 1.4;
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
   .author { color: var(--sub); font-size: calc(15px * var(--fs)); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -103,7 +107,7 @@
   }
   .chips button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 700; }
   .count { color: var(--sub); font-size: calc(15px * var(--fs)); margin: 0 2px 10px; }
-  .month { font-family: var(--mincho); font-weight: 600; font-size: calc(18px * var(--fs)); margin: 20px 4px 10px; color: var(--sub); }
+  .month { font-family: var(--ui-head); font-weight: 600; font-size: calc(18px * var(--fs)); margin: 20px 4px 10px; color: var(--sub); }
 
   /* 詳細 */
   .sheet { position: fixed; inset: 0; z-index: 20; background: var(--paper); overflow-y: auto; display: none; }
@@ -118,7 +122,7 @@
   }
   .detail { padding: 20px; max-width: 640px; margin: 0 auto; }
   .detail .big-cover { display: block; width: 62%; max-width: 260px; aspect-ratio: 1; object-fit: cover; margin: 6px auto 18px; border-radius: 10px; box-shadow: 0 6px 18px rgba(60,40,20,.25); background: var(--line); }
-  .detail h2 { font-family: var(--mincho); font-size: calc(24px * var(--fs)); line-height: 1.45; margin: 0 0 4px; }
+  .detail h2 { font-family: var(--ui-head); font-size: calc(24px * var(--fs)); line-height: 1.45; margin: 0 0 4px; }
   .detail .subtitle { color: var(--sub); margin-bottom: 14px; }
   dl { margin: 14px 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 16px; }
   dl div { display: flex; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
@@ -139,7 +143,7 @@
   }
   .tabs button { font-size: 18px; }
   .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 14px; }
-  .panel h3 { font-family: var(--mincho); font-size: 19px; margin: 0 0 10px; }
+  .panel h3 { font-family: var(--ui-head); font-size: 19px; margin: 0 0 10px; }
   .big { font-size: 30px; font-weight: 800; color: var(--accent); line-height: 1.2; }
   .big small { font-size: 16px; color: var(--sub); font-weight: 400; margin-left: 4px; }
   .stats { display: flex; gap: 12px; }
@@ -194,7 +198,7 @@
   .yearchips button { flex: none; font: inherit; font-size: 17px; padding: 8px 16px; border-radius: 999px;
     border: 2px solid var(--line); background: var(--card); color: var(--ink); }
   .yearchips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
-  .section-title { font-family: var(--mincho); font-weight: 600; font-size: 20px; margin: 24px 4px 10px; }
+  .section-title { font-family: var(--ui-head); font-weight: 600; font-size: 20px; margin: 24px 4px 10px; }
 
   /* 狭い画面・大きい文字への対策 */
   h1 { white-space: nowrap; }
@@ -210,7 +214,7 @@
   /* 傾向 */
   .tabs { gap: 6px; padding: 10px 12px; }
   .tabs button { font-size: 16px; padding: 11px 2px; }
-  .lead { font-family: var(--mincho); font-size: calc(18px * var(--fs)); line-height: 1.7; background: var(--accent-soft);
+  .lead { font-family: var(--ui-head); font-size: calc(18px * var(--fs)); line-height: 1.7; background: var(--accent-soft);
     border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; }
   .lead b { color: var(--accent); }
   .hbars { display: flex; flex-direction: column; gap: 9px; }
@@ -238,7 +242,7 @@
   .hero .figs { display: flex; gap: 22px; align-items: baseline; margin: 4px 0 10px; flex-wrap: wrap; }
   .hero .fig { font-size: 44px; font-weight: 800; line-height: 1.05; }
   .hero .fig small { font-size: 16px; font-weight: 600; margin-left: 3px; opacity: .9; }
-  .hero p { margin: 0; font-family: var(--mincho); font-size: calc(17px * var(--fs)); line-height: 1.75; }
+  .hero p { margin: 0; font-family: var(--ui-head); font-size: calc(17px * var(--fs)); line-height: 1.75; }
   .hero p b { color: #ffd9a8; font-weight: 700; }
   .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
   .tile { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
@@ -464,7 +468,8 @@
   /* 見出しカード・ブックエンド */
   .bk-div { flex: none; position: relative; width: 22px; height: 122px; background: linear-gradient(90deg, #efe4c8, #e2d3b0); border-radius: 2px;
     box-shadow: 1px 0 2px rgba(0,0,0,.5); display: flex; justify-content: center; padding-top: 10px; margin: 0 2px; }
-  .bk-div span { writing-mode: vertical-rl; font-family: var(--mincho); font-size: 12px; font-weight: 700; color: #4a2e18; letter-spacing: .08em; }
+  .bk-div span { writing-mode: vertical-rl; font-family: var(--mincho); font-size: 12px; font-weight: 700; color: #4a2e18; letter-spacing: .04em;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-height: 108px; width: 1.25em; line-height: 1.25; }
   .bk-div::before { content: ""; position: absolute; top: -12px; right: 0; width: 14px; height: 14px; background: var(--tab, #b5562f); border-radius: 3px 3px 0 0; }
   .bk-end { flex: none; width: 12px; height: 96px; margin-left: auto; border-radius: 2px 2px 0 0;
     background: linear-gradient(90deg, #6d6a66, #b9b5ae 40%, #77736d); box-shadow: -2px 0 4px rgba(0,0,0,.5); }
@@ -474,9 +479,10 @@
   .shelf-sort button { font: inherit; font-size: calc(14px * var(--fs)); padding: 7px 12px; border-radius: 999px; color: #e7d3a8;
     background: rgba(255,255,255,.05); border: 1px solid rgba(217,180,106,.4); }
   .shelf-sort button[aria-pressed="true"] { background: #d9b46a; color: #2a1d12; font-weight: 700; border-color: #d9b46a; }
-  .bk-vol { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); min-width: 15px; height: 15px; padding: 0 3px;
+  .bk-vol { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); min-width: 15px; max-width: calc(100% - 2px); height: 15px; padding: 0 2px; letter-spacing: -.05em;
     border: 1px solid var(--foil); border-radius: 3px; font-size: 10px; line-height: 13px; font-weight: 800; text-align: center;
-    color: var(--foil); background: rgba(0,0,0,.28); }
+    color: var(--foil); background: rgba(20,12,6,.72); }
+  .bk-vol.v2 { font-size: 8.5px; padding: 0 1px; min-width: 14px; letter-spacing: -.08em; }
   .bk.flat .bk-vol { left: auto; right: 6px; bottom: 50%; transform: translateY(50%); }
   .pile { flex: none; display: flex; flex-direction: column; align-items: center; margin-left: 10px; }
   .pile .bk.flat { margin-left: 0 !important; }
@@ -1045,7 +1051,8 @@ function bookEl(b, dateLabel, opt = {}) {
   const head = seriesHead(b);  // シリーズは代表の巻の色と絵でそろえる
   const h = hash(head.asin), d = bookDims(b);
   const sp = head.spine || { bg: SPINE_COLORS[h % SPINE_COLORS.length], fg: "#f3e7cc", foil: "#d9b46a" };
-  const vol = seriesKey(b) ? ((b.series[0] || {}).sequence || "") : "";
+  const seqRaw = seriesKey(b) ? String((b.series[0] || {}).sequence || "") : "";
+  const vol = /^(\d{1,3}(\.\d)?|[上中下前後])$/.test(seqRaw) ? seqRaw : "";
   const n = note(b.asin);
   const flat = !!opt.flat;
   const W = flat ? Math.round(d.h * 0.7) : d.w, H = flat ? Math.max(14, Math.round(d.w * 0.8)) : d.h;
@@ -1060,7 +1067,7 @@ function bookEl(b, dateLabel, opt = {}) {
     style="width:${W}px;height:${H}px;--bg:${esc(sp.bg)};--fg:${esc(sp.fg)};--foil:${esc(sp.foil)}">
     <span class="bk-art"></span>
     <span class="bk-panel"><span class="bk-t">${esc(cleanTitle(b.title))}</span>${author}</span>
-    ${vol && !isNew ? `<span class="bk-vol">${esc(vol)}</span>` : !flat && !isNew && W >= 27 && dateLabel ? `<span class="bk-d">${esc(dateLabel)}</span>` : ""}
+    ${vol && !isNew ? `<span class="bk-vol ${vol.length >= 2 ? "v2" : ""}">${esc(vol)}</span>` : !flat && !isNew && W >= 27 && dateLabel ? `<span class="bk-d">${esc(dateLabel)}</span>` : ""}
     ${!flat && isNew ? `<span class="bk-obi"><span>新着</span></span>` : ""}
     <span class="bk-light"></span>${extras}</button>`;
 }
@@ -1102,23 +1109,13 @@ function renderShelf() {
     Object.values(g).sort((a, b) => Math.max(...b.map(x => Date.parse(sortKey(x)) || 0)) - Math.max(...a.map(x => Date.parse(sortKey(x)) || 0)))
       .forEach(list => group(list[0].series[0].title, list.sort(bySeq), "#6f8f5a"));
     if (rest.length) group("シリーズ以外", rest.sort((a, b) => sortKey(b).localeCompare(sortKey(a))), "#8a7458");
-  } else if (shelfSort === "color") {
-    const hsl = b => { const c = (seriesHead(b).spine || {}).bg || "#555555";
-      const [r, g2, bl] = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16) / 255);
-      const mx = Math.max(r, g2, bl), mn = Math.min(r, g2, bl), l = (mx + mn) / 2, d = mx - mn;
-      const sat = d ? d / (1 - Math.abs(2 * l - 1)) : 0;
-      let hh = 0; if (d) hh = mx === r ? ((g2 - bl) / d) % 6 : mx === g2 ? (bl - r) / d + 2 : (r - g2) / d + 4;
-      return { h: (hh * 60 + 360) % 360, s: sat, l }; };
-    shelved.map(b => ({ b, c: hsl(b) }))
-      .sort((x, y) => (x.c.s < .15) - (y.c.s < .15) || (x.c.s < .15 ? y.c.l - x.c.l : x.c.h - y.c.h || x.c.l - y.c.l))
-      .forEach(({ b }) => items.push({ b, d: dLabel(b) }));
   } else {
     if (reading.length) group("いま聴いている", reading, "#f2c94c");
     for (const m of months) group(`${Number(m.slice(0, 4))}年${Number(m.slice(5))}月`, byMonth[m].sort((a, b) => a.finished_at.localeCompare(b.finished_at)), "#b5562f");
   }
   const main = document.getElementById("main");
-  const SORTS_SHELF = [["month", "月ごと"], ["author", "著者ごと"], ["series", "シリーズごと"], ["color", "色ごと"]];
-  const subText = { month: "聴き終えた本が、月ごとに並んでいます", author: "よく聴いた著者から順に並んでいます", series: "シリーズごとに、巻の順に並んでいます", color: "背表紙の色で並べています" }[shelfSort];
+  const SORTS_SHELF = [["month", "月ごと"], ["author", "著者ごと"], ["series", "シリーズごと"]];
+  const subText = { month: "聴き終えた本が、月ごとに並んでいます", author: "よく聴いた著者から順に並んでいます", series: "シリーズごとに、巻の順に並んでいます" }[shelfSort];
   main.innerHTML = `<div class="room"><h2>BOOKSHELF</h2><div class="sub">${subText}</div>
     <div class="shelf-sort">${SORTS_SHELF.map(([k, l]) => `<button data-ss="${k}" aria-pressed="${shelfSort === k}">${l}</button>`).join("")}</div>
     <div class="cab" id="cab"></div></div>`;
@@ -1193,7 +1190,7 @@ function tsundokuRows(W) {
   }
   return html;
 }
-let shelfSort = (() => { try { return localStorage.getItem("kk_shelf_sort") || "month"; } catch (e) { return "month"; } })();
+let shelfSort = (() => { try { const v = localStorage.getItem("kk_shelf_sort"); return ["month", "author", "series"].includes(v) ? v : "month"; } catch (e) { return "month"; } })();
 let shelfW = 0;
 window.addEventListener("resize", () => { if (tab === "shelf" && Math.abs(window.innerWidth - shelfW) > 30) { shelfW = window.innerWidth; renderShelf(); } });
 
@@ -1206,7 +1203,8 @@ function bookPages(b) {
     ["購入した日", jp(b.purchase_date, true)], ["聞き始め", startedText(b)],
     ["聴き終えた日", b.finished ? (b.finished_at ? jp(b.finished_at, true) : "記録より前") : `まだ（${Math.round(b.percent || 0)}%）`]]
     .filter(r => r[1]);
-  const summary = (b.summary || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  const summary = (b.summary || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()
+    .replace(/^＊[^。]*(差し替え|修正)[^。]*。\s*(（[^）]*）)?\s*/, "");  // 「＊本タイトルは差し替え…」のお知らせ文は省く
   const days = (b.listened_days || []).slice().reverse();
   return [
     `<h4>この本の記録</h4><ul style="list-style:none;padding:0">${rows.map(([k, v]) => `<li><span class="k">${k}</span>${esc(v)}</li>`).join("")}</ul>`,
