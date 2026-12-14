@@ -468,6 +468,19 @@
   .bk-div::before { content: ""; position: absolute; top: -12px; right: 0; width: 14px; height: 14px; background: var(--tab, #b5562f); border-radius: 3px 3px 0 0; }
   .bk-end { flex: none; width: 12px; height: 96px; margin-left: auto; border-radius: 2px 2px 0 0;
     background: linear-gradient(90deg, #6d6a66, #b9b5ae 40%, #77736d); box-shadow: -2px 0 4px rgba(0,0,0,.5); }
+
+  /* 並べ替え・シリーズ・積ん読 */
+  .shelf-sort { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: -8px 12px 18px; }
+  .shelf-sort button { font: inherit; font-size: calc(14px * var(--fs)); padding: 7px 12px; border-radius: 999px; color: #e7d3a8;
+    background: rgba(255,255,255,.05); border: 1px solid rgba(217,180,106,.4); }
+  .shelf-sort button[aria-pressed="true"] { background: #d9b46a; color: #2a1d12; font-weight: 700; border-color: #d9b46a; }
+  .bk-vol { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); min-width: 15px; height: 15px; padding: 0 3px;
+    border: 1px solid var(--foil); border-radius: 3px; font-size: 10px; line-height: 13px; font-weight: 800; text-align: center;
+    color: var(--foil); background: rgba(0,0,0,.28); }
+  .bk.flat .bk-vol { left: auto; right: 6px; bottom: 50%; transform: translateY(50%); }
+  .pile { flex: none; display: flex; flex-direction: column; align-items: center; margin-left: 10px; }
+  .pile .bk.flat { margin-left: 0 !important; }
+  .cab-row.floor { background: linear-gradient(180deg, #1f130a 0%, #2b1b0e 60%, #3a2614 100%); }
 </style>
 </head>
 <body>
@@ -1007,16 +1020,32 @@ function renderTrend() {
 // ---- 本棚 ----
 const SPINE_COLORS = ["#2b4a7e", "#6b4226", "#2f5d46", "#57386f", "#1f2c52", "#7a2f2f", "#3b5a6b", "#7d6233", "#4a3b5c", "#2d4f3a"];
 function hash(s) { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
+function seriesKey(b) { const x = (b.series || [])[0]; return x ? (x.asin || "t:" + x.title) : null; }
+function cleanTitle(t) { return String(t || "").replace(/^\s*[\[［【(（]\s*(第?\s*\d+\s*巻|番外編\s*\d*)\s*[\]］】)）]\s*/, ""); }
+let SERIES_HEAD = null;  // シリーズごとの「代表の巻」（いちばん若い巻）
+function seriesHead(b) {
+  if (!SERIES_HEAD) {
+    SERIES_HEAD = {};
+    for (const x of BOOKS) {
+      const k = seriesKey(x); if (!k) continue;
+      const seq = parseFloat((x.series[0] || {}).sequence) || 999;
+      if (!SERIES_HEAD[k] || seq < SERIES_HEAD[k].seq) SERIES_HEAD[k] = { seq, b: x };
+    }
+  }
+  const k = seriesKey(b); return k && SERIES_HEAD[k] ? SERIES_HEAD[k].b : b;
+}
 function smallCover(u) { return u ? u.replace(/\._[A-Z]{2}\d+_\.(jpg|jpeg|png)$/i, "._SL160_.$1") : ""; }
 function bookDims(b) {
-  const h = hash(b.asin), f = h % 10;
+  const h = hash(seriesKey(b) || b.asin), f = h % 10;
   const H = f < 5 ? 150 : f < 7 ? 166 : 182;          // 文庫・新書・単行本くらい
   const W = Math.max(18, Math.min(40, Math.round((b.length_min || 480) / 24)));
   return { w: W, h: H };
 }
 function bookEl(b, dateLabel, opt = {}) {
-  const h = hash(b.asin), d = bookDims(b);
-  const sp = b.spine || { bg: SPINE_COLORS[h % SPINE_COLORS.length], fg: "#f3e7cc", foil: "#d9b46a" };
+  const head = seriesHead(b);  // シリーズは代表の巻の色と絵でそろえる
+  const h = hash(head.asin), d = bookDims(b);
+  const sp = head.spine || { bg: SPINE_COLORS[h % SPINE_COLORS.length], fg: "#f3e7cc", foil: "#d9b46a" };
+  const vol = seriesKey(b) ? ((b.series[0] || {}).sequence || "") : "";
   const n = note(b.asin);
   const flat = !!opt.flat;
   const W = flat ? Math.round(d.h * 0.7) : d.w, H = flat ? Math.max(14, Math.round(d.w * 0.8)) : d.h;
@@ -1027,11 +1056,11 @@ function bookEl(b, dateLabel, opt = {}) {
   const label = `${b.title}${n.stars ? `、★${n.stars}` : ""}${n.memo ? "、メモあり" : ""}`;
   const author = !flat && W >= 28 && (b.authors || [])[0] ? `<span class="bk-a">${esc(b.authors[0])}</span>` : "";
   return `<button class="bk ${flat ? "flat" : ""} ${opt.lean ? "lean" : ""}" data-book="${esc(b.asin)}" aria-label="${esc(label)}"
-    data-cv="${esc(smallCover(b.cover))}" data-x="${5 + (h % 30)}"
+    data-cv="${esc(smallCover(head.cover))}" data-x="${5 + (h % 30)}"
     style="width:${W}px;height:${H}px;--bg:${esc(sp.bg)};--fg:${esc(sp.fg)};--foil:${esc(sp.foil)}">
     <span class="bk-art"></span>
-    <span class="bk-panel"><span class="bk-t">${esc(b.title)}</span>${author}</span>
-    ${!flat && !isNew && W >= 27 ? `<span class="bk-d">${esc(dateLabel)}</span>` : ""}
+    <span class="bk-panel"><span class="bk-t">${esc(cleanTitle(b.title))}</span>${author}</span>
+    ${vol && !isNew ? `<span class="bk-vol">${esc(vol)}</span>` : !flat && !isNew && W >= 27 && dateLabel ? `<span class="bk-d">${esc(dateLabel)}</span>` : ""}
     ${!flat && isNew ? `<span class="bk-obi"><span>新着</span></span>` : ""}
     <span class="bk-light"></span>${extras}</button>`;
 }
@@ -1057,15 +1086,43 @@ function renderShelf() {
   const byMonth = {};
   for (const b of BOOKS.filter(b => b.finished && b.finished_at)) (byMonth[b.finished_at.slice(0, 7)] ||= []).push(b);
   const months = Object.keys(byMonth).sort().reverse();
-  // 並べる順：見出しカード → 本 …
+  const shelved = reading.concat(months.flatMap(m => byMonth[m]));
+  const dLabel = b => b.finished ? (b.finished_at ? jpShort(b.finished_at) : "") : `${Math.round(b.percent)}%`;
+  const bySeq = (a, b) => (parseFloat((a.series || [{}])[0]?.sequence) || 0) - (parseFloat((b.series || [{}])[0]?.sequence) || 0);
   const items = [];
-  if (reading.length) { items.push({ div: "いま聴いている", tab: "#f2c94c" }); reading.forEach(b => items.push({ b, d: `${Math.round(b.percent)}%` })); }
-  for (const m of months) {
-    items.push({ div: `${Number(m.slice(0, 4))}年${Number(m.slice(5))}月`, tab: "#b5562f" });
-    byMonth[m].sort((a, b) => a.finished_at.localeCompare(b.finished_at)).forEach(b => items.push({ b, d: jpShort(b.finished_at) }));
+  const group = (label, books, tab) => { items.push({ div: label, tab }); books.forEach(b => items.push({ b, d: dLabel(b) })); };
+  if (shelfSort === "author") {
+    const g = {};
+    for (const b of shelved) (g[(b.authors || ["著者不明"])[0]] ||= []).push(b);
+    Object.entries(g).sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "ja"))
+      .forEach(([name, list]) => group(name, list.sort((a, b) => (seriesKey(a) || "").localeCompare(seriesKey(b) || "") || bySeq(a, b) || sortKey(a).localeCompare(sortKey(b))), "#4a6b8a"));
+  } else if (shelfSort === "series") {
+    const g = {}, rest = [];
+    for (const b of shelved) { const k = seriesKey(b); k ? (g[k] ||= []).push(b) : rest.push(b); }
+    Object.values(g).sort((a, b) => Math.max(...b.map(x => Date.parse(sortKey(x)) || 0)) - Math.max(...a.map(x => Date.parse(sortKey(x)) || 0)))
+      .forEach(list => group(list[0].series[0].title, list.sort(bySeq), "#6f8f5a"));
+    if (rest.length) group("シリーズ以外", rest.sort((a, b) => sortKey(b).localeCompare(sortKey(a))), "#8a7458");
+  } else if (shelfSort === "color") {
+    const hsl = b => { const c = (seriesHead(b).spine || {}).bg || "#555555";
+      const [r, g2, bl] = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16) / 255);
+      const mx = Math.max(r, g2, bl), mn = Math.min(r, g2, bl), l = (mx + mn) / 2, d = mx - mn;
+      const sat = d ? d / (1 - Math.abs(2 * l - 1)) : 0;
+      let hh = 0; if (d) hh = mx === r ? ((g2 - bl) / d) % 6 : mx === g2 ? (bl - r) / d + 2 : (r - g2) / d + 4;
+      return { h: (hh * 60 + 360) % 360, s: sat, l }; };
+    shelved.map(b => ({ b, c: hsl(b) }))
+      .sort((x, y) => (x.c.s < .15) - (y.c.s < .15) || (x.c.s < .15 ? y.c.l - x.c.l : x.c.h - y.c.h || x.c.l - y.c.l))
+      .forEach(({ b }) => items.push({ b, d: dLabel(b) }));
+  } else {
+    if (reading.length) group("いま聴いている", reading, "#f2c94c");
+    for (const m of months) group(`${Number(m.slice(0, 4))}年${Number(m.slice(5))}月`, byMonth[m].sort((a, b) => a.finished_at.localeCompare(b.finished_at)), "#b5562f");
   }
   const main = document.getElementById("main");
-  main.innerHTML = `<div class="room"><h2>BOOKSHELF</h2><div class="sub">聴き終えた本が、月ごとに並んでいます</div><div class="cab" id="cab"></div></div>`;
+  const SORTS_SHELF = [["month", "月ごと"], ["author", "著者ごと"], ["series", "シリーズごと"], ["color", "色ごと"]];
+  const subText = { month: "聴き終えた本が、月ごとに並んでいます", author: "よく聴いた著者から順に並んでいます", series: "シリーズごとに、巻の順に並んでいます", color: "背表紙の色で並べています" }[shelfSort];
+  main.innerHTML = `<div class="room"><h2>BOOKSHELF</h2><div class="sub">${subText}</div>
+    <div class="shelf-sort">${SORTS_SHELF.map(([k, l]) => `<button data-ss="${k}" aria-pressed="${shelfSort === k}">${l}</button>`).join("")}</div>
+    <div class="cab" id="cab"></div></div>`;
+  main.querySelectorAll("[data-ss]").forEach(btn => btn.onclick = () => { shelfSort = btn.dataset.ss; try { localStorage.setItem("kk_shelf_sort", shelfSort); } catch (e) {} renderShelf(); });
   const cab = document.getElementById("cab");
   const W = cab.clientWidth - 24 - 8;
   // 段に詰める（はみ出したら次の段へ。余りが大きければ平積み、少しなら立てかけ＋ブックエンド）
@@ -1074,15 +1131,16 @@ function renderShelf() {
   // i 番目から、幅 left に横にして積める本（最大3冊）
   const takeStack = (i, left) => {
     const out = [];
-    for (let j = i; j < items.length && out.length < 3 && items[j].b && Math.round(bookDims(items[j].b).h * 0.7) + 8 <= left; j++) out.push(items[j]);
+    for (let j = i; j < items.length && out.length < 3 && items[j].b && Math.round(bookDims(items[j].b).h * 0.7) + 14 <= left; j++) out.push(items[j]);
     return out;
   };
   const close = () => {
     const left = W - used;
-    if (row.length && left >= 22 && left < 112) {
+    // 立てかけ（本の右に16px＋ブックエンド12px）は余りが34px以上のときだけ。少しならブックエンドだけ
+    if (row.length && left >= 34 && left < 112) {
       const last = row[row.length - 1]; if (last.b) last.lean = true;
       row.push({ end: true });
-    }
+    } else if (row.length && left >= 14 && left < 112) row.push({ end: true });
     rows.push(row); row = []; used = 0;
   };
   for (let i = 0; i < items.length; i++) {
@@ -1093,7 +1151,7 @@ function renderShelf() {
       const stack = takeStack(i, W - used);
       if (stack.length) { i += stack.length - 1; row.push({ stack }); used = W; close(); continue; }
     }
-    if (it.b && row.length > 3 && r % 3 === 2 && used + w > W - 44) {
+    if (it.b && row.length > 3 && r % 3 === 2 && used + w > W - 44 && W - used >= 34) {
       const last = row[row.length - 1]; if (last.b) last.lean = true;
       row.push({ end: true }); rows.push(row); row = []; used = 0;
     }
@@ -1114,10 +1172,28 @@ function renderShelf() {
       : it.div ? `<div class="bk-div" style="--tab:${it.tab}"><span>${esc(it.div)}</span></div>`
       : it.stack ? `<div class="bk-stack">${it.stack.slice().reverse().map(s => bookEl(s.b, s.d, { flat: true })).join("")}</div>`
       : bookEl(it.b, it.d, { lean: it.lean })).join("")}</div><div class="cab-board"></div></div>`).join("")
+    + tsundokuRows(W)
     + `<div class="cab-foot"></div>`;
   if (!items.length) cab.innerHTML = `<div class="sub" style="padding:30px">聴き終えた本はまだありません</div>`;
   watchCovers(cab);
 }
+function tsundokuRows(W) {
+  const unread = BOOKS.filter(b => !started(b)).sort((a, b) => (b.purchase_date || "").localeCompare(a.purchase_date || ""));
+  if (!unread.length) return "";
+  const piles = [];
+  for (let i = 0; i < unread.length; i += 6) piles.push(unread.slice(i, i + 6));
+  const pileW = 136, perRow = Math.max(1, Math.floor((W - 30) / pileW));
+  let html = "";
+  for (let r = 0; r * perRow < piles.length; r++) {
+    const row = piles.slice(r * perRow, (r + 1) * perRow).map(p => `<div class="pile">${p.map(b => {
+        const h = hash(b.asin);
+        return bookEl(b, "", { flat: true }).replace(/style="/, `style="transform:translateX(${(h % 9) - 4}px) rotate(${((h >> 4) % 5 - 2) * 0.6}deg);`);
+      }).join("")}</div>`).join("");
+    html += `<div class="cab-row floor"><div class="cab-in">${r === 0 ? `<div class="bk-div" style="--tab:#8a7458"><span>積ん読 ${unread.length}冊</span></div>` : ""}${row}</div><div class="cab-board"></div></div>`;
+  }
+  return html;
+}
+let shelfSort = (() => { try { return localStorage.getItem("kk_shelf_sort") || "month"; } catch (e) { return "month"; } })();
 let shelfW = 0;
 window.addEventListener("resize", () => { if (tab === "shelf" && Math.abs(window.innerWidth - shelfW) > 30) { shelfW = window.innerWidth; renderShelf(); } });
 
