@@ -1109,23 +1109,13 @@ function renderShelf() {
     Object.values(g).sort((a, b) => Math.max(...b.map(x => Date.parse(sortKey(x)) || 0)) - Math.max(...a.map(x => Date.parse(sortKey(x)) || 0)))
       .forEach(list => group(list[0].series[0].title, list.sort(bySeq), "#6f8f5a"));
     if (rest.length) group("シリーズ以外", rest.sort((a, b) => sortKey(b).localeCompare(sortKey(a))), "#8a7458");
-  } else if (shelfSort === "color") {
-    const hsl = b => { const c = (seriesHead(b).spine || {}).bg || "#555555";
-      const [r, g2, bl] = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16) / 255);
-      const mx = Math.max(r, g2, bl), mn = Math.min(r, g2, bl), l = (mx + mn) / 2, d = mx - mn;
-      const sat = d ? d / (1 - Math.abs(2 * l - 1)) : 0;
-      let hh = 0; if (d) hh = mx === r ? ((g2 - bl) / d) % 6 : mx === g2 ? (bl - r) / d + 2 : (r - g2) / d + 4;
-      return { h: (hh * 60 + 360) % 360, s: sat, l }; };
-    shelved.map(b => ({ b, c: hsl(b) }))
-      .sort((x, y) => (x.c.s < .15) - (y.c.s < .15) || (x.c.s < .15 ? y.c.l - x.c.l : x.c.h - y.c.h || x.c.l - y.c.l))
-      .forEach(({ b }) => items.push({ b, d: dLabel(b) }));
   } else {
     if (reading.length) group("いま聴いている", reading, "#f2c94c");
     for (const m of months) group(`${Number(m.slice(0, 4))}年${Number(m.slice(5))}月`, byMonth[m].sort((a, b) => a.finished_at.localeCompare(b.finished_at)), "#b5562f");
   }
   const main = document.getElementById("main");
-  const SORTS_SHELF = [["month", "月ごと"], ["author", "著者ごと"], ["series", "シリーズごと"], ["color", "色ごと"]];
-  const subText = { month: "聴き終えた本が、月ごとに並んでいます", author: "よく聴いた著者から順に並んでいます", series: "シリーズごとに、巻の順に並んでいます", color: "背表紙の色で並べています" }[shelfSort];
+  const SORTS_SHELF = [["month", "月ごと"], ["author", "著者ごと"], ["series", "シリーズごと"]];
+  const subText = { month: "聴き終えた本が、月ごとに並んでいます", author: "よく聴いた著者から順に並んでいます", series: "シリーズごとに、巻の順に並んでいます" }[shelfSort];
   main.innerHTML = `<div class="room"><h2>BOOKSHELF</h2><div class="sub">${subText}</div>
     <div class="shelf-sort">${SORTS_SHELF.map(([k, l]) => `<button data-ss="${k}" aria-pressed="${shelfSort === k}">${l}</button>`).join("")}</div>
     <div class="cab" id="cab"></div></div>`;
@@ -1200,7 +1190,7 @@ function tsundokuRows(W) {
   }
   return html;
 }
-let shelfSort = (() => { try { return localStorage.getItem("kk_shelf_sort") || "month"; } catch (e) { return "month"; } })();
+let shelfSort = (() => { try { const v = localStorage.getItem("kk_shelf_sort"); return ["month", "author", "series"].includes(v) ? v : "month"; } catch (e) { return "month"; } })();
 let shelfW = 0;
 window.addEventListener("resize", () => { if (tab === "shelf" && Math.abs(window.innerWidth - shelfW) > 30) { shelfW = window.innerWidth; renderShelf(); } });
 
