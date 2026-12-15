@@ -6,7 +6,8 @@
    "started_before_tracking": true,
    "listened_days": [
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
    "finished_at": null,
    "first_seen": "2026-12-13",
@@ -35,9 +36,9 @@
    "purchase_date": "2026-12-08",
    "release_date": "2021-09-30",
    "summary": "期末試験中のどこか落ち着かない、ざわついた雰囲気の風ヶ丘高校。試験勉強をしようと学校最寄りの風ヶ丘図書館に向かった袴田柚乃は、殺人事件捜査のアドバイザーとして、警察と一緒にいる裏染天馬と出会",
-   "percent": 87.0,
+   "percent": 97.0,
    "finished": false,
-   "last_listened": "2026-12-14",
+   "last_listened": "2026-12-15",
    "spine": {
     "bg": "#474f7e",
     "fg": "#f3e7cc",
@@ -1179,14 +1180,14 @@
    ],
    "series": [
     {
-     "asin": "B0CP9YF7R1",
-     "title": "ぎんなみ商店街の事件簿",
-     "sequence": "白雪姫と五枚の絵"
-    },
-    {
      "asin": "B0H2KZ19PX",
      "title": "From GOAT Vol.3",
      "sequence": ""
+    },
+    {
+     "asin": "B0CP9YF7R1",
+     "title": "ぎんなみ商店街の事件簿",
+     "sequence": "白雪姫と五枚の絵"
     }
    ],
    "genres": [
@@ -5310,7 +5311,7 @@
    }
   }
  },
- "updated_at": "2026-12-15",
+ "updated_at": "2026-12-16",
  "series": {
   "B0CNR4JMSV": {
    "asin": "B0CNR4JMSV",
@@ -5732,30 +5733,6 @@
     }
    ]
   },
-  "B0CP9YF7R1": {
-   "asin": "B0CP9YF7R1",
-   "title": "ぎんなみ商店街の事件簿",
-   "items": [
-    {
-     "asin": "B0CP7Y1MS9",
-     "sequence": "Brother編",
-     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg"
-    },
-    {
-     "asin": "B0CP7VQX8C",
-     "sequence": "Sister編",
-     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg"
-    },
-    {
-     "asin": "B0GXHX88JP",
-     "sequence": "白雪姫と五枚の絵",
-     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
-     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
-    }
-   ]
-  },
   "B0H2KZ19PX": {
    "asin": "B0H2KZ19PX",
    "title": "From GOAT Vol.3",
@@ -5871,6 +5848,30 @@
     {
      "asin": "B0GXHX88JP",
      "sequence": "",
+     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
+     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
+    }
+   ]
+  },
+  "B0CP9YF7R1": {
+   "asin": "B0CP9YF7R1",
+   "title": "ぎんなみ商店街の事件簿",
+   "items": [
+    {
+     "asin": "B0CP7Y1MS9",
+     "sequence": "Brother編",
+     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg"
+    },
+    {
+     "asin": "B0CP7VQX8C",
+     "sequence": "Sister編",
+     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg"
+    },
+    {
+     "asin": "B0GXHX88JP",
+     "sequence": "白雪姫と五枚の絵",
      "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
      "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
     }
@@ -6681,7 +6682,7 @@
    ]
   }
  },
- "series_updated": "2026-12-15",
+ "series_updated": "2026-12-16",
  "daily_minutes": {
   "2026-11-14": 78,
   "2026-11-15": 75,
@@ -6713,7 +6714,8 @@
   "2026-12-11": 68,
   "2026-12-12": 181,
   "2026-12-13": 172,
-  "2026-12-14": 211
+  "2026-12-14": 211,
+  "2026-12-15": 76
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -6736,6 +6738,6 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 1636
+  "2026-12": 1713
  }
 }
