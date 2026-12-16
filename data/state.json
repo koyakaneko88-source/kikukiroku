@@ -1181,14 +1181,14 @@
    ],
    "series": [
     {
-     "asin": "B0H2KZ19PX",
-     "title": "From GOAT Vol.3",
-     "sequence": ""
-    },
-    {
      "asin": "B0CP9YF7R1",
      "title": "ぎんなみ商店街の事件簿",
      "sequence": "白雪姫と五枚の絵"
+    },
+    {
+     "asin": "B0H2KZ19PX",
+     "title": "From GOAT Vol.3",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -2013,14 +2013,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGHGZ34J",
-     "title": "｢館｣シリーズ",
-     "sequence": ""
-    },
-    {
      "asin": "B0GGZ3KK3Q",
      "title": "時計館の殺人",
      "sequence": "上"
+    },
+    {
+     "asin": "B0GGHGZ34J",
+     "title": "｢館｣シリーズ",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -5310,9 +5310,52 @@
     "fg": "#2a1d12",
     "foil": "#6e4f17"
    }
+  },
+  "B0CH18NJ4X": {
+   "started": "2026-12-16",
+   "started_before_tracking": false,
+   "listened_days": [
+    "2026-12-16"
+   ],
+   "finished_at": null,
+   "first_seen": "2026-12-17",
+   "asin": "B0CH18NJ4X",
+   "title": "[1巻] アンデッドガール・マーダーファルス　１",
+   "subtitle": "講談社タイガ",
+   "authors": [
+    "青崎 有吾（著）",
+    "大暮 維人（イラスト）"
+   ],
+   "narrators": [
+    "坂本 悠里"
+   ],
+   "series": [
+    {
+     "asin": "B0CH1V193Y",
+     "title": "アンデッドガール・マーダーファルス",
+     "sequence": "1"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 559,
+   "cover": "https://m.media-amazon.com/images/I/61R4-NkIQBL._SL500_.jpg",
+   "purchase_date": "2026-12-16",
+   "release_date": "2023-11-24",
+   "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
+   "percent": 12.0,
+   "finished": false,
+   "last_listened": "2026-12-16",
+   "spine": {
+    "bg": "#635b39",
+    "fg": "#f3e7cc",
+    "foil": "#d9b46a"
+   }
   }
  },
- "updated_at": "2026-12-16",
+ "updated_at": "2026-12-17",
  "series": {
   "B0CNR4JMSV": {
    "asin": "B0CNR4JMSV",
@@ -5734,6 +5777,30 @@
     }
    ]
   },
+  "B0CP9YF7R1": {
+   "asin": "B0CP9YF7R1",
+   "title": "ぎんなみ商店街の事件簿",
+   "items": [
+    {
+     "asin": "B0CP7Y1MS9",
+     "sequence": "Brother編",
+     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg"
+    },
+    {
+     "asin": "B0CP7VQX8C",
+     "sequence": "Sister編",
+     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg"
+    },
+    {
+     "asin": "B0GXHX88JP",
+     "sequence": "白雪姫と五枚の絵",
+     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
+     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
+    }
+   ]
+  },
   "B0H2KZ19PX": {
    "asin": "B0H2KZ19PX",
    "title": "From GOAT Vol.3",
@@ -5849,30 +5916,6 @@
     {
      "asin": "B0GXHX88JP",
      "sequence": "",
-     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
-     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
-    }
-   ]
-  },
-  "B0CP9YF7R1": {
-   "asin": "B0CP9YF7R1",
-   "title": "ぎんなみ商店街の事件簿",
-   "items": [
-    {
-     "asin": "B0CP7Y1MS9",
-     "sequence": "Brother編",
-     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg"
-    },
-    {
-     "asin": "B0CP7VQX8C",
-     "sequence": "Sister編",
-     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg"
-    },
-    {
-     "asin": "B0GXHX88JP",
-     "sequence": "白雪姫と五枚の絵",
      "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
      "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
     }
@@ -6681,9 +6724,39 @@
      "cover": "https://m.media-amazon.com/images/I/51sBK3OC4bL._SL500_.jpg"
     }
    ]
+  },
+  "B0CH1V193Y": {
+   "asin": "B0CH1V193Y",
+   "title": "アンデッドガール・マーダーファルス",
+   "items": [
+    {
+     "asin": "B0CH18NJ4X",
+     "sequence": "1",
+     "title": "[1巻] アンデッドガール・マーダーファルス　１",
+     "cover": "https://m.media-amazon.com/images/I/61R4-NkIQBL._SL500_.jpg"
+    },
+    {
+     "asin": "B0CH18FTTS",
+     "sequence": "2",
+     "title": "[2巻] アンデッドガール・マーダーファルス　２",
+     "cover": "https://m.media-amazon.com/images/I/51KDAPrwjBL._SL500_.jpg"
+    },
+    {
+     "asin": "B0CH17X31M",
+     "sequence": "3",
+     "title": "[3巻] アンデッドガール・マーダーファルス　３",
+     "cover": "https://m.media-amazon.com/images/I/61WB3DXC6uL._SL500_.jpg"
+    },
+    {
+     "asin": "B0CH17RWLF",
+     "sequence": "4",
+     "title": "[4巻] アンデッドガール・マーダーファルス　４",
+     "cover": "https://m.media-amazon.com/images/I/61rPmb1yBcL._SL500_.jpg"
+    }
+   ]
   }
  },
- "series_updated": "2026-12-16",
+ "series_updated": "2026-12-17",
  "daily_minutes": {
   "2026-11-14": 78,
   "2026-11-15": 75,
@@ -6717,7 +6790,7 @@
   "2026-12-13": 172,
   "2026-12-14": 211,
   "2026-12-15": 76,
-  "2026-12-16": 18
+  "2026-12-16": 89
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -6740,6 +6813,6 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 1730
+  "2026-12": 1801
  }
 }
