@@ -1966,14 +1966,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGZ3KK3Q",
-     "title": "時計館の殺人",
-     "sequence": "下"
-    },
-    {
      "asin": "B0GGHGZ34J",
      "title": "｢館｣シリーズ",
      "sequence": ""
+    },
+    {
+     "asin": "B0GGZ3KK3Q",
+     "title": "時計館の殺人",
+     "sequence": "下"
     }
    ],
    "genres": [
@@ -2013,14 +2013,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGZ3KK3Q",
-     "title": "時計館の殺人",
-     "sequence": "上"
-    },
-    {
      "asin": "B0GGHGZ34J",
      "title": "｢館｣シリーズ",
      "sequence": ""
+    },
+    {
+     "asin": "B0GGZ3KK3Q",
+     "title": "時計館の殺人",
+     "sequence": "上"
     }
    ],
    "genres": [
@@ -5347,7 +5347,7 @@
    "purchase_date": "2026-12-16",
    "release_date": "2023-11-24",
    "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
-   "percent": 31.0,
+   "percent": 45.0,
    "finished": false,
    "last_listened": "2026-12-18",
    "spine": {
@@ -5357,7 +5357,7 @@
    }
   }
  },
- "updated_at": "2026-12-18",
+ "updated_at": "2026-12-19",
  "series": {
   "B0CNR4JMSV": {
    "asin": "B0CNR4JMSV",
@@ -6325,24 +6325,6 @@
     }
    ]
   },
-  "B0GGZ3KK3Q": {
-   "asin": "B0GGZ3KK3Q",
-   "title": "時計館の殺人",
-   "items": [
-    {
-     "asin": "B0GGHMGGQF",
-     "sequence": "上",
-     "title": "時計館の殺人〈新装改訂版〉（上）",
-     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg"
-    },
-    {
-     "asin": "B0GGHF1SXM",
-     "sequence": "下",
-     "title": "時計館の殺人〈新装改訂版〉（下）",
-     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg"
-    }
-   ]
-  },
   "B0GGHGZ34J": {
    "asin": "B0GGHGZ34J",
    "title": "｢館｣シリーズ",
@@ -6356,6 +6338,24 @@
     {
      "asin": "B0GGHF1SXM",
      "sequence": "",
+     "title": "時計館の殺人〈新装改訂版〉（下）",
+     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg"
+    }
+   ]
+  },
+  "B0GGZ3KK3Q": {
+   "asin": "B0GGZ3KK3Q",
+   "title": "時計館の殺人",
+   "items": [
+    {
+     "asin": "B0GGHMGGQF",
+     "sequence": "上",
+     "title": "時計館の殺人〈新装改訂版〉（上）",
+     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg"
+    },
+    {
+     "asin": "B0GGHF1SXM",
+     "sequence": "下",
      "title": "時計館の殺人〈新装改訂版〉（下）",
      "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg"
     }
@@ -6758,7 +6758,7 @@
    ]
   }
  },
- "series_updated": "2026-12-18",
+ "series_updated": "2026-12-19",
  "daily_minutes": {
   "2026-11-14": 78,
   "2026-11-15": 75,
@@ -6794,7 +6794,7 @@
   "2026-12-15": 76,
   "2026-12-16": 89,
   "2026-12-17": 83,
-  "2026-12-18": 26
+  "2026-12-18": 103
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -6817,6 +6817,6 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 1910
+  "2026-12": 1988
  }
 }
