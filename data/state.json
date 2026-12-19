@@ -5479,7 +5479,7 @@
    }
   }
  },
- "updated_at": "2026-12-19",
+ "updated_at": "2026-12-20",
  "series": {
   "B0CNR4JMSV": {
    "asin": "B0CNR4JMSV",
@@ -5901,30 +5901,6 @@
     }
    ]
   },
-  "B0CP9YF7R1": {
-   "asin": "B0CP9YF7R1",
-   "title": "ぎんなみ商店街の事件簿",
-   "items": [
-    {
-     "asin": "B0CP7Y1MS9",
-     "sequence": "Brother編",
-     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg"
-    },
-    {
-     "asin": "B0CP7VQX8C",
-     "sequence": "Sister編",
-     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg"
-    },
-    {
-     "asin": "B0GXHX88JP",
-     "sequence": "白雪姫と五枚の絵",
-     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
-     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
-    }
-   ]
-  },
   "B0H2KZ19PX": {
    "asin": "B0H2KZ19PX",
    "title": "From GOAT Vol.3",
@@ -6040,6 +6016,30 @@
     {
      "asin": "B0GXHX88JP",
      "sequence": "",
+     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
+     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
+    }
+   ]
+  },
+  "B0CP9YF7R1": {
+   "asin": "B0CP9YF7R1",
+   "title": "ぎんなみ商店街の事件簿",
+   "items": [
+    {
+     "asin": "B0CP7Y1MS9",
+     "sequence": "Brother編",
+     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg"
+    },
+    {
+     "asin": "B0CP7VQX8C",
+     "sequence": "Sister編",
+     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg"
+    },
+    {
+     "asin": "B0GXHX88JP",
+     "sequence": "白雪姫と五枚の絵",
      "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
      "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
     }
@@ -6878,9 +6878,27 @@
      "cover": "https://m.media-amazon.com/images/I/61rPmb1yBcL._SL500_.jpg"
     }
    ]
+  },
+  "B0HJD8VFXP": {
+   "asin": "B0HJD8VFXP",
+   "title": "営業マン鳥井一樹シリーズ",
+   "items": [
+    {
+     "asin": "B0GKN6P7Y6",
+     "sequence": "1",
+     "title": "殺し屋の営業術",
+     "cover": "https://m.media-amazon.com/images/I/51po3CbvGkL._SL500_.jpg"
+    },
+    {
+     "asin": "B0HJCLMRRJ",
+     "sequence": "2",
+     "title": "殺し屋の出世術",
+     "cover": "https://m.media-amazon.com/images/I/51kusxRW+2L._SL500_.jpg"
+    }
+   ]
   }
  },
- "series_updated": "2026-12-19",
+ "series_updated": "2026-12-20",
  "daily_minutes": {
   "2026-11-14": 78,
   "2026-11-15": 75,
