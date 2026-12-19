@@ -1181,14 +1181,14 @@
    ],
    "series": [
     {
-     "asin": "B0CP9YF7R1",
-     "title": "ぎんなみ商店街の事件簿",
-     "sequence": "白雪姫と五枚の絵"
-    },
-    {
      "asin": "B0H2KZ19PX",
      "title": "From GOAT Vol.3",
      "sequence": ""
+    },
+    {
+     "asin": "B0CP9YF7R1",
+     "title": "ぎんなみ商店街の事件簿",
+     "sequence": "白雪姫と五枚の絵"
     }
    ],
    "genres": [
@@ -2013,14 +2013,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGHGZ34J",
-     "title": "｢館｣シリーズ",
-     "sequence": ""
-    },
-    {
      "asin": "B0GGZ3KK3Q",
      "title": "時計館の殺人",
      "sequence": "上"
+    },
+    {
+     "asin": "B0GGHGZ34J",
+     "title": "｢館｣シリーズ",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -5317,7 +5317,8 @@
    "listened_days": [
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "finished_at": null,
    "first_seen": "2026-12-17",
@@ -5347,11 +5348,132 @@
    "purchase_date": "2026-12-16",
    "release_date": "2023-11-24",
    "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
-   "percent": 45.0,
+   "percent": 53.0,
    "finished": false,
-   "last_listened": "2026-12-18",
+   "last_listened": "2026-12-19",
    "spine": {
     "bg": "#635b39",
+    "fg": "#f3e7cc",
+    "foil": "#d9b46a"
+   }
+  },
+  "B09DSH73GS": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-19",
+   "asin": "B09DSH73GS",
+   "title": "変な家",
+   "subtitle": null,
+   "authors": [
+    "雨穴"
+   ],
+   "narrators": [
+    "小林 裕介",
+    "祐仙 勇",
+    "水瀬 真知",
+    "江田 拓寛",
+    "小野 慶子"
+   ],
+   "series": [
+    {
+     "asin": "B0CTL1D2TL",
+     "title": "変な　シリーズ",
+     "sequence": "変な家"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 238,
+   "cover": "https://m.media-amazon.com/images/I/41urYMx3SEL._SL500_.jpg",
+   "purchase_date": "2026-12-19",
+   "release_date": "2022-02-25",
+   "summary": "話題騒然!!2020年、ウェブサイトで166万PVを記録YouTubeではなんと700万回以上再生!あの「【不動産ミステリー】変な家」には さらなる続きがあった!!謎の空間、二重扉、窓のない子供部屋",
+   "percent": 0.0,
+   "finished": false,
+   "spine": {
+    "bg": "#baa982",
+    "fg": "#2a1d12",
+    "foil": "#6e4f17"
+   }
+  },
+  "B0HJCLMRRJ": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-19",
+   "asin": "B0HJCLMRRJ",
+   "title": "殺し屋の出世術",
+   "subtitle": null,
+   "authors": [
+    "野宮 有"
+   ],
+   "narrators": [],
+   "series": [
+    {
+     "asin": "B0HJD8VFXP",
+     "title": "営業マン鳥井一樹シリーズ",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス",
+    "犯罪スリラー"
+   ],
+   "length_min": 385,
+   "cover": "https://m.media-amazon.com/images/I/51kusxRW+2L._SL500_.jpg",
+   "purchase_date": "2026-12-19",
+   "release_date": "2027-01-22",
+   "summary": "史上初の快挙！ 本屋大賞6位×江戸川乱歩賞 『殺し屋の営業術』鳥肌モノの伏線回収ふたたび 上司を操り、会社を掌握する 禁断のテクニック教えます。 〔ミッション〕 敗者は死。",
+   "percent": 0.0,
+   "finished": false,
+   "spine": {
+    "bg": "#9da399",
+    "fg": "#2a1d12",
+    "foil": "#6e4f17"
+   }
+  },
+  "B0HPKNYSSD": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-19",
+   "asin": "B0HPKNYSSD",
+   "title": "探偵小石は戻らない",
+   "subtitle": "(小学館)",
+   "authors": [
+    "森 バジル"
+   ],
+   "narrators": [
+    "住谷 哲栄"
+   ],
+   "series": [
+    {
+     "asin": "B0HPNCKJBB",
+     "title": "探偵小石ミステリー",
+     "sequence": "2"
+    }
+   ],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 484,
+   "cover": "https://m.media-amazon.com/images/I/51Xlmlu7VJL._SL500_.jpg",
+   "purchase_date": "2026-12-19",
+   "release_date": "2027-02-19",
+   "summary": "ネタバレ厳禁！ 驚愕体験ミステリ！ 2026年本屋大賞ノミネート『探偵小石は恋しない』続編！ 逆転、逆転、また逆転―― 新たなる驚愕体験ミステリ！ 名探偵のように事件を解決する日を夢見る、ミステリオタクの探偵・小石。 色恋案件を病的に得意とする小石は、調査員の蓮杖と様々な調査に取り組んできた。 しかしその日、蓮杖が目撃したのは探偵ではなく、犯人としての小石の姿で――。",
+   "percent": 0.0,
+   "finished": false,
+   "spine": {
+    "bg": "#231d35",
     "fg": "#f3e7cc",
     "foil": "#d9b46a"
    }
@@ -6794,7 +6916,8 @@
   "2026-12-15": 76,
   "2026-12-16": 89,
   "2026-12-17": 83,
-  "2026-12-18": 103
+  "2026-12-18": 103,
+  "2026-12-19": 48
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -6817,6 +6940,6 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 1988
+  "2026-12": 2036
  }
 }
