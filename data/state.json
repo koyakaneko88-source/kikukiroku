@@ -5318,7 +5318,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "finished_at": null,
    "first_seen": "2026-12-17",
@@ -5348,9 +5349,9 @@
    "purchase_date": "2026-12-16",
    "release_date": "2023-11-24",
    "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
-   "percent": 70.0,
+   "percent": 77.0,
    "finished": false,
-   "last_listened": "2026-12-19",
+   "last_listened": "2026-12-20",
    "spine": {
     "bg": "#635b39",
     "fg": "#f3e7cc",
@@ -5474,6 +5475,74 @@
    "finished": false,
    "spine": {
     "bg": "#231d35",
+    "fg": "#f3e7cc",
+    "foil": "#d9b46a"
+   }
+  },
+  "B0HS7SWFS2": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-20",
+   "asin": "B0HS7SWFS2",
+   "title": "石の刃",
+   "subtitle": "(KADOKAWA)",
+   "authors": [
+    "米澤 穂信",
+    "星野 源"
+   ],
+   "narrators": [
+    "星野 佑典"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "ミステリー"
+   ],
+   "length_min": 960,
+   "cover": "https://m.media-amazon.com/images/I/41rOGWXmJnL._SL500_.jpg",
+   "purchase_date": "2026-12-20",
+   "release_date": "2027-03-19",
+   "summary": "【著者は米澤穂信。プロデュース・写真ディレクション・出演は星野源！】虎ノ門に法律事務所を構える弁護士・絵島のもとに、先日判決が下った殺人事件の控訴審の依頼が舞い込む。",
+   "percent": 0.0,
+   "finished": false,
+   "spine": {
+    "bg": "#40414b",
+    "fg": "#f3e7cc",
+    "foil": "#d9b46a"
+   }
+  },
+  "B0FNWJGJMB": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-20",
+   "asin": "B0FNWJGJMB",
+   "title": "クロコダイル・ティアーズ",
+   "subtitle": "文藝春秋",
+   "authors": [
+    "雫井 脩介"
+   ],
+   "narrators": [
+    "斉藤 範子"
+   ],
+   "series": [],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス",
+    "サスペンス"
+   ],
+   "length_min": 628,
+   "cover": "https://m.media-amazon.com/images/I/51YUqTp7fAL._SL500_.jpg",
+   "purchase_date": "2026-12-20",
+   "release_date": "2026-02-27",
+   "summary": "疑惑の女性を描いた直木賞候補作【第168回直木三十五賞候補作、待望の文庫化！】彼女の涙に、全員食われる――。「素顔の見えない女」をめぐる、衝撃のサスペンス。愛する息子が殺された。",
+   "percent": 0.0,
+   "finished": false,
+   "spine": {
+    "bg": "#2c7687",
     "fg": "#f3e7cc",
     "foil": "#d9b46a"
    }
@@ -6935,7 +7004,8 @@
   "2026-12-16": 89,
   "2026-12-17": 83,
   "2026-12-18": 103,
-  "2026-12-19": 146
+  "2026-12-19": 146,
+  "2026-12-20": 40
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -6958,6 +7028,6 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 2134
+  "2026-12": 2174
  }
 }
