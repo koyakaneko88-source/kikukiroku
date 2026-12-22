@@ -1181,14 +1181,14 @@
    ],
    "series": [
     {
-     "asin": "B0H2KZ19PX",
-     "title": "From GOAT Vol.3",
-     "sequence": ""
-    },
-    {
      "asin": "B0CP9YF7R1",
      "title": "ぎんなみ商店街の事件簿",
      "sequence": "白雪姫と五枚の絵"
+    },
+    {
+     "asin": "B0H2KZ19PX",
+     "title": "From GOAT Vol.3",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -5552,7 +5552,8 @@
    "started": "2026-12-21",
    "started_before_tracking": false,
    "listened_days": [
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "finished_at": null,
    "first_seen": "2026-12-21",
@@ -5582,9 +5583,9 @@
    "purchase_date": "2026-12-21",
    "release_date": "2024-02-09",
    "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
-   "percent": 12.0,
+   "percent": 16.0,
    "finished": false,
-   "last_listened": "2026-12-21",
+   "last_listened": "2026-12-22",
    "spine": {
     "bg": "#615935",
     "fg": "#f3e7cc",
@@ -7050,7 +7051,8 @@
   "2026-12-18": 103,
   "2026-12-19": 146,
   "2026-12-20": 163,
-  "2026-12-21": 76
+  "2026-12-21": 76,
+  "2026-12-22": 25
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -7073,6 +7075,6 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 2373
+  "2026-12": 2398
  }
 }
