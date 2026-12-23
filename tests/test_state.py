@@ -165,3 +165,36 @@ def test_spine_style_text_contrast():
     assert dark["fg"] == "#f3e7cc"
     assert light["fg"] == "#2a1d12"
     assert dark["bg"].startswith("#") and len(dark["bg"]) == 7
+
+
+def test_book_appearing_later_with_old_listening_is_before_tracking():
+    # 記録開始後に初めてライブラリに現れた本（アーカイブから戻した本など）
+    state = update_state({}, [item(asin="A1", pct=10)], {}, "2026-12-13")
+    state = update_state(state, [item(asin="A1", pct=10), item(asin="OLD", pct=100, finished=True)],
+                         {"OLD": "2025-06-14 10:00:00"}, "2026-12-14")
+    b = state["books"]["OLD"]
+    assert b["started"] is None and b["started_before_tracking"] is True
+    assert b["finished_at"] == "2025-06-14"  # 今日ではなく最後に聴いた日
+
+
+def test_finished_at_falls_back_to_last_listened_on_first_run():
+    state = update_state({}, [item(pct=100, finished=True)], {"A1": "2026-03-01 10:00:00"}, "2026-12-13")
+    assert state["books"]["A1"]["finished_at"] == "2026-03-01"
+
+
+def test_repair_impossible_dates_in_existing_state():
+    bad = {"tracking_since": "2026-12-13", "books": {"A1": {
+        "asin": "A1", "started": "2025-06-14", "started_before_tracking": False, "finished": True,
+        "finished_at": "2026-12-13", "last_listened": "2025-06-14", "listened_days": ["2025-06-14"], "first_seen": "2026-12-13"}}}
+    state = update_state(bad, [item(pct=100, finished=True)], {"A1": "2025-06-14 10:00:00"}, "2026-12-23")
+    b = state["books"]["A1"]
+    assert b["finished_at"] == "2025-06-14"
+    assert b["started"] is None and b["started_before_tracking"] is True
+
+
+def test_normal_start_after_tracking_is_kept():
+    state = update_state({}, [item(pct=0)], {}, "2026-12-13")
+    state = update_state(state, [item(pct=40)], {"A1": "2026-12-16 10:00:00"}, "2026-12-17")
+    state = update_state(state, [item(pct=100, finished=True)], {"A1": "2026-12-21 10:00:00"}, "2026-12-22")
+    b = state["books"]["A1"]
+    assert b["started"] == "2026-12-16" and b["finished_at"] == "2026-12-21"

@@ -14,6 +14,6 @@
 - 「聴いた日」は Audible の最終再生位置の更新日時（lastpositions）を毎日記録して作る
 
 ## 作り方（実装側の判断）
-- GitHub Actions が4時間ごとに `fetch.py` を実行 → `data/state.json` を更新・コミット → `site/index.html`（データ埋め込み1ファイル）を生成して公開
+- GitHub Actions が1時間ごとに `fetch.py` を実行 → `data/state.json` を更新・コミット → `site/index.html`（データ埋め込み1ファイル）を生成して公開
 - ログイン情報は一度だけ手元で `login.py` を実行して作成し、GitHub の Secret `AUDIBLE_AUTH` に保存
 - 日付はすべて日本時間

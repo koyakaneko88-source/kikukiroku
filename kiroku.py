@@ -83,6 +83,20 @@ def normalize_item(item: dict) -> dict:
     }
 
 
+def _repair(rec: dict, since: str) -> None:
+    """ありえない日付の組み合わせを直す（以前の記録の誤りもここで直る）。"""
+    last = rec.get("last_listened")
+    # 記録開始後に「今日聴き終えた」と記録したのに、実際は記録開始より前から聴いていない本
+    # （Audibleが返した正しい聴き終えた日は記録開始より前なので、ここには当たらない）
+    if rec.get("finished_at") and last and rec["finished_at"] >= since and last < since:
+        rec["finished_at"] = last
+    if rec.get("started") and rec["started"] < since:
+        rec["started"] = None  # 記録開始より前の日付は「記録開始より前」として扱う
+        rec["started_before_tracking"] = True
+    if rec.get("started") and rec.get("finished_at") and rec["started"] > rec["finished_at"]:
+        rec["started"] = rec["finished_at"]
+
+
 def update_state(state: dict, items: list[dict], last_positions: dict, today: str) -> dict:
     """前回までの記録に、今回取得したライブラリと最終再生日時を反映する。
 
@@ -113,8 +127,10 @@ def update_state(state: dict, items: list[dict], last_positions: dict, today: st
         last_day = to_jst_date(last_positions.get(asin))
         has_progress = meta["percent"] > 0 or meta["finished"]
 
+        since = state["tracking_since"]
         if has_progress and rec["started"] is None and not rec["started_before_tracking"]:
-            if first_run:
+            # 最後に聴いたのが記録開始より前なら、聞き始めも記録開始より前
+            if first_run or (last_day and last_day < since):
                 rec["started_before_tracking"] = True
             else:
                 rec["started"] = min(d for d in (last_day, today) if d)
@@ -127,12 +143,15 @@ def update_state(state: dict, items: list[dict], last_positions: dict, today: st
             api_date = _finished_at(raw)
             if api_date:
                 rec["finished_at"] = api_date
+            elif last_day:  # 聴き終えると最後の再生位置が更新されるので、その日を聴き終えた日とみなす
+                rec["finished_at"] = last_day
             elif not first_run and not prev_finished:
-                rec["finished_at"] = min(d for d in (last_day, today) if d)
+                rec["finished_at"] = today
 
         if last_day:
             rec["last_listened"] = max(rec.get("last_listened") or last_day, last_day)
 
+        _repair(rec, since)
         books[asin] = rec
 
     state["updated_at"] = today
