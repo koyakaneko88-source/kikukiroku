@@ -557,6 +557,33 @@
   .slide .mbar .best span { background: #fff8f0; }
   .slide .mbar em { font-style: normal; font-size: 11px; opacity: .85; margin-top: 4px; }
   .wrap .whint { position: absolute; bottom: calc(env(safe-area-inset-bottom) + 18px); left: 0; right: 0; text-align: center; font-size: 13px; opacity: .75; }
+
+  /* ---- 今年のまとめ：動き ---- */
+  @keyframes wrapBg { from { background-position: 0% 0%; } to { background-position: 100% 100%; } }
+  .wrap { background-size: 220% 220% !important; animation: wrapBg 14s ease-in-out infinite alternate; }               /* 7 背景がゆっくり動く */
+  @keyframes inNext { from { opacity: 0; transform: perspective(900px) translateX(60px) rotateY(-12deg); } to { opacity: 1; transform: none; } }
+  @keyframes inPrev { from { opacity: 0; transform: perspective(900px) translateX(-60px) rotateY(12deg); } to { opacity: 1; transform: none; } }
+  .slide.in-next { animation: inNext .55s cubic-bezier(.2,.7,.2,1) both; transform-origin: left center; }             /* 5 ページのめくり方 */
+  .slide.in-prev { animation: inPrev .55s cubic-bezier(.2,.7,.2,1) both; transform-origin: right center; }
+  @keyframes popIn { from { opacity: 0; transform: scale(.6) translateY(10px); } to { opacity: 1; transform: none; } }
+  .slide .mos img { animation: popIn .45s cubic-bezier(.2,.8,.3,1.2) both; animation-delay: calc(var(--i, 0) * 45ms + .25s); }  /* 2 表紙が1枚ずつ */
+  @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+  @keyframes glow { 0%, 100% { box-shadow: 0 0 0 rgba(255,248,240,0); } 50% { box-shadow: 0 0 18px rgba(255,248,240,.85); } }
+  .slide .mbar span { transform-origin: bottom; animation: grow .6s cubic-bezier(.2,.8,.3,1) both; animation-delay: calc(var(--i, 0) * 70ms + .3s); }  /* 3 グラフが伸びる */
+  .slide .mbar .best span { animation: grow .6s cubic-bezier(.2,.8,.3,1) both, glow 1.6s ease-in-out 1.4s 2; animation-delay: calc(var(--i, 0) * 70ms + .3s), 1.4s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+  @keyframes bounce { 0% { transform: scale(1); } 40% { transform: scale(1.18); } 70% { transform: scale(.95); } 100% { transform: scale(1); } }
+  .slide .top3 li { animation: rise .55s cubic-bezier(.2,.8,.3,1) both; }                                               /* 4 3位→1位の順に */
+  .slide .top3 li:nth-child(3) { animation-delay: .35s; } .slide .top3 li:nth-child(2) { animation-delay: 1.05s; } .slide .top3 li:nth-child(1) { animation-delay: 1.75s; }
+  .slide .top3 li:nth-child(1) .covs img { animation: bounce .5s ease 2.25s both; }
+  .confetti { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 2; }                       /* 6 紙吹雪 */
+  .confetti i { position: absolute; top: -20px; width: 8px; height: 13px; border-radius: 2px; opacity: .95;
+    animation: fall var(--d, 3s) linear var(--w, 0s) forwards; }
+  @keyframes fall { to { transform: translate3d(var(--x, 0px), 110vh, 0) rotate(var(--r, 540deg)); opacity: .9; } }
+  @media (prefers-reduced-motion: reduce) {
+    .wrap, .slide.in-next, .slide.in-prev, .slide .mos img, .slide .mbar span, .slide .top3 li, .slide .top3 li .covs img { animation: none !important; }
+    .confetti { display: none; }
+  }
 </style>
 </head>
 <body>
@@ -1541,18 +1568,18 @@ function wrapSlides(y) {
   const monthly = Object.entries(mm).filter(([m]) => m.startsWith(y + "-"));
   const totalMin = monthly.reduce((a, [, v]) => a + v, 0);
   const days = y === Number(todayJST().slice(0, 4)) ? daysBetween(`${y}-01-01`, todayJST()) + 1 : 365;
-  const cov = b => b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : "";
+  const cov = (b, i = 0) => b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy" style="--i:${i}">` : "";
   const S = [];
   S.push(`<div class="kick">${y}年の</div><h2>きくきろく<br>${y}</h2><p>今年聴いた本を、ふりかえってみましょう。</p>
-    <div class="mos">${done.slice(-24).map(cov).join("")}</div>`);
-  S.push(`<div class="kick">今年 聴き終えた本は</div><div class="huge">${done.length}<small>冊</small></div>
-    ${totalMin ? `<div class="kick" style="margin-top:26px">聴いた時間は</div><div class="huge">${Math.round(totalMin / 60)}<small>時間</small></div>
+    <div class="mos">${done.slice(-24).map((b, i) => cov(b, i)).join("")}</div>`);
+  S.push(`<div class="kick">今年 聴き終えた本は</div><div class="huge"><span class="cnt" data-to="${done.length}">${done.length}</span><small>冊</small></div>
+    ${totalMin ? `<div class="kick" style="margin-top:26px">聴いた時間は</div><div class="huge"><span class="cnt" data-to="${Math.round(totalMin / 60)}">${Math.round(totalMin / 60)}</span><small>時間</small></div>
     <p>1日あたり、およそ <b>${Math.round(totalMin / days)}分</b>。${totalMin >= 1440 ? `まる <b>${Math.floor(totalMin / 1440)}日</b>以上、物語の中にいたことになります。` : ""}</p>` : ""}`);
   if (monthly.length) {
     const ms = [...Array(12)].map((_, i) => mm[`${y}-${String(i + 1).padStart(2, "0")}`] || 0);
     const bi = ms.indexOf(Math.max(...ms)), mx = Math.max(...ms, 1);
     S.push(`<div class="kick">いちばん聴いた月は</div><h2>${bi + 1}月</h2><p>${Math.round(ms[bi] / 60)}時間 聴きました。</p>
-      <div class="mbar">${ms.map((v, i) => `<div class="${i === bi ? "best" : ""}"><span style="height:${Math.round(v / mx * 120)}px"></span><em>${i + 1}</em></div>`).join("")}</div>`);
+      <div class="mbar">${ms.map((v, i) => `<div class="${i === bi ? "best" : ""}" style="--i:${i}"><span style="height:${Math.round(v / mx * 120)}px"></span><em>${i + 1}</em></div>`).join("")}</div>`);
   }
   const rank = keyFn => {
     const m = {};
@@ -1560,7 +1587,7 @@ function wrapSlides(y) {
     return Object.entries(m).sort((a, b) => b[1].length - a[1].length).slice(0, 3);
   };
   const top = list => `<ol class="top3">${list.map(([n, bs], i) =>
-      `<li><span class="rk">${i + 1}</span><span><b>${esc(n)}</b><small>${bs.length}冊</small><div class="covs">${bs.slice(0, 6).map(cov).join("")}</div></span></li>`).join("")}</ol>`;
+      `<li><span class="rk">${i + 1}</span><span><b>${esc(n)}</b><small>${bs.length}冊</small><div class="covs">${bs.slice(0, 6).map(b => cov(b)).join("")}</div></span></li>`).join("")}</ol>`;
   const au = rank(b => b.authors || []), na = rank(b => b.narrators || []);
   if (au.length) S.push(`<div class="kick">今年のトップ3</div><h2>よく聴いた著者</h2>${top(au)}`);
   if (na.length) S.push(`<div class="kick">この声と、たくさん過ごしました</div><h2>よく聴いたナレーター</h2>${top(na)}`);
@@ -1572,11 +1599,11 @@ function wrapSlides(y) {
     <h2 style="font-size:24px">${esc(longest.title)}</h2><p>${esc(length(longest.length_min))}。よく聴きとおしました。</p>`);
   const sg = rank(b => [seriesKey(b) ? b.series[0].title : null]);
   if (sg.length && sg[0][1].length >= 2) S.push(`<div class="kick">今年いちばん進んだシリーズは</div><h2>${esc(sg[0][0])}</h2>
-    <p>${sg[0][1].length}冊 聴き終えました。</p><div class="covs" style="margin-top:12px">${sg[0][1].slice(0, 10).map(cov).join("")}</div>`);
+    <p>${sg[0][1].length}冊 聴き終えました。</p><div class="covs" style="margin-top:12px">${sg[0][1].slice(0, 10).map(b => cov(b)).join("")}</div>`);
   const starred = done.filter(b => note(b.asin).stars).sort((a, b) => note(b.asin).stars - note(a.asin).stars).slice(0, 3);
   if (starred.length) S.push(`<div class="kick">お気に入り</div><h2>★をつけた本</h2><ol class="top3">${starred.map((b, i) =>
       `<li><span class="rk">${i + 1}</span><span><b>${esc(b.title)}</b><small>${"★".repeat(note(b.asin).stars)}</small><div class="covs">${cov(b)}</div></span></li>`).join("")}</ol>`);
-  S.push(`<div class="kick">${y}年に聴き終えた ${done.length}冊</div><div class="mos" style="max-height:54vh">${done.map(cov).join("")}</div>
+  S.push(`<div class="kick">${y}年に聴き終えた ${done.length}冊</div><div class="mos" style="max-height:54vh">${done.map((b, i) => cov(b, Math.min(i, 40))).join("")}</div>
     <p>来年も、たくさんの物語に出会えますように。</p>`);
   return S;
 }
@@ -1594,16 +1621,40 @@ function closeWrap() {
   if (WR) document.body.style.overflow = "";
   WR = null;
 }
-function drawWrap() {
+function countUp(root) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  root.querySelectorAll(".cnt").forEach(el => {
+    const to = Number(el.dataset.to) || 0, t0 = performance.now(), dur = 1300;
+    const step = now => {
+      const k = Math.min(1, (now - t0 - 250) / dur), e = 1 - Math.pow(1 - Math.max(0, k), 3);
+      el.textContent = Math.round(to * e);
+      if (k < 1) requestAnimationFrame(step);
+    };
+    el.textContent = "0"; requestAnimationFrame(step);
+  });
+}
+function confetti(root) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const colors = ["#f3d38a", "#d9b46a", "#fff8f0", "#e8a06a", "#c9952b"];
+  const box = document.createElement("div"); box.className = "confetti";
+  box.innerHTML = Array.from({ length: 70 }, (_, i) => {
+    const l = Math.random() * 100, d = 2.6 + Math.random() * 2.2, w = Math.random() * 1.2, x = (Math.random() - .5) * 160, r = 360 + Math.random() * 720;
+    return `<i style="left:${l}%;background:${colors[i % colors.length]};--d:${d}s;--w:${w}s;--x:${x}px;--r:${r}deg"></i>`;
+  }).join("");
+  root.appendChild(box);
+}
+function drawWrap(dir = 0) {
   const el = document.getElementById("wrap"), n = WR.slides.length;
   el.style.background = WRAP_BG[WR.i % WRAP_BG.length];
   el.innerHTML = `<div class="bars">${WR.slides.map((_, i) => `<i class="${i <= WR.i ? "on" : ""}"></i>`).join("")}</div>
     <button class="x" id="wrapX">閉じる ✕</button>
-    <div class="slide">${WR.slides[WR.i]}</div>
+    <div class="slide ${dir > 0 ? "in-next" : dir < 0 ? "in-prev" : "in-next"}">${WR.slides[WR.i]}</div>
     <div class="whint">${WR.i < n - 1 ? `右側を押すと次へ　左側で前へ（${WR.i + 1} / ${n}）` : "最後のページです"}</div>`;
   document.getElementById("wrapX").onclick = e => { e.stopPropagation(); history.state && history.state.view === "wrap" ? history.back() : closeWrap(); };
+  countUp(el);
+  if (WR.i === n - 1) confetti(el);
 }
-function wrapStep(d) { if (!WR) return; const j = WR.i + d; if (j >= 0 && j < WR.slides.length) { WR.i = j; drawWrap(); } }
+function wrapStep(d) { if (!WR) return; const j = WR.i + d; if (j >= 0 && j < WR.slides.length) { WR.i = j; drawWrap(d); } }
 (() => {
   const el = document.getElementById("wrap");
   let x0 = null;
