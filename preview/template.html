@@ -1455,7 +1455,7 @@ function seriesNews() {
     for (const v of sr.items || []) {
       if (DATA.books[v.asin]) continue;
       const rel = v.release_date || "", fs = seen[v.asin] || "0000-00-00";
-      const recent = rel && rel >= addDays(t, -90);
+      const recent = rel && rel >= addDays(t, -90) && rel <= addDays(t, 60);  // 何年も先の予約は出さない
       const found = fs !== "0000-00-00" && fs >= addDays(t, -30);
       if (recent || found) out.push({ id, sr, v, rel, upcoming: rel > t });
     }
