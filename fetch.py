@@ -189,7 +189,8 @@ def fill_spines(state: dict) -> None:
     import httpx
     from spine_colors import spine_from_bytes
 
-    todo = [b for b in state.get("books", {}).values() if b.get("cover") and not b.get("spine")]
+    # 帯の色（band）が無い古い記録も作り直す
+    todo = [b for b in state.get("books", {}).values() if b.get("cover") and not (b.get("spine") or {}).get("band")]
     with httpx.Client(timeout=15, follow_redirects=True) as http:
         for b in todo:
             try:

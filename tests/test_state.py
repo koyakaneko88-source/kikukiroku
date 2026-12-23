@@ -221,3 +221,26 @@ def test_mark_series_seen_records_new_volume_date():
     mark_series_seen(state, "2026-12-23")
     assert state["series_item_seen"]["B9"] == "2026-12-23"
     assert state["series_item_seen"]["B1"] == "0000-00-00"
+
+
+def test_spine_palette_has_band_and_accent_distinct_from_bg():
+    from PIL import Image
+    from spine_colors import spine_palette
+    im = Image.new("RGB", (100, 100), (30, 60, 140))
+    for x in range(100):
+        for y in range(70, 100):
+            im.putpixel((x, y), (200, 60, 70))
+    for x in range(40, 60):
+        for y in range(10, 30):
+            im.putpixel((x, y), (240, 210, 60))
+    sp = spine_palette(im)
+    for k in ("bg", "fg", "foil", "band", "accent"):
+        assert sp[k].startswith("#") and len(sp[k]) == 7
+    assert sp["band"] != sp["bg"]
+
+
+def test_spine_palette_single_color_cover_still_has_band():
+    from PIL import Image
+    from spine_colors import spine_palette
+    sp = spine_palette(Image.new("RGB", (50, 50), (40, 40, 40)))
+    assert sp["band"] != sp["bg"]
