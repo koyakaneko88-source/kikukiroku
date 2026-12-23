@@ -1181,14 +1181,14 @@
    ],
    "series": [
     {
-     "asin": "B0H2KZ19PX",
-     "title": "From GOAT Vol.3",
-     "sequence": ""
-    },
-    {
      "asin": "B0CP9YF7R1",
      "title": "ぎんなみ商店街の事件簿",
      "sequence": "白雪姫と五枚の絵"
+    },
+    {
+     "asin": "B0H2KZ19PX",
+     "title": "From GOAT Vol.3",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -5584,7 +5584,7 @@
    "purchase_date": "2026-12-21",
    "release_date": "2024-02-09",
    "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
-   "percent": 33.0,
+   "percent": 39.0,
    "finished": false,
    "last_listened": "2026-12-23",
    "spine": {
@@ -5604,25 +5604,29 @@
      "asin": "B01M06GWC4",
      "sequence": "1",
      "title": "体育館の殺人",
-     "cover": "https://m.media-amazon.com/images/I/61atV9-YVbL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/61atV9-YVbL._SL500_.jpg",
+     "release_date": "2016-09-30"
     },
     {
      "asin": "B07L3Q5JF4",
      "sequence": "2",
      "title": "水族館の殺人",
-     "cover": "https://m.media-amazon.com/images/I/516OHDCSQKL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/516OHDCSQKL._SL500_.jpg",
+     "release_date": "2018-12-14"
     },
     {
      "asin": "B07L3PZZWL",
      "sequence": "3",
      "title": "風ヶ丘五十円玉祭りの謎",
-     "cover": "https://m.media-amazon.com/images/I/51h6BMtWdTL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51h6BMtWdTL._SL500_.jpg",
+     "release_date": "2018-12-14"
     },
     {
      "asin": "B09H25ZCJ8",
      "sequence": "4",
      "title": "図書館の殺人",
-     "cover": "https://m.media-amazon.com/images/I/51kOloH3MBL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51kOloH3MBL._SL500_.jpg",
+     "release_date": "2021-09-30"
     }
    ]
   },
@@ -5634,19 +5638,22 @@
      "asin": "B0CK4BZSH4",
      "sequence": "1",
      "title": "凍結事案捜査班 時の呪縛",
-     "cover": "https://m.media-amazon.com/images/I/51Ox2qSSyLL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Ox2qSSyLL._SL500_.jpg",
+     "release_date": "2024-02-02"
     },
     {
      "asin": "B0GSQPNXXD",
      "sequence": "2",
      "title": "凍結事案捜査班 時の残像",
-     "cover": "https://m.media-amazon.com/images/I/51JT-ibys5L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51JT-ibys5L._SL500_.jpg",
+     "release_date": "2026-06-30"
     },
     {
      "asin": "B0GSQLZL28",
      "sequence": "3",
      "title": "凍結事案捜査班 時の氷解",
-     "cover": "https://m.media-amazon.com/images/I/51B4dacUHkL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51B4dacUHkL._SL500_.jpg",
+     "release_date": "2026-07-03"
     }
    ]
   },
@@ -5658,61 +5665,71 @@
      "asin": "B0FT3187WW",
      "sequence": "1",
      "title": "さよならドビュッシー",
-     "cover": "https://m.media-amazon.com/images/I/51BDbJ338tL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51BDbJ338tL._SL500_.jpg",
+     "release_date": "2026-02-27"
     },
     {
      "asin": "B0FT32HN73",
      "sequence": "",
      "title": "さよならドビュッシー 前奏曲",
-     "cover": "https://m.media-amazon.com/images/I/513KKUtbe7L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/513KKUtbe7L._SL500_.jpg",
+     "release_date": "2026-04-24"
     },
     {
      "asin": "B0FT31WJ1G",
      "sequence": "2",
      "title": "おやすみラフマニノフ",
-     "cover": "https://m.media-amazon.com/images/I/51xk74PUC9L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51xk74PUC9L._SL500_.jpg",
+     "release_date": "2026-05-08"
     },
     {
      "asin": "B0FT2YZQ5S",
      "sequence": "3",
      "title": "いつまでもショパン",
-     "cover": "https://m.media-amazon.com/images/I/51kkYyv8k5L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51kkYyv8k5L._SL500_.jpg",
+     "release_date": "2026-06-12"
     },
     {
      "asin": "B0FT2Y6V3S",
      "sequence": "4",
      "title": "どこかでベートーヴェン",
-     "cover": "https://m.media-amazon.com/images/I/51HX83tnwyL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51HX83tnwyL._SL500_.jpg",
+     "release_date": "2026-07-10"
     },
     {
      "asin": "B0FT2Z4VKM",
      "sequence": "5",
      "title": "もういちどベートーヴェン",
-     "cover": "https://m.media-amazon.com/images/I/5141xgpDFIL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/5141xgpDFIL._SL500_.jpg",
+     "release_date": "2026-09-18"
     },
     {
      "asin": "B0FT31BQ4F",
      "sequence": "6",
      "title": "合唱 岬洋介の帰還",
-     "cover": "https://m.media-amazon.com/images/I/51ZuLkY8opL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51ZuLkY8opL._SL500_.jpg",
+     "release_date": "2026-10-30"
     },
     {
      "asin": "B0FT2YV38B",
      "sequence": "7",
      "title": "おわかれはモーツァルト",
-     "cover": "https://m.media-amazon.com/images/I/51krOzi7EFL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51krOzi7EFL._SL500_.jpg",
+     "release_date": "2026-12-18"
     },
     {
      "asin": "B0FT31CWCJ",
      "sequence": "8",
      "title": "いまこそガーシュウィン",
-     "cover": "https://m.media-amazon.com/images/I/519IW+xYe3L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/519IW+xYe3L._SL500_.jpg",
+     "release_date": "2028-02-29"
     },
     {
      "asin": "B0GS937ZH5",
      "sequence": "9",
      "title": "とどけチャイコフスキー",
-     "cover": "https://m.media-amazon.com/images/I/51avdY7SsIL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51avdY7SsIL._SL500_.jpg",
+     "release_date": "2028-05-26"
     }
    ]
   },
@@ -5724,19 +5741,22 @@
      "asin": "B0G5829DPD",
      "sequence": "1",
      "title": "元彼の遺言状",
-     "cover": "https://m.media-amazon.com/images/I/41tGOgxlOhL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41tGOgxlOhL._SL500_.jpg",
+     "release_date": "2026-05-01"
     },
     {
      "asin": "B0G583HTX7",
      "sequence": "2",
      "title": "倒産続きの彼女",
-     "cover": "https://m.media-amazon.com/images/I/41W9yL4glSL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41W9yL4glSL._SL500_.jpg",
+     "release_date": "2026-06-12"
     },
     {
      "asin": "B0G57ZLMK9",
      "sequence": "3",
      "title": "剣持麗子のワンナイト推理",
-     "cover": "https://m.media-amazon.com/images/I/41HFhv5cdbL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41HFhv5cdbL._SL500_.jpg",
+     "release_date": "2026-07-03"
     }
    ]
   },
@@ -5748,37 +5768,43 @@
      "asin": "B0BCHX2SS5",
      "sequence": "1",
      "title": "ヒポクラテスの誓い",
-     "cover": "https://m.media-amazon.com/images/I/51-d-xVL+zL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51-d-xVL+zL._SL500_.jpg",
+     "release_date": "2023-01-13"
     },
     {
      "asin": "B0BCHX1C2K",
      "sequence": "2",
      "title": "ヒポクラテスの憂鬱",
-     "cover": "https://m.media-amazon.com/images/I/51AqnlLwFvL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51AqnlLwFvL._SL500_.jpg",
+     "release_date": "2023-03-17"
     },
     {
      "asin": "B0BCHY9C54",
      "sequence": "3",
      "title": "ヒポクラテスの試練",
-     "cover": "https://m.media-amazon.com/images/I/51n7ZQoRQoL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51n7ZQoRQoL._SL500_.jpg",
+     "release_date": "2023-06-23"
     },
     {
      "asin": "B0CTMMWMMK",
      "sequence": "4",
      "title": "ヒポクラテスの悔恨",
-     "cover": "https://m.media-amazon.com/images/I/51n920yekoL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51n920yekoL._SL500_.jpg",
+     "release_date": "2024-06-14"
     },
     {
      "asin": "B0H4LGC7XW",
      "sequence": "5",
      "title": "ヒポクラテスの悲嘆",
-     "cover": "https://m.media-amazon.com/images/I/51wx7qimsgL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51wx7qimsgL._SL500_.jpg",
+     "release_date": "2026-07-03"
     },
     {
      "asin": "B0H4LMBY93",
      "sequence": "6",
      "title": "ヒポクラテスの困惑",
-     "cover": "https://m.media-amazon.com/images/I/51Xpyo8NadL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Xpyo8NadL._SL500_.jpg",
+     "release_date": "2026-08-28"
     }
    ]
   },
@@ -5790,13 +5816,15 @@
      "asin": "B0B8C34MZ2",
      "sequence": "1",
      "title": "ハヤブサ消防団",
-     "cover": "https://m.media-amazon.com/images/I/51CnDFjWLHL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51CnDFjWLHL._SL500_.jpg",
+     "release_date": "2022-09-05"
     },
     {
      "asin": "B0H82Q7NCJ",
      "sequence": "2",
      "title": "ハヤブサ消防団　森へつづく道",
-     "cover": "https://m.media-amazon.com/images/I/51zDTT-dlqL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51zDTT-dlqL._SL500_.jpg",
+     "release_date": "2026-08-05"
     }
    ]
   },
@@ -5808,13 +5836,15 @@
      "asin": "B0DL5QBVRZ",
      "sequence": "1",
      "title": "邪神の天秤　警視庁公安分析班",
-     "cover": "https://m.media-amazon.com/images/I/51Ob8WknGTL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Ob8WknGTL._SL500_.jpg",
+     "release_date": "2025-02-28"
     },
     {
      "asin": "B0DL5NJJQ3",
      "sequence": "2",
      "title": "偽神の審判　警視庁公安分析班",
-     "cover": "https://m.media-amazon.com/images/I/51qg6DARlRL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51qg6DARlRL._SL500_.jpg",
+     "release_date": "2025-02-28"
     }
    ]
   },
@@ -5826,31 +5856,36 @@
      "asin": "B0GS8Y3T9P",
      "sequence": "1",
      "title": "警視庁捜査二課・郷間彩香 特命指揮官",
-     "cover": "https://m.media-amazon.com/images/I/51XzWOYfYzL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51XzWOYfYzL._SL500_.jpg",
+     "release_date": "2026-07-10"
     },
     {
      "asin": "B0GS934T46",
      "sequence": "2",
      "title": "警視庁捜査二課・郷間彩香 ガバナンスの死角",
-     "cover": "https://m.media-amazon.com/images/I/51ORgX2uofL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51ORgX2uofL._SL500_.jpg",
+     "release_date": "2026-09-11"
     },
     {
      "asin": "B0GS95HDMF",
      "sequence": "3",
      "title": "警視庁捜査二課・郷間彩香 ハイブリッド・セオリー",
-     "cover": "https://m.media-amazon.com/images/I/512emP9TQnL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/512emP9TQnL._SL500_.jpg",
+     "release_date": "2026-11-06"
     },
     {
      "asin": "B0GS8Y6BX8",
      "sequence": "4",
      "title": "警視庁捜査二課・郷間彩香 パンドーラ",
-     "cover": "https://m.media-amazon.com/images/I/51t9-VMFT3L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51t9-VMFT3L._SL500_.jpg",
+     "release_date": "2027-04-23"
     },
     {
      "asin": "B0GS8TDKJ6",
      "sequence": "5",
      "title": "トラブルメーカー 警視庁捜査二課・郷間班",
-     "cover": "https://m.media-amazon.com/images/I/41q4BtuNw2L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41q4BtuNw2L._SL500_.jpg",
+     "release_date": "2027-07-30"
     }
    ]
   },
@@ -5862,91 +5897,106 @@
      "asin": "B0BJDNCX91",
      "sequence": "1",
      "title": "[1巻] 准教授・高槻彰良の推察 民俗学かく語りき",
-     "cover": "https://m.media-amazon.com/images/I/51mqz4Ho4KL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51mqz4Ho4KL._SL500_.jpg",
+     "release_date": "2023-03-24"
     },
     {
      "asin": "B0BJDQ4D69",
      "sequence": "2",
      "title": "[2巻] 准教授・高槻彰良の推察2 怪異は狭間に宿る",
-     "cover": "https://m.media-amazon.com/images/I/51M25luNzKL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51M25luNzKL._SL500_.jpg",
+     "release_date": "2023-04-28"
     },
     {
      "asin": "B0BXPZBQ53",
      "sequence": "3",
      "title": "[3巻] 准教授・高槻彰良の推察3 呪いと祝いの語りごと",
-     "cover": "https://m.media-amazon.com/images/I/51v7Dw7Jg3L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51v7Dw7Jg3L._SL500_.jpg",
+     "release_date": "2023-06-02"
     },
     {
      "asin": "B0BXR5G8WS",
      "sequence": "4",
      "title": "[4巻] 准教授・高槻彰良の推察4 そして異界の扉がひらく",
-     "cover": "https://m.media-amazon.com/images/I/51KWqdcCqQL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51KWqdcCqQL._SL500_.jpg",
+     "release_date": "2023-06-23"
     },
     {
      "asin": "B0BXQTW6JZ",
      "sequence": "5",
      "title": "[5巻] 准教授・高槻彰良の推察5 生者は語り死者は踊る",
-     "cover": "https://m.media-amazon.com/images/I/51i6x1IeL1L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51i6x1IeL1L._SL500_.jpg",
+     "release_date": "2023-07-21"
     },
     {
      "asin": "B0BXR5N3DP",
      "sequence": "6",
      "title": "[6巻] 准教授・高槻彰良の推察6 鏡がうつす影",
-     "cover": "https://m.media-amazon.com/images/I/51ZYQpfPfyL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51ZYQpfPfyL._SL500_.jpg",
+     "release_date": "2023-09-01"
     },
     {
      "asin": "B0BXR3VDYX",
      "sequence": "番外編",
      "title": "[番外編] 准教授・高槻彰良の推察EX",
-     "cover": "https://m.media-amazon.com/images/I/517Ql9YFCjL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/517Ql9YFCjL._SL500_.jpg",
+     "release_date": "2023-09-15"
     },
     {
      "asin": "B0BXQ1PT1Z",
      "sequence": "7",
      "title": "[7巻] 准教授・高槻彰良の推察7 語りの底に眠るもの",
-     "cover": "https://m.media-amazon.com/images/I/51hsfXy5PLL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51hsfXy5PLL._SL500_.jpg",
+     "release_date": "2023-10-20"
     },
     {
      "asin": "B0BXQNGDS6",
      "sequence": "8",
      "title": "[8巻] 准教授・高槻彰良の推察8 呪いの向こう側",
-     "cover": "https://m.media-amazon.com/images/I/51l85cIVB6L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51l85cIVB6L._SL500_.jpg",
+     "release_date": "2023-11-10"
     },
     {
      "asin": "B0CJBCJXNN",
      "sequence": "9",
      "title": "[9巻] 准教授・高槻彰良の推察9 境界に立つもの",
-     "cover": "https://m.media-amazon.com/images/I/51rK2Sc5GZL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51rK2Sc5GZL._SL500_.jpg",
+     "release_date": "2024-02-09"
     },
     {
      "asin": "B0CJBK3Z9P",
      "sequence": "番外編2巻",
      "title": "[番外編2巻] 准教授・高槻彰良の推察EX2",
-     "cover": "https://m.media-amazon.com/images/I/51JrJk-Lk8L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51JrJk-Lk8L._SL500_.jpg",
+     "release_date": "2024-03-15"
     },
     {
      "asin": "B0CYBCT2XP",
      "sequence": "10",
      "title": "[10巻] 准教授・高槻彰良の推察10 帰る家は何処に",
-     "cover": "https://m.media-amazon.com/images/I/51l7fz9p6HL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51l7fz9p6HL._SL500_.jpg",
+     "release_date": "2024-08-02"
     },
     {
      "asin": "B0DMZDX39W",
      "sequence": "11",
      "title": "[11巻] 准教授・高槻彰良の推察11 夏の終わりに呼ぶ声",
-     "cover": "https://m.media-amazon.com/images/I/51e5F6md5FL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51e5F6md5FL._SL500_.jpg",
+     "release_date": "2025-04-11"
     },
     {
      "asin": "B0F3HTT7H5",
      "sequence": "番外編3巻",
      "title": "[番外編3巻] 准教授・高槻彰良の推察EX3",
-     "cover": "https://m.media-amazon.com/images/I/51oPWhmjVYL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51oPWhmjVYL._SL500_.jpg",
+     "release_date": "2025-08-22"
     },
     {
      "asin": "B0G88KCHB1",
      "sequence": "12",
      "title": "[12巻] 准教授・高槻彰良の推察12 破られた約束",
-     "cover": "https://m.media-amazon.com/images/I/51Yon94EP5L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Yon94EP5L._SL500_.jpg",
+     "release_date": "2026-05-29"
     }
    ]
   },
@@ -5958,31 +6008,36 @@
      "asin": "B08KDHYQ45",
      "sequence": "1",
      "title": "夢をかなえるゾウ",
-     "cover": "https://m.media-amazon.com/images/I/51hSDa2pFzL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51hSDa2pFzL._SL500_.jpg",
+     "release_date": "2020-12-11"
     },
     {
      "asin": "B08KDMTVJJ",
      "sequence": "2",
      "title": "夢をかなえるゾウ2 ガネーシャと貧乏神",
-     "cover": "https://m.media-amazon.com/images/I/51ai8jXEguL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51ai8jXEguL._SL500_.jpg",
+     "release_date": "2021-01-15"
     },
     {
      "asin": "B08KDLS3QJ",
      "sequence": "3",
      "title": "夢をかなえるゾウ3 ブラックガネーシャの教え",
-     "cover": "https://m.media-amazon.com/images/I/51X65G3tkZL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51X65G3tkZL._SL500_.jpg",
+     "release_date": "2021-02-19"
     },
     {
      "asin": "B09284ZPSL",
      "sequence": "4",
      "title": "夢をかなえるゾウ4 ガネーシャと死神",
-     "cover": "https://m.media-amazon.com/images/I/51oepFBvDKS._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51oepFBvDKS._SL500_.jpg",
+     "release_date": "2021-05-27"
     },
     {
      "asin": "B0B1HVBTTM",
      "sequence": "0",
      "title": "夢をかなえるゾウ0 ガネーシャと夢を食べるバク",
-     "cover": "https://m.media-amazon.com/images/I/51-SksZgttL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51-SksZgttL._SL500_.jpg",
+     "release_date": "2022-08-19"
     }
    ]
   },
@@ -5994,25 +6049,29 @@
      "asin": "B0DGPL7F4N",
      "sequence": "1",
      "title": "新装版　ブラックペアン１９８８",
-     "cover": "https://m.media-amazon.com/images/I/41YHGki1jdL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41YHGki1jdL._SL500_.jpg",
+     "release_date": "2025-01-10"
     },
     {
      "asin": "B0DGQ85S2M",
      "sequence": "2",
      "title": "ブレイズメス１９９０",
-     "cover": "https://m.media-amazon.com/images/I/411yQQjcA5L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/411yQQjcA5L._SL500_.jpg",
+     "release_date": "2025-02-07"
     },
     {
      "asin": "B0DGPQ8CW4",
      "sequence": "3",
      "title": "スリジエセンター１９９１",
-     "cover": "https://m.media-amazon.com/images/I/41iZysHDmJL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41iZysHDmJL._SL500_.jpg",
+     "release_date": "2025-03-28"
     },
     {
      "asin": "B0DGPX6XFT",
      "sequence": "4",
      "title": "プラチナハーケン１９８０",
-     "cover": "https://m.media-amazon.com/images/I/41LzKga2j4L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41LzKga2j4L._SL500_.jpg",
+     "release_date": "2025-05-16"
     }
    ]
   },
@@ -6024,19 +6083,22 @@
      "asin": "B0CP7Y1MS9",
      "sequence": "Brother編",
      "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg",
+     "release_date": "2024-03-29"
     },
     {
      "asin": "B0CP7VQX8C",
      "sequence": "Sister編",
      "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg",
+     "release_date": "2024-03-29"
     },
     {
      "asin": "B0GXHX88JP",
      "sequence": "白雪姫と五枚の絵",
      "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
-     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
+     "release_date": "2026-04-24"
     }
    ]
   },
@@ -6048,115 +6110,134 @@
      "asin": "B0H2KSY4CM",
      "sequence": "",
      "title": "ふたえ",
-     "cover": "https://m.media-amazon.com/images/I/41uZsysZ1HL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41uZsysZ1HL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2L1PRB2",
      "sequence": "",
      "title": "Beauticide",
-     "cover": "https://m.media-amazon.com/images/I/41ReM0vbI3L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41ReM0vbI3L._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2L3RC9P",
      "sequence": "",
      "title": "ルリ色のハね",
-     "cover": "https://m.media-amazon.com/images/I/41EDN6pjvXL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41EDN6pjvXL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2L6L351",
      "sequence": "",
      "title": "マスクド・リリカ",
-     "cover": "https://m.media-amazon.com/images/I/41VuVfMsyuL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41VuVfMsyuL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2KYYYKQ",
      "sequence": "",
      "title": "ヴィンテージ",
-     "cover": "https://m.media-amazon.com/images/I/41SfiglWLKL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41SfiglWLKL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2L6GGPR",
      "sequence": "",
      "title": "父の輪郭",
-     "cover": "https://m.media-amazon.com/images/I/41NZPYMgGDL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41NZPYMgGDL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2KYKKXK",
      "sequence": "",
      "title": "夢浜町美化美化作戦",
-     "cover": "https://m.media-amazon.com/images/I/41qYo8RAn5L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41qYo8RAn5L._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2KYKKX9",
      "sequence": "",
      "title": "いつになったら大人になれる？",
-     "cover": "https://m.media-amazon.com/images/I/41iC05tlFvL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41iC05tlFvL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2KSV6CR",
      "sequence": "",
      "title": "蜻蛉の衣",
-     "cover": "https://m.media-amazon.com/images/I/41nZnAydlBL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41nZnAydlBL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2L622BN",
      "sequence": "",
      "title": "そとばこまちの夜",
-     "cover": "https://m.media-amazon.com/images/I/41BmF279sVL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41BmF279sVL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2KYN52C",
      "sequence": "",
      "title": "檜扇",
-     "cover": "https://m.media-amazon.com/images/I/41KE9fKWcKL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41KE9fKWcKL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2L233LH",
      "sequence": "",
      "title": "旬",
-     "cover": "https://m.media-amazon.com/images/I/41XmBWQkU9L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41XmBWQkU9L._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2LBG8Z5",
      "sequence": "",
      "title": "ハッピーエンドの小説",
-     "cover": "https://m.media-amazon.com/images/I/41M80qo+JPL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41M80qo+JPL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2L7H8BQ",
      "sequence": "",
      "title": "天国への十三階段",
-     "cover": "https://m.media-amazon.com/images/I/41NqdmuoBEL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41NqdmuoBEL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2KY56R9",
      "sequence": "",
      "title": "家になった男",
-     "cover": "https://m.media-amazon.com/images/I/41LgETGzy1L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41LgETGzy1L._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2KZ5252",
      "sequence": "",
      "title": "魔法の咲く丘",
-     "cover": "https://m.media-amazon.com/images/I/41Rih67XE-L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41Rih67XE-L._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2L32KQX",
      "sequence": "",
      "title": "少女は椅子に座っている",
-     "cover": "https://m.media-amazon.com/images/I/41lR0vZEftL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41lR0vZEftL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0H2L35CMF",
      "sequence": "",
      "title": "simeoウイルス",
-     "cover": "https://m.media-amazon.com/images/I/41dSXSPsQeL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41dSXSPsQeL._SL500_.jpg",
+     "release_date": "2026-06-03"
     },
     {
      "asin": "B0GXHX88JP",
      "sequence": "",
      "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
-     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
+     "release_date": "2026-04-24"
     }
    ]
   },
@@ -6168,19 +6249,22 @@
      "asin": "B0G57T8QBZ",
      "sequence": "1",
      "title": "復讐は合法的に",
-     "cover": "https://m.media-amazon.com/images/I/515XqwdyTtL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/515XqwdyTtL._SL500_.jpg",
+     "release_date": "2026-04-03"
     },
     {
      "asin": "B0G5834Q3H",
      "sequence": "2",
      "title": "復讐は芸術的に",
-     "cover": "https://m.media-amazon.com/images/I/51SmVhbd07L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51SmVhbd07L._SL500_.jpg",
+     "release_date": "2026-05-22"
     },
     {
      "asin": "B0G57VR5Q5",
      "sequence": "3",
      "title": "復讐は感傷的に",
-     "cover": "https://m.media-amazon.com/images/I/51kVvjx2BxL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51kVvjx2BxL._SL500_.jpg",
+     "release_date": "2026-07-03"
     }
    ]
   },
@@ -6192,79 +6276,92 @@
      "asin": "B0G57Z8VKB",
      "sequence": "1",
      "title": "新装版 チーム・バチスタの栄光",
-     "cover": "https://m.media-amazon.com/images/I/419YzOrLRhL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/419YzOrLRhL._SL500_.jpg",
+     "release_date": "2026-05-08"
     },
     {
      "asin": "B0G5827SDK",
      "sequence": "2",
      "title": "新装版 ナイチンゲールの沈黙",
-     "cover": "https://m.media-amazon.com/images/I/51G+OeJ7d8L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51G+OeJ7d8L._SL500_.jpg",
+     "release_date": "2026-06-26"
     },
     {
      "asin": "B0G57W3N38",
      "sequence": "3",
      "title": "新装版 ジェネラル・ルージュの凱旋",
-     "cover": "https://m.media-amazon.com/images/I/51NWanc70wL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51NWanc70wL._SL500_.jpg",
+     "release_date": "2026-09-25"
     },
     {
      "asin": "B0G581SVRV",
      "sequence": "4",
      "title": "新装版 イノセント・ゲリラの祝祭",
-     "cover": "https://m.media-amazon.com/images/I/41mvh28rIGL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41mvh28rIGL._SL500_.jpg",
+     "release_date": "2026-11-27"
     },
     {
      "asin": "B0G57YYTHS",
      "sequence": "5",
      "title": "新装版 アリアドネの弾丸",
-     "cover": "https://m.media-amazon.com/images/I/41dMLcY4QGL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41dMLcY4QGL._SL500_.jpg",
+     "release_date": "2027-04-30"
     },
     {
      "asin": "B0G5854KM3",
      "sequence": "6",
      "title": "ケルベロスの肖像",
-     "cover": "https://m.media-amazon.com/images/I/41sMFyvQI3L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41sMFyvQI3L._SL500_.jpg",
+     "release_date": "2027-07-30"
     },
     {
      "asin": "B0G57Y72VB",
      "sequence": "7",
      "title": "ジェネラル・ルージュの伝説",
-     "cover": "https://m.media-amazon.com/images/I/410IEqWLuYL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/410IEqWLuYL._SL500_.jpg",
+     "release_date": "2027-10-29"
     },
     {
      "asin": "B0G57YG27T",
      "sequence": "8",
      "title": "カレイドスコープの箱庭",
-     "cover": "https://m.media-amazon.com/images/I/41cz+zUnT-L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41cz+zUnT-L._SL500_.jpg",
+     "release_date": "2028-01-28"
     },
     {
      "asin": "B0G582RTNG",
      "sequence": "9",
      "title": "玉村警部補の災難",
-     "cover": "https://m.media-amazon.com/images/I/41gJfolkH-L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41gJfolkH-L._SL500_.jpg",
+     "release_date": "2028-04-28"
     },
     {
      "asin": "B0G57XVP6M",
      "sequence": "10",
      "title": "玉村警部補の巡礼",
-     "cover": "https://m.media-amazon.com/images/I/41UtoEHuXaL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41UtoEHuXaL._SL500_.jpg",
+     "release_date": "2028-07-28"
     },
     {
      "asin": "B0G5819T9D",
      "sequence": "11",
      "title": "コロナ黙示録 2020災厄の襲来",
-     "cover": "https://m.media-amazon.com/images/I/51leU6Ki2VL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51leU6Ki2VL._SL500_.jpg",
+     "release_date": "2028-10-27"
     },
     {
      "asin": "B0G57YKQ3M",
      "sequence": "12",
      "title": "コロナ狂騒録 2021五輪の饗宴",
-     "cover": "https://m.media-amazon.com/images/I/51AtlhzmnnL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51AtlhzmnnL._SL500_.jpg",
+     "release_date": "2029-01-26"
     },
     {
      "asin": "B0G582PV2G",
      "sequence": "13",
      "title": "コロナ漂流録 2022銃弾の行方",
-     "cover": "https://m.media-amazon.com/images/I/51yOgGL2-ZL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51yOgGL2-ZL._SL500_.jpg",
+     "release_date": "2029-04-27"
     }
    ]
   },
@@ -6276,13 +6373,15 @@
      "asin": "B0FL25Y7BL",
      "sequence": "1",
      "title": "謎の香りはパン屋から",
-     "cover": "https://m.media-amazon.com/images/I/51gkSTdmXCL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51gkSTdmXCL._SL500_.jpg",
+     "release_date": "2025-11-14"
     },
     {
      "asin": "B0H25KH31G",
      "sequence": "2",
      "title": "謎の香りはパン屋から2",
-     "cover": "https://m.media-amazon.com/images/I/51W8yXNVvML._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51W8yXNVvML._SL500_.jpg",
+     "release_date": "2026-10-09"
     }
    ]
   },
@@ -6294,25 +6393,29 @@
      "asin": "B09DSH73GS",
      "sequence": "変な家",
      "title": "変な家",
-     "cover": "https://m.media-amazon.com/images/I/41urYMx3SEL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/41urYMx3SEL._SL500_.jpg",
+     "release_date": "2022-02-25"
     },
     {
      "asin": "B0CTKJDY68",
      "sequence": "変な家 2",
      "title": "変な家２　〜11の間取り図〜",
-     "cover": "https://m.media-amazon.com/images/I/416k75CJsML._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/416k75CJsML._SL500_.jpg",
+     "release_date": "2024-07-05"
     },
     {
      "asin": "B0BJK8TBYZ",
      "sequence": "変な絵",
      "title": "変な絵",
-     "cover": "https://m.media-amazon.com/images/I/517AwVSzomL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/517AwVSzomL._SL500_.jpg",
+     "release_date": "2023-03-24"
     },
     {
      "asin": "B0GR98VDZ8",
      "sequence": "変な地図",
      "title": "変な地図",
-     "cover": "https://m.media-amazon.com/images/I/51KCA7AkyxL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51KCA7AkyxL._SL500_.jpg",
+     "release_date": "2026-04-30"
     }
    ]
   },
@@ -6324,37 +6427,43 @@
      "asin": "B07QV2QSHH",
      "sequence": "1",
      "title": "[第1弾] 氷菓",
-     "cover": "https://m.media-amazon.com/images/I/51KeAFE7NEL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51KeAFE7NEL._SL500_.jpg",
+     "release_date": "2019-04-26"
     },
     {
      "asin": "B07T5XWJ9Z",
      "sequence": "2",
      "title": "[第2弾] 愚者のエンドロール",
-     "cover": "https://m.media-amazon.com/images/I/51zseEyOfSL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51zseEyOfSL._SL500_.jpg",
+     "release_date": "2019-07-05"
     },
     {
      "asin": "B07VBX71Z2",
      "sequence": "3",
      "title": "[第3弾] クドリャフカの順番",
-     "cover": "https://m.media-amazon.com/images/I/51yLeZspM5L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51yLeZspM5L._SL500_.jpg",
+     "release_date": "2019-08-02"
     },
     {
      "asin": "B07Y2MPTJX",
      "sequence": "4",
      "title": "[第4弾] 遠まわりする雛",
-     "cover": "https://m.media-amazon.com/images/I/51OGfinSQiL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51OGfinSQiL._SL500_.jpg",
+     "release_date": "2019-09-27"
     },
     {
      "asin": "B07Z7HSCVM",
      "sequence": "5",
      "title": "[第5弾] ふたりの距離の概算",
-     "cover": "https://m.media-amazon.com/images/I/51k3BFImGsL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51k3BFImGsL._SL500_.jpg",
+     "release_date": "2019-10-25"
     },
     {
      "asin": "B0819GDH13",
      "sequence": "6",
      "title": "[第6弾] いまさら翼といわれても",
-     "cover": "https://m.media-amazon.com/images/I/51Vj28Zw6rL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Vj28Zw6rL._SL500_.jpg",
+     "release_date": "2019-11-22"
     }
    ]
   },
@@ -6366,85 +6475,99 @@
      "asin": "B083NCYLFR",
      "sequence": "1",
      "title": "石の繭　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51x4LDnDCkL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51x4LDnDCkL._SL500_.jpg",
+     "release_date": "2020-01-17"
     },
     {
      "asin": "B0849WQS2V",
      "sequence": "2",
      "title": "蟻の階段　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51Kd3jM0h2L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Kd3jM0h2L._SL500_.jpg",
+     "release_date": "2020-02-07"
     },
     {
      "asin": "B084SRS3ZW",
      "sequence": "3",
      "title": "水晶の鼓動　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51gqlge5dkL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51gqlge5dkL._SL500_.jpg",
+     "release_date": "2020-02-21"
     },
     {
      "asin": "B0855H7YWV",
      "sequence": "4",
      "title": "虚空の糸　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51kc-uyzWAL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51kc-uyzWAL._SL500_.jpg",
+     "release_date": "2020-04-10"
     },
     {
      "asin": "B0855P2LBQ",
      "sequence": "5",
      "title": "聖者の凶数　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51XjXuaZGWL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51XjXuaZGWL._SL500_.jpg",
+     "release_date": "2020-05-08"
     },
     {
      "asin": "B0855DFDPK",
      "sequence": "6",
      "title": "女神の骨格　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51kSN1XpBxL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51kSN1XpBxL._SL500_.jpg",
+     "release_date": "2020-05-15"
     },
     {
      "asin": "B0855F63Q4",
      "sequence": "7",
      "title": "蝶の力学　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51JLZJjrSiL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51JLZJjrSiL._SL500_.jpg",
+     "release_date": "2020-06-12"
     },
     {
      "asin": "B0855D9TYL",
      "sequence": "8",
      "title": "雨色の仔羊　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51rS21ySAkL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51rS21ySAkL._SL500_.jpg",
+     "release_date": "2020-07-10"
     },
     {
      "asin": "B0855F6VHL",
      "sequence": "9",
      "title": "奈落の偶像　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51LDBLLt5AL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51LDBLLt5AL._SL500_.jpg",
+     "release_date": "2020-08-14"
     },
     {
      "asin": "B0DHXHB29H",
      "sequence": "10",
      "title": "鷹の砦　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51N3U+NZt5L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51N3U+NZt5L._SL500_.jpg",
+     "release_date": "2025-01-31"
     },
     {
      "asin": "B0DGPF47XC",
      "sequence": "11",
      "title": "凪の残響　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51Udb+C4xSL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Udb+C4xSL._SL500_.jpg",
+     "release_date": "2025-02-28"
     },
     {
      "asin": "B0DGQ3QKR8",
      "sequence": "12",
      "title": "天空の鏡　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51+ciuYSRML._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51+ciuYSRML._SL500_.jpg",
+     "release_date": "2025-03-21"
     },
     {
      "asin": "B0DGPF26KS",
      "sequence": "13",
      "title": "賢者の棘　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51BUhjx5y-L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51BUhjx5y-L._SL500_.jpg",
+     "release_date": "2025-04-25"
     },
     {
      "asin": "B0DHXGZDXM",
      "sequence": "14",
      "title": "魔弾の標的　警視庁殺人分析班",
-     "cover": "https://m.media-amazon.com/images/I/51EhgSAW+7L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51EhgSAW+7L._SL500_.jpg",
+     "release_date": "2025-11-28"
     }
    ]
   },
@@ -6456,43 +6579,50 @@
      "asin": "B0DP4LZZGP",
      "sequence": "第1弾",
      "title": "[第1弾] 切り裂きジャックの告白 刑事犬養隼人",
-     "cover": "https://m.media-amazon.com/images/I/51mjPlBxPTL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51mjPlBxPTL._SL500_.jpg",
+     "release_date": "2024-12-13"
     },
     {
      "asin": "B0DP4D2CVG",
      "sequence": "第2弾",
      "title": "[第2弾] 七色の毒 刑事犬養隼人",
-     "cover": "https://m.media-amazon.com/images/I/51XlCsj4H8L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51XlCsj4H8L._SL500_.jpg",
+     "release_date": "2024-12-13"
     },
     {
      "asin": "B0DP4DG4DP",
      "sequence": "第3弾",
      "title": "[第3弾] ハーメルンの誘拐魔 刑事犬養隼人",
-     "cover": "https://m.media-amazon.com/images/I/51Iu55zw1wL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Iu55zw1wL._SL500_.jpg",
+     "release_date": "2024-12-13"
     },
     {
      "asin": "B0DP4BRLL6",
      "sequence": "第4弾",
      "title": "[第4弾] ドクター・デスの遺産 刑事犬養隼人",
-     "cover": "https://m.media-amazon.com/images/I/51D6oVto77L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51D6oVto77L._SL500_.jpg",
+     "release_date": "2024-12-13"
     },
     {
      "asin": "B0DP4CSQNQ",
      "sequence": "第5弾",
      "title": "[第5弾] カインの傲慢 刑事犬養隼人",
-     "cover": "https://m.media-amazon.com/images/I/51fZbyCJHOL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51fZbyCJHOL._SL500_.jpg",
+     "release_date": "2024-12-13"
     },
     {
      "asin": "B0DP48QXQK",
      "sequence": "第6弾",
      "title": "[第6弾] ラスプーチンの庭 刑事犬養隼人",
-     "cover": "https://m.media-amazon.com/images/I/51usybBFIIL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51usybBFIIL._SL500_.jpg",
+     "release_date": "2024-12-13"
     },
     {
      "asin": "B0DR2X6HM5",
      "sequence": "第7弾",
      "title": "[第7弾] ドクター・デスの再臨",
-     "cover": "https://m.media-amazon.com/images/I/51e1j4BJjpL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51e1j4BJjpL._SL500_.jpg",
+     "release_date": "2025-04-18"
     }
    ]
   },
@@ -6504,37 +6634,43 @@
      "asin": "B0BWPQP9V4",
      "sequence": "1",
      "title": "贖罪の奏鳴曲",
-     "cover": "https://m.media-amazon.com/images/I/51Z5dXQQVlL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Z5dXQQVlL._SL500_.jpg",
+     "release_date": "2023-08-04"
     },
     {
      "asin": "B0BWPFNQ5F",
      "sequence": "2",
      "title": "追憶の夜想曲",
-     "cover": "https://m.media-amazon.com/images/I/51H5DqR6QyL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51H5DqR6QyL._SL500_.jpg",
+     "release_date": "2023-09-01"
     },
     {
      "asin": "B0BWPR7WNS",
      "sequence": "3",
      "title": "恩讐の鎮魂曲",
-     "cover": "https://m.media-amazon.com/images/I/51FlnhAFNSL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51FlnhAFNSL._SL500_.jpg",
+     "release_date": "2023-10-13"
     },
     {
      "asin": "B0BWPKMK25",
      "sequence": "4",
      "title": "悪徳の輪舞曲",
-     "cover": "https://m.media-amazon.com/images/I/51v5n8xcw3L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51v5n8xcw3L._SL500_.jpg",
+     "release_date": "2023-11-02"
     },
     {
      "asin": "B0BWPDTWSL",
      "sequence": "5",
      "title": "復讐の協奏曲",
-     "cover": "https://m.media-amazon.com/images/I/51lKjPRWwiL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51lKjPRWwiL._SL500_.jpg",
+     "release_date": "2023-12-01"
     },
     {
      "asin": "B0C2VBVXVP",
      "sequence": "6",
      "title": "殺戮の狂詩曲",
-     "cover": "https://m.media-amazon.com/images/I/51GcpJWNRVL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51GcpJWNRVL._SL500_.jpg",
+     "release_date": "2024-02-09"
     }
    ]
   },
@@ -6546,19 +6682,22 @@
      "asin": "B0F7XV3DZC",
      "sequence": "1",
      "title": "連続殺人鬼カエル男",
-     "cover": "https://m.media-amazon.com/images/I/5100a6fa3lL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/5100a6fa3lL._SL500_.jpg",
+     "release_date": "2025-08-15"
     },
     {
      "asin": "B0F7XTMRX9",
      "sequence": "2",
      "title": "連続殺人鬼カエル男ふたたび",
-     "cover": "https://m.media-amazon.com/images/I/51t7UsNgyBL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51t7UsNgyBL._SL500_.jpg",
+     "release_date": "2025-12-05"
     },
     {
      "asin": "B0F7XSVW9C",
      "sequence": "3",
      "title": "連続殺人鬼カエル男 完結編",
-     "cover": "https://m.media-amazon.com/images/I/51AV4o4aidL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51AV4o4aidL._SL500_.jpg",
+     "release_date": "2026-03-27"
     }
    ]
   },
@@ -6570,13 +6709,15 @@
      "asin": "B0GGHMGGQF",
      "sequence": "",
      "title": "時計館の殺人〈新装改訂版〉（上）",
-     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg",
+     "release_date": "2026-03-27"
     },
     {
      "asin": "B0GGHF1SXM",
      "sequence": "",
      "title": "時計館の殺人〈新装改訂版〉（下）",
-     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
+     "release_date": "2026-03-27"
     }
    ]
   },
@@ -6588,13 +6729,15 @@
      "asin": "B0GGHMGGQF",
      "sequence": "上",
      "title": "時計館の殺人〈新装改訂版〉（上）",
-     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg",
+     "release_date": "2026-03-27"
     },
     {
      "asin": "B0GGHF1SXM",
      "sequence": "下",
      "title": "時計館の殺人〈新装改訂版〉（下）",
-     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
+     "release_date": "2026-03-27"
     }
    ]
   },
@@ -6606,121 +6749,141 @@
      "asin": "B093WP2BZB",
      "sequence": "1",
      "title": "天久鷹央の推理カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51ZUi8rv1UL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51ZUi8rv1UL._SL500_.jpg",
+     "release_date": "2021-07-09"
     },
     {
      "asin": "B093WPPTKL",
      "sequence": "2",
      "title": "ファントムの病棟　天久鷹央の推理カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51VaZMprEPL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51VaZMprEPL._SL500_.jpg",
+     "release_date": "2021-08-06"
     },
     {
      "asin": "B093WN7QCQ",
      "sequence": "3",
      "title": "密室のパラノイア　天久鷹央の推理カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51CBSTffl0L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51CBSTffl0L._SL500_.jpg",
+     "release_date": "2021-09-03"
     },
     {
      "asin": "B093WP7SXH",
      "sequence": "4",
      "title": "悲恋のシンドローム　天久鷹央の推理カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51Utbft+nuL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Utbft+nuL._SL500_.jpg",
+     "release_date": "2021-10-08"
     },
     {
      "asin": "B093WPLS1V",
      "sequence": "5",
      "title": "神秘のセラピスト　天久鷹央の推理カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51l1k-vRq8L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51l1k-vRq8L._SL500_.jpg",
+     "release_date": "2021-11-05"
     },
     {
      "asin": "B093WQ5N55",
      "sequence": "6",
      "title": "スフィアの死天使　天久鷹央の事件カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51R3g7tdDtL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51R3g7tdDtL._SL500_.jpg",
+     "release_date": "2021-12-03"
     },
     {
      "asin": "B093WNWRNS",
      "sequence": "7",
      "title": "幻影の手術室　天久鷹央の事件カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51jLkrBGaNL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51jLkrBGaNL._SL500_.jpg",
+     "release_date": "2022-01-07"
     },
     {
      "asin": "B093WNNBGK",
      "sequence": "8",
      "title": "甦る殺人者　天久鷹央の事件カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51V3goLdJjL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51V3goLdJjL._SL500_.jpg",
+     "release_date": "2022-02-04"
     },
     {
      "asin": "B093WQ2YJ4",
      "sequence": "9",
      "title": "火焔の凶器　天久鷹央の事件カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51RNQCw4x7L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51RNQCw4x7L._SL500_.jpg",
+     "release_date": "2022-03-04"
     },
     {
      "asin": "B093WPC426",
      "sequence": "10",
      "title": "魔弾の射手　天久鷹央の事件カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51vD-uPdU9L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51vD-uPdU9L._SL500_.jpg",
+     "release_date": "2022-04-01"
     },
     {
      "asin": "B093WR96Y4",
      "sequence": "11",
      "title": "神話の密室　天久鷹央の推理カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51gIubJo+rL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51gIubJo+rL._SL500_.jpg",
+     "release_date": "2022-08-05"
     },
     {
      "asin": "B09FP3SBZS",
      "sequence": "12",
      "title": "久遠の檻　天久鷹央の事件カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51fmudihtlL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51fmudihtlL._SL500_.jpg",
+     "release_date": "2022-11-11"
     },
     {
      "asin": "B0BBLZ974X",
      "sequence": "13",
      "title": "生命の略奪者　天久鷹央の事件カルテ　完全版",
-     "cover": "https://m.media-amazon.com/images/I/51oZqwV6aAL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51oZqwV6aAL._SL500_.jpg",
+     "release_date": "2022-12-09"
     },
     {
      "asin": "B0CL7H63TD",
      "sequence": "14",
      "title": "吸血鬼の原罪　天久鷹央の事件カルテ",
-     "cover": "https://m.media-amazon.com/images/I/514MuO1DI1L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/514MuO1DI1L._SL500_.jpg",
+     "release_date": "2024-02-22"
     },
     {
      "asin": "B0CR3SY6B2",
      "sequence": "15",
      "title": "羅針盤の殺意　天久鷹央の推理カルテ",
-     "cover": "https://m.media-amazon.com/images/I/51UQVFWhNAL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51UQVFWhNAL._SL500_.jpg",
+     "release_date": "2024-04-26"
     },
     {
      "asin": "B0CZ6D6RRM",
      "sequence": "16",
      "title": "絶対零度のテロル 天久鷹央の事件カルテ",
-     "cover": "https://m.media-amazon.com/images/I/51Hn6Beay1L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Hn6Beay1L._SL500_.jpg",
+     "release_date": "2024-06-14"
     },
     {
      "asin": "B0DK6DH73S",
      "sequence": "17",
      "title": "猛毒のプリズン　天久鷹央の事件カルテ",
-     "cover": "https://m.media-amazon.com/images/I/51RISSUE3xL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51RISSUE3xL._SL500_.jpg",
+     "release_date": "2025-02-28"
     },
     {
      "asin": "B0F538D8TZ",
      "sequence": "18",
      "title": "呪いのシンプトム　天久鷹央の推理カルテ",
-     "cover": "https://m.media-amazon.com/images/I/51G9Spsm7KL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51G9Spsm7KL._SL500_.jpg",
+     "release_date": "2025-04-18"
     },
     {
      "asin": "B0F7XQYX43",
      "sequence": "19",
      "title": "鏡面のエリクサー 天久鷹央の事件カルテ",
-     "cover": "https://m.media-amazon.com/images/I/51hOgAWAZoL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51hOgAWAZoL._SL500_.jpg",
+     "release_date": "2025-07-18"
     },
     {
      "asin": "B0G4W9K832",
      "sequence": "20",
      "title": "血脈のナイトメア　天久鷹央の事件カルテ",
-     "cover": "https://m.media-amazon.com/images/I/51O5IaiVKoL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51O5IaiVKoL._SL500_.jpg",
+     "release_date": "2026-03-20"
     }
    ]
   },
@@ -6732,13 +6895,15 @@
      "asin": "B0G47VZCY3",
      "sequence": "1",
      "title": "探偵小石は恋しない",
-     "cover": "https://m.media-amazon.com/images/I/514bgqiX4FL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/514bgqiX4FL._SL500_.jpg",
+     "release_date": "2026-03-06"
     },
     {
      "asin": "B0HPKNYSSD",
      "sequence": "2",
      "title": "探偵小石は戻らない",
-     "cover": "https://m.media-amazon.com/images/I/51Xlmlu7VJL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Xlmlu7VJL._SL500_.jpg",
+     "release_date": "2027-02-19"
     }
    ]
   },
@@ -6750,13 +6915,15 @@
      "asin": "B0DR2VZHLL",
      "sequence": "1",
      "title": "入居条件：隣に住んでる友人と必ず仲良くしてください",
-     "cover": "https://m.media-amazon.com/images/I/51wgIhcGA8L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51wgIhcGA8L._SL500_.jpg",
+     "release_date": "2025-04-11"
     },
     {
      "asin": "B0GQFRBY82",
      "sequence": "2",
      "title": "[2巻] 入居条件：隣に住んでる友人と必ず仲良くしてください 2",
-     "cover": "https://m.media-amazon.com/images/I/51JQ-j-4X8L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51JQ-j-4X8L._SL500_.jpg",
+     "release_date": "2026-05-29"
     }
    ]
   },
@@ -6768,13 +6935,15 @@
      "asin": "B0CLN1Y3YS",
      "sequence": "",
      "title": "近畿地方のある場所について",
-     "cover": "https://m.media-amazon.com/images/I/51Xa8ny0GdL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Xa8ny0GdL._SL500_.jpg",
+     "release_date": "2024-03-01"
     },
     {
      "asin": "B0FX2ZWJHC",
      "sequence": "文庫版",
      "title": "文庫版 近畿地方のある場所について",
-     "cover": "https://m.media-amazon.com/images/I/51Wel5VYKsL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Wel5VYKsL._SL500_.jpg",
+     "release_date": "2026-04-17"
     }
    ]
   },
@@ -6786,19 +6955,22 @@
      "asin": "B07L3PTYY6",
      "sequence": "1",
      "title": "屍人荘の殺人",
-     "cover": "https://m.media-amazon.com/images/I/51xFARtsu+L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51xFARtsu+L._SL500_.jpg",
+     "release_date": "2018-12-14"
     },
     {
      "asin": "B09H2CLL8X",
      "sequence": "2",
      "title": "魔眼の匣の殺人",
-     "cover": "https://m.media-amazon.com/images/I/51spPtByEvL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51spPtByEvL._SL500_.jpg",
+     "release_date": "2021-09-30"
     },
     {
      "asin": "B0CSDCVJ75",
      "sequence": "3",
      "title": "兇人邸の殺人",
-     "cover": "https://m.media-amazon.com/images/I/51BmKM1jmiL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51BmKM1jmiL._SL500_.jpg",
+     "release_date": "2024-01-31"
     }
    ]
   },
@@ -6810,13 +6982,15 @@
      "asin": "B091KQNLXX",
      "sequence": "1",
      "title": "サーチライトと誘蛾灯",
-     "cover": "https://m.media-amazon.com/images/I/51+3mS9eQvS._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51+3mS9eQvS._SL500_.jpg",
+     "release_date": "2021-04-08"
     },
     {
      "asin": "B0CSDCG9YG",
      "sequence": "2",
      "title": "蝉かえる",
-     "cover": "https://m.media-amazon.com/images/I/51LuwAhrZ5L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51LuwAhrZ5L._SL500_.jpg",
+     "release_date": "2024-01-31"
     }
    ]
   },
@@ -6828,13 +7002,15 @@
      "asin": "B0B58HCHKY",
      "sequence": "1",
      "title": "爆弾",
-     "cover": "https://m.media-amazon.com/images/I/51FZ9v37W2L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51FZ9v37W2L._SL500_.jpg",
+     "release_date": "2022-10-07"
     },
     {
      "asin": "B0DGQ3RZ9K",
      "sequence": "2",
      "title": "法廷占拠　爆弾２",
-     "cover": "https://m.media-amazon.com/images/I/51THHrBUsJL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51THHrBUsJL._SL500_.jpg",
+     "release_date": "2025-01-31"
     }
    ]
   },
@@ -6846,13 +7022,15 @@
      "asin": "B0CSD3P8D2",
      "sequence": "1",
      "title": "となりのナースエイド",
-     "cover": "https://m.media-amazon.com/images/I/51RrpZv05ML._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51RrpZv05ML._SL500_.jpg",
+     "release_date": "2024-06-14"
     },
     {
      "asin": "B0DVLF6CC1",
      "sequence": "2",
      "title": "[第2弾] サーペントの凱旋 となりのナースエイド",
-     "cover": "https://m.media-amazon.com/images/I/410spTF7uhL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/410spTF7uhL._SL500_.jpg",
+     "release_date": "2025-06-13"
     }
    ]
   },
@@ -6864,13 +7042,15 @@
      "asin": "B0F9VWY5SK",
      "sequence": "1",
      "title": "天久翼の読心カルテ　神酒クリニックで乾杯を",
-     "cover": "https://m.media-amazon.com/images/I/51BK0lm+8cL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51BK0lm+8cL._SL500_.jpg",
+     "release_date": "2025-05-30"
     },
     {
      "asin": "B0FP9Y45ZV",
      "sequence": "2",
      "title": "天久翼の読心カルテ II 淡雪の記憶",
-     "cover": "https://m.media-amazon.com/images/I/51Rfj0jp9XL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Rfj0jp9XL._SL500_.jpg",
+     "release_date": "2025-09-12"
     }
    ]
   },
@@ -6882,13 +7062,15 @@
      "asin": "B09WZ8TDXC",
      "sequence": "上",
      "title": "ムゲンのｉ ： 上",
-     "cover": "https://m.media-amazon.com/images/I/51JUNhmh-VL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51JUNhmh-VL._SL500_.jpg",
+     "release_date": "2022-06-10"
     },
     {
      "asin": "B09WZ3KQ3F",
      "sequence": "下",
      "title": "ムゲンのｉ ： 下",
-     "cover": "https://m.media-amazon.com/images/I/51txMnz0tML._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51txMnz0tML._SL500_.jpg",
+     "release_date": "2022-07-08"
     }
    ]
   },
@@ -6900,19 +7082,22 @@
      "asin": "B09WY7MVQG",
      "sequence": "1",
      "title": "[1巻]優しい死神の飼い方 「死神」シリーズ",
-     "cover": "https://m.media-amazon.com/images/I/51-np5sHxaL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51-np5sHxaL._SL500_.jpg",
+     "release_date": "2022-07-08"
     },
     {
      "asin": "B09WXLY3DT",
      "sequence": "2",
      "title": "[2巻]黒猫の小夜曲（セレナーデ） 「死神」シリーズ",
-     "cover": "https://m.media-amazon.com/images/I/512auwxk-VL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/512auwxk-VL._SL500_.jpg",
+     "release_date": "2022-08-12"
     },
     {
      "asin": "B0B1HZP1VW",
      "sequence": "3",
      "title": "[3巻]死神と天使の円舞曲（ワルツ） 「死神」シリーズ",
-     "cover": "https://m.media-amazon.com/images/I/51p3X9KolAL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51p3X9KolAL._SL500_.jpg",
+     "release_date": "2022-05-24"
     }
    ]
   },
@@ -6924,13 +7109,15 @@
      "asin": "B08X9X9FK5",
      "sequence": "1",
      "title": "[第1弾] 祈りのカルテ",
-     "cover": "https://m.media-amazon.com/images/I/414F-CcKo2L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/414F-CcKo2L._SL500_.jpg",
+     "release_date": "2021-07-23"
     },
     {
      "asin": "B0C9J3XC8G",
      "sequence": "2",
      "title": "[第2弾] 祈りのカルテ 再会のセラピー",
-     "cover": "https://m.media-amazon.com/images/I/51A8TrsK05L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51A8TrsK05L._SL500_.jpg",
+     "release_date": "2023-09-22"
     }
    ]
   },
@@ -6942,25 +7129,29 @@
      "asin": "B0BCV3CY82",
      "sequence": "1",
      "title": "[1巻] 憧れの作家は人間じゃありませんでした",
-     "cover": "https://m.media-amazon.com/images/I/51t1HcWsFqL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51t1HcWsFqL._SL500_.jpg",
+     "release_date": "2022-12-23"
     },
     {
      "asin": "B0BCTGR7RG",
      "sequence": "2",
      "title": "[2巻] 憧れの作家は人間じゃありませんでした2",
-     "cover": "https://m.media-amazon.com/images/I/51DY2hbJCdL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51DY2hbJCdL._SL500_.jpg",
+     "release_date": "2023-02-03"
     },
     {
      "asin": "B0BCVW5LVB",
      "sequence": "3",
      "title": "[3巻] 憧れの作家は人間じゃありませんでした3",
-     "cover": "https://m.media-amazon.com/images/I/51Z1kWFdnvL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51Z1kWFdnvL._SL500_.jpg",
+     "release_date": "2023-03-03"
     },
     {
      "asin": "B0CG56681B",
      "sequence": "4",
      "title": "[4巻] 憧れの作家は人間じゃありませんでした4",
-     "cover": "https://m.media-amazon.com/images/I/51sBK3OC4bL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51sBK3OC4bL._SL500_.jpg",
+     "release_date": "2023-11-24"
     }
    ]
   },
@@ -6972,25 +7163,29 @@
      "asin": "B0CH18NJ4X",
      "sequence": "1",
      "title": "[1巻] アンデッドガール・マーダーファルス　１",
-     "cover": "https://m.media-amazon.com/images/I/61R4-NkIQBL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/61R4-NkIQBL._SL500_.jpg",
+     "release_date": "2023-11-24"
     },
     {
      "asin": "B0CH18FTTS",
      "sequence": "2",
      "title": "[2巻] アンデッドガール・マーダーファルス　２",
-     "cover": "https://m.media-amazon.com/images/I/51KDAPrwjBL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51KDAPrwjBL._SL500_.jpg",
+     "release_date": "2024-02-09"
     },
     {
      "asin": "B0CH17X31M",
      "sequence": "3",
      "title": "[3巻] アンデッドガール・マーダーファルス　３",
-     "cover": "https://m.media-amazon.com/images/I/61WB3DXC6uL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/61WB3DXC6uL._SL500_.jpg",
+     "release_date": "2024-03-22"
     },
     {
      "asin": "B0CH17RWLF",
      "sequence": "4",
      "title": "[4巻] アンデッドガール・マーダーファルス　４",
-     "cover": "https://m.media-amazon.com/images/I/61rPmb1yBcL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/61rPmb1yBcL._SL500_.jpg",
+     "release_date": "2024-05-17"
     }
    ]
   },
@@ -7002,13 +7197,15 @@
      "asin": "B0GKN6P7Y6",
      "sequence": "1",
      "title": "殺し屋の営業術",
-     "cover": "https://m.media-amazon.com/images/I/51po3CbvGkL._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51po3CbvGkL._SL500_.jpg",
+     "release_date": "2026-04-03"
     },
     {
      "asin": "B0HJCLMRRJ",
      "sequence": "2",
      "title": "殺し屋の出世術",
-     "cover": "https://m.media-amazon.com/images/I/51kusxRW+2L._SL500_.jpg"
+     "cover": "https://m.media-amazon.com/images/I/51kusxRW+2L._SL500_.jpg",
+     "release_date": "2027-01-22"
     }
    ]
   }
@@ -7054,7 +7251,7 @@
   "2026-12-20": 163,
   "2026-12-21": 76,
   "2026-12-22": 86,
-  "2026-12-23": 40
+  "2026-12-23": 74
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -7077,6 +7274,202 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 2498
+  "2026-12": 2533
+ },
+ "series_item_seen": {
+  "B01M06GWC4": "0000-00-00",
+  "B07L3Q5JF4": "0000-00-00",
+  "B07L3PZZWL": "0000-00-00",
+  "B09H25ZCJ8": "0000-00-00",
+  "B0CK4BZSH4": "0000-00-00",
+  "B0GSQPNXXD": "0000-00-00",
+  "B0GSQLZL28": "0000-00-00",
+  "B0FT3187WW": "0000-00-00",
+  "B0FT32HN73": "0000-00-00",
+  "B0FT31WJ1G": "0000-00-00",
+  "B0FT2YZQ5S": "0000-00-00",
+  "B0FT2Y6V3S": "0000-00-00",
+  "B0FT2Z4VKM": "0000-00-00",
+  "B0FT31BQ4F": "0000-00-00",
+  "B0FT2YV38B": "0000-00-00",
+  "B0FT31CWCJ": "0000-00-00",
+  "B0GS937ZH5": "0000-00-00",
+  "B0G5829DPD": "0000-00-00",
+  "B0G583HTX7": "0000-00-00",
+  "B0G57ZLMK9": "0000-00-00",
+  "B0BCHX2SS5": "0000-00-00",
+  "B0BCHX1C2K": "0000-00-00",
+  "B0BCHY9C54": "0000-00-00",
+  "B0CTMMWMMK": "0000-00-00",
+  "B0H4LGC7XW": "0000-00-00",
+  "B0H4LMBY93": "0000-00-00",
+  "B0B8C34MZ2": "0000-00-00",
+  "B0H82Q7NCJ": "0000-00-00",
+  "B0DL5QBVRZ": "0000-00-00",
+  "B0DL5NJJQ3": "0000-00-00",
+  "B0GS8Y3T9P": "0000-00-00",
+  "B0GS934T46": "0000-00-00",
+  "B0GS95HDMF": "0000-00-00",
+  "B0GS8Y6BX8": "0000-00-00",
+  "B0GS8TDKJ6": "0000-00-00",
+  "B0BJDNCX91": "0000-00-00",
+  "B0BJDQ4D69": "0000-00-00",
+  "B0BXPZBQ53": "0000-00-00",
+  "B0BXR5G8WS": "0000-00-00",
+  "B0BXQTW6JZ": "0000-00-00",
+  "B0BXR5N3DP": "0000-00-00",
+  "B0BXR3VDYX": "0000-00-00",
+  "B0BXQ1PT1Z": "0000-00-00",
+  "B0BXQNGDS6": "0000-00-00",
+  "B0CJBCJXNN": "0000-00-00",
+  "B0CJBK3Z9P": "0000-00-00",
+  "B0CYBCT2XP": "0000-00-00",
+  "B0DMZDX39W": "0000-00-00",
+  "B0F3HTT7H5": "0000-00-00",
+  "B0G88KCHB1": "0000-00-00",
+  "B08KDHYQ45": "0000-00-00",
+  "B08KDMTVJJ": "0000-00-00",
+  "B08KDLS3QJ": "0000-00-00",
+  "B09284ZPSL": "0000-00-00",
+  "B0B1HVBTTM": "0000-00-00",
+  "B0DGPL7F4N": "0000-00-00",
+  "B0DGQ85S2M": "0000-00-00",
+  "B0DGPQ8CW4": "0000-00-00",
+  "B0DGPX6XFT": "0000-00-00",
+  "B0CP7Y1MS9": "0000-00-00",
+  "B0CP7VQX8C": "0000-00-00",
+  "B0GXHX88JP": "0000-00-00",
+  "B0H2KSY4CM": "0000-00-00",
+  "B0H2L1PRB2": "0000-00-00",
+  "B0H2L3RC9P": "0000-00-00",
+  "B0H2L6L351": "0000-00-00",
+  "B0H2KYYYKQ": "0000-00-00",
+  "B0H2L6GGPR": "0000-00-00",
+  "B0H2KYKKXK": "0000-00-00",
+  "B0H2KYKKX9": "0000-00-00",
+  "B0H2KSV6CR": "0000-00-00",
+  "B0H2L622BN": "0000-00-00",
+  "B0H2KYN52C": "0000-00-00",
+  "B0H2L233LH": "0000-00-00",
+  "B0H2LBG8Z5": "0000-00-00",
+  "B0H2L7H8BQ": "0000-00-00",
+  "B0H2KY56R9": "0000-00-00",
+  "B0H2KZ5252": "0000-00-00",
+  "B0H2L32KQX": "0000-00-00",
+  "B0H2L35CMF": "0000-00-00",
+  "B0G57T8QBZ": "0000-00-00",
+  "B0G5834Q3H": "0000-00-00",
+  "B0G57VR5Q5": "0000-00-00",
+  "B0G57Z8VKB": "0000-00-00",
+  "B0G5827SDK": "0000-00-00",
+  "B0G57W3N38": "0000-00-00",
+  "B0G581SVRV": "0000-00-00",
+  "B0G57YYTHS": "0000-00-00",
+  "B0G5854KM3": "0000-00-00",
+  "B0G57Y72VB": "0000-00-00",
+  "B0G57YG27T": "0000-00-00",
+  "B0G582RTNG": "0000-00-00",
+  "B0G57XVP6M": "0000-00-00",
+  "B0G5819T9D": "0000-00-00",
+  "B0G57YKQ3M": "0000-00-00",
+  "B0G582PV2G": "0000-00-00",
+  "B0FL25Y7BL": "0000-00-00",
+  "B0H25KH31G": "0000-00-00",
+  "B09DSH73GS": "0000-00-00",
+  "B0CTKJDY68": "0000-00-00",
+  "B0BJK8TBYZ": "0000-00-00",
+  "B0GR98VDZ8": "0000-00-00",
+  "B07QV2QSHH": "0000-00-00",
+  "B07T5XWJ9Z": "0000-00-00",
+  "B07VBX71Z2": "0000-00-00",
+  "B07Y2MPTJX": "0000-00-00",
+  "B07Z7HSCVM": "0000-00-00",
+  "B0819GDH13": "0000-00-00",
+  "B083NCYLFR": "0000-00-00",
+  "B0849WQS2V": "0000-00-00",
+  "B084SRS3ZW": "0000-00-00",
+  "B0855H7YWV": "0000-00-00",
+  "B0855P2LBQ": "0000-00-00",
+  "B0855DFDPK": "0000-00-00",
+  "B0855F63Q4": "0000-00-00",
+  "B0855D9TYL": "0000-00-00",
+  "B0855F6VHL": "0000-00-00",
+  "B0DHXHB29H": "0000-00-00",
+  "B0DGPF47XC": "0000-00-00",
+  "B0DGQ3QKR8": "0000-00-00",
+  "B0DGPF26KS": "0000-00-00",
+  "B0DHXGZDXM": "0000-00-00",
+  "B0DP4LZZGP": "0000-00-00",
+  "B0DP4D2CVG": "0000-00-00",
+  "B0DP4DG4DP": "0000-00-00",
+  "B0DP4BRLL6": "0000-00-00",
+  "B0DP4CSQNQ": "0000-00-00",
+  "B0DP48QXQK": "0000-00-00",
+  "B0DR2X6HM5": "0000-00-00",
+  "B0BWPQP9V4": "0000-00-00",
+  "B0BWPFNQ5F": "0000-00-00",
+  "B0BWPR7WNS": "0000-00-00",
+  "B0BWPKMK25": "0000-00-00",
+  "B0BWPDTWSL": "0000-00-00",
+  "B0C2VBVXVP": "0000-00-00",
+  "B0F7XV3DZC": "0000-00-00",
+  "B0F7XTMRX9": "0000-00-00",
+  "B0F7XSVW9C": "0000-00-00",
+  "B0GGHMGGQF": "0000-00-00",
+  "B0GGHF1SXM": "0000-00-00",
+  "B093WP2BZB": "0000-00-00",
+  "B093WPPTKL": "0000-00-00",
+  "B093WN7QCQ": "0000-00-00",
+  "B093WP7SXH": "0000-00-00",
+  "B093WPLS1V": "0000-00-00",
+  "B093WQ5N55": "0000-00-00",
+  "B093WNWRNS": "0000-00-00",
+  "B093WNNBGK": "0000-00-00",
+  "B093WQ2YJ4": "0000-00-00",
+  "B093WPC426": "0000-00-00",
+  "B093WR96Y4": "0000-00-00",
+  "B09FP3SBZS": "0000-00-00",
+  "B0BBLZ974X": "0000-00-00",
+  "B0CL7H63TD": "0000-00-00",
+  "B0CR3SY6B2": "0000-00-00",
+  "B0CZ6D6RRM": "0000-00-00",
+  "B0DK6DH73S": "0000-00-00",
+  "B0F538D8TZ": "0000-00-00",
+  "B0F7XQYX43": "0000-00-00",
+  "B0G4W9K832": "0000-00-00",
+  "B0G47VZCY3": "0000-00-00",
+  "B0HPKNYSSD": "0000-00-00",
+  "B0DR2VZHLL": "0000-00-00",
+  "B0GQFRBY82": "0000-00-00",
+  "B0CLN1Y3YS": "0000-00-00",
+  "B0FX2ZWJHC": "0000-00-00",
+  "B07L3PTYY6": "0000-00-00",
+  "B09H2CLL8X": "0000-00-00",
+  "B0CSDCVJ75": "0000-00-00",
+  "B091KQNLXX": "0000-00-00",
+  "B0CSDCG9YG": "0000-00-00",
+  "B0B58HCHKY": "0000-00-00",
+  "B0DGQ3RZ9K": "0000-00-00",
+  "B0CSD3P8D2": "0000-00-00",
+  "B0DVLF6CC1": "0000-00-00",
+  "B0F9VWY5SK": "0000-00-00",
+  "B0FP9Y45ZV": "0000-00-00",
+  "B09WZ8TDXC": "0000-00-00",
+  "B09WZ3KQ3F": "0000-00-00",
+  "B09WY7MVQG": "0000-00-00",
+  "B09WXLY3DT": "0000-00-00",
+  "B0B1HZP1VW": "0000-00-00",
+  "B08X9X9FK5": "0000-00-00",
+  "B0C9J3XC8G": "0000-00-00",
+  "B0BCV3CY82": "0000-00-00",
+  "B0BCTGR7RG": "0000-00-00",
+  "B0BCVW5LVB": "0000-00-00",
+  "B0CG56681B": "0000-00-00",
+  "B0CH18NJ4X": "0000-00-00",
+  "B0CH18FTTS": "0000-00-00",
+  "B0CH17X31M": "0000-00-00",
+  "B0CH17RWLF": "0000-00-00",
+  "B0GKN6P7Y6": "0000-00-00",
+  "B0HJCLMRRJ": "0000-00-00"
  }
 }
