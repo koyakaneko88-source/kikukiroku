@@ -1469,7 +1469,7 @@ function newsHtml() {
     ${n.map(({ id, sr, v, rel, upcoming }) => `<button class="nrow" data-series="${esc(id)}">
       ${v.cover ? `<img src="${esc(v.cover)}" alt="" loading="lazy">` : `<span class="ph"></span>`}
       <span class="t"><b>${esc(cleanTitle(v.title || ""))}</b>
-      <small>${esc(sr.title)}${v.sequence ? `　${esc(v.sequence)}巻` : ""}${rel ? `　<em>${esc(jp(rel, true))}${upcoming ? "発売予定" : "発売"}</em>` : ""}</small></span></button>`).join("")}</div>`;
+      <small>${esc(sr.title)}${v.sequence ? `　${esc(v.sequence)}巻` : ""}</small>${rel ? `<small><em>${esc(jp(rel))}${upcoming ? " 発売予定" : " 発売"}</em></small>` : ""}</span></button>`).join("")}</div>`;
 }
 
 // ---- 聴いた日カレンダー ----
