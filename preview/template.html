@@ -709,6 +709,59 @@
   .stale { margin: 10px 16px 0; padding: 12px 14px; border-radius: 12px; background: #fde4dc; color: #7a2a14; border: 2px solid #d9785a; font-size: calc(15px * var(--fs)); line-height: 1.6; }
   .stale b { font-size: calc(17px * var(--fs)); }
   .memory h3 { margin: 0 0 4px; }
+
+  /* ---- 1 タブを画面の下に ---- */
+  body { padding-bottom: calc(env(safe-area-inset-bottom) + 92px); }
+  .tabs { position: fixed; top: auto; bottom: 0; left: 0; right: 0; z-index: 15; gap: 2px; padding: 6px 6px calc(env(safe-area-inset-bottom) + 6px);
+    border-top: 1px solid var(--line); border-bottom: 0; background: color-mix(in srgb, var(--paper) 94%, transparent);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 -4px 14px rgba(60,40,20,.08); }
+  .tabs button { display: flex; flex-direction: column; align-items: center; gap: 2px; border: 0; border-radius: 14px; background: none;
+    padding: 6px 0 5px; font-size: min(13px, 3.4vw); font-weight: 700; color: var(--sub); }
+  .tabs button svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .tabs button[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); border: 0; }
+  :root[data-night] .tabs button { background: none; color: var(--sub); }
+  :root[data-night] .tabs button[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+  :root[data-night] .tabs { background: color-mix(in srgb, var(--paper) 94%, transparent); }
+  /* ---- 2 いま聴いている本 ---- */
+  .now { display: flex; gap: 16px; align-items: center; background: linear-gradient(135deg, var(--card), var(--accent-soft)); border: 1px solid var(--line);
+    border-radius: 20px; padding: 16px; margin: 6px 0 14px; box-shadow: 0 6px 18px rgba(120,60,20,.12); }
+  .now .ncov { flex: none; width: 112px; height: 112px; border-radius: 10px; object-fit: cover; box-shadow: 0 6px 16px rgba(0,0,0,.25); background: var(--line); }
+  .now .nt { min-width: 0; flex: 1; }
+  .now .nk { font-size: calc(13px * var(--fs)); color: var(--accent); font-weight: 700; }
+  .now .nti { font-size: calc(18px * var(--fs)); font-weight: 700; line-height: 1.35; margin: 2px 0;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .now .nau { font-size: calc(13px * var(--fs)); color: var(--sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .now .bar { height: 12px; margin-top: 8px; }
+  .now .nleft { font-size: calc(14px * var(--fs)); color: var(--sub); margin-top: 4px; }
+  .now .nbtns { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  .now .nbtns a, .now .nbtns button { font: inherit; font-weight: 700; font-size: calc(15px * var(--fs)); border-radius: 999px; padding: 9px 16px; text-decoration: none; }
+  .now .nbtns a { background: #e8731a; color: #fff; }
+  .now .nbtns button { background: var(--card); color: var(--ink); border: 2px solid var(--line); }
+  /* ---- 8 押したときの手ごたえ ---- */
+  .card, .nrow, .tabs button, .save, .wrapbtn, .audbtn, .chips button, .yearchips button, .gbtn, .link, .srow, .badge, .pk, .now .nbtns a, .now .nbtns button, .sharebtn, .more, .close {
+    transition: transform .12s ease, background-color .2s ease; }
+  .card:active, .nrow:active, .srow:active, .pk:active { transform: scale(.975); }
+  .tabs button:active, .save:active, .wrapbtn:active, .audbtn:active, .chips button:active, .yearchips button:active, .gbtn:active, .link:active,
+  .now .nbtns a:active, .now .nbtns button:active, .sharebtn:active, .close:active { transform: scale(.94); }
+  /* ---- 9 詳細画面が下から出る ---- */
+  .sheet { display: block; visibility: hidden; transform: translateY(100%); transition: transform .32s cubic-bezier(.2,.8,.2,1), visibility 0s linear .32s;
+    border-radius: 18px 18px 0 0; top: env(safe-area-inset-top); box-shadow: 0 -10px 30px rgba(0,0,0,.25); }
+  .sheet.open { visibility: visible; transform: translateY(var(--drag, 0px)); transition: transform .32s cubic-bezier(.2,.8,.2,1), visibility 0s; }
+  .sheet.dragging { transition: none; }
+  .sheet-top { padding-top: 14px; border-radius: 18px 18px 0 0; touch-action: none; }
+  .sheet-top::before { content: ""; display: block; width: 44px; height: 5px; border-radius: 3px; background: var(--line); margin: -4px auto 10px; }
+  /* ---- 10 表紙がふわっと表示（読み込み中は淡く光る枠） ---- */
+  @keyframes shimmer { from { background-position: -160px 0; } to { background-position: 160px 0; } }
+  img.cover, .nrow img, .big-cover, .srow img, .pk img, .now .ncov {
+    opacity: 0; transition: opacity .45s ease, transform .45s ease; transform: scale(.98);
+    background: linear-gradient(90deg, var(--line) 0, color-mix(in srgb, var(--line) 50%, #fff) 50%, var(--line) 100%) 0 0 / 320px 100%; animation: shimmer 1.2s linear infinite; }
+  img.ld { opacity: 1 !important; transform: none; animation: none; }
+  .pk.on img.ld { opacity: 1; }
+  @media (prefers-reduced-motion: reduce) {
+    .sheet, .sheet.open { transition: none; }
+    img.cover, .nrow img, .big-cover, .srow img, .pk img, .now .ncov { transition: none; animation: none; }
+    .card:active, .nrow:active, .srow:active, .pk:active, .tabs button:active { transform: none; }
+  }
 </style>
 </head>
 <body>
@@ -720,11 +773,11 @@
   <div class="hbtns"><button class="nightbtn" id="nightbtn">☀️ 自動</button><button class="fontbtn" id="fontbtn">文字 大きく</button></div>
 </header>
 <nav class="tabs" role="tablist">
-  <button role="tab" data-tab="week" aria-selected="true">今週</button>
-  <button role="tab" data-tab="all" aria-selected="false">これまで</button>
-  <button role="tab" data-tab="sum" aria-selected="false">まとめ</button>
-  <button role="tab" data-tab="trend" aria-selected="false">傾向</button>
-  <button role="tab" data-tab="shelf" aria-selected="false">本棚</button>
+  <button role="tab" data-tab="week" aria-selected="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>今週</span></button>
+  <button role="tab" data-tab="all" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M5 5.5h3v13H5zM10.5 5.5h3v13h-3zM16 6l2.8-.7 3 12.6-2.8.7z"/></svg><span>これまで</span></button>
+  <button role="tab" data-tab="sum" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span>まとめ</span></button>
+  <button role="tab" data-tab="trend" aria-selected="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 6"/></svg><span>傾向</span></button>
+  <button role="tab" data-tab="shelf" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M3 20h18M3 13h18M5 13V5h3v8M9.5 13V7h3v6M14 13l1.5-7 2.9.6L17 13M5 20v-5h3v5M10 20v-4h3v4"/></svg><span>本棚</span></button>
 </nav>
 <div id="stalebox"></div>
 <main id="main"></main>
@@ -891,6 +944,7 @@ function renderWeek() {
       <button id="next" aria-label="次の週" ${isThis ? "disabled" : ""}>›</button>
     </div>
     ${isThis && wrapYearNow() ? `<div class="wrapbanner"><button class="wrapbtn" data-wrap="${wrapYearNow()}">きくきろく ${wrapYearNow()}（今年のまとめ）を見る</button></div>` : ""}
+    ${isThis ? nowHtml() : ""}
     ${isThis ? newsHtml() : ""}
     ${hasDaily ? weekChart(days) : ""}
     ${cards || `<div class="empty">${weekStart < firstDay ? "この週の本の記録はありません<br><small>（" + esc(jp(DATA.tracking_since, true)) + "から記録しています）</small>" : isThis ? "今週はまだ聴いていません" : "この週は聴いていません"}</div>`}
@@ -2185,6 +2239,40 @@ function staleHtml() {
   return `<div class="stale"><b>記録の更新が ${days}日 止まっています</b><br>Audibleとのつながりが切れたかもしれません。家族に「きくきろくが止まってる」と伝えてください。</div>`;
 }
 
+
+// ---- いま聴いている本（今週タブのいちばん上） ----
+function nowHtml() {
+  const b = BOOKS.filter(x => !x.finished && x.percent > 0).sort((a, c) => (c.last_listened || "").localeCompare(a.last_listened || ""))[0];
+  if (!b) return "";
+  const left = b.length_min ? Math.round(b.length_min * (1 - b.percent / 100)) : 0;
+  return `<div class="now">
+    ${b.cover ? `<img class="ncov" src="${esc(b.cover)}" alt="">` : `<span class="ncov"></span>`}
+    <div class="nt"><div class="nk">いま聴いている本</div>
+      <div class="nti">${esc(b.title)}</div><div class="nau">${esc((b.authors || []).join("、"))}</div>
+      <div class="bar"><span style="width:${Math.round(b.percent)}%"></span></div>
+      <div class="nleft">${Math.round(b.percent)}%${left ? `　あと約${esc(length(left))}` : ""}</div>
+      <div class="nbtns"><a href="${audibleUrl(b.asin)}" target="_blank" rel="noopener">続きを聴く ›</a><button data-asin="${esc(b.asin)}">くわしく</button></div>
+    </div></div>`;
+}
+
+// ---- 表紙がふわっと表示 ----
+document.addEventListener("load", e => { if (e.target.tagName === "IMG") e.target.classList.add("ld"); }, true);
+document.addEventListener("error", e => { if (e.target.tagName === "IMG") { e.target.classList.add("ld"); e.target.style.visibility = "hidden"; } }, true);
+
+// ---- 詳細画面：上の帯を下になでると閉じる ----
+(() => {
+  const sheet = document.getElementById("sheet"), top = sheet.querySelector(".sheet-top");
+  let y0 = null, dy = 0;
+  top.addEventListener("pointerdown", e => { if (e.target.closest("button")) return; y0 = e.clientY; dy = 0; sheet.classList.add("dragging"); top.setPointerCapture(e.pointerId); });
+  top.addEventListener("pointermove", e => { if (y0 === null) return; dy = Math.max(0, e.clientY - y0); sheet.style.setProperty("--drag", dy + "px"); });
+  const end = () => {
+    if (y0 === null) return;
+    y0 = null; sheet.classList.remove("dragging"); sheet.style.setProperty("--drag", "0px");
+    if (dy > 90) document.getElementById("close").click();
+  };
+  top.addEventListener("pointerup", end); top.addEventListener("pointercancel", end);
+})();
+
 // ---- 詳細（本・シリーズ） ----
 function row(label, value) { return value ? `<div><dt>${label}</dt><dd>${value}</dd></div>` : ""; }
 function nameLinks(names) { return (names || []).map(n => `<button class="link" data-search="${esc(n)}">${esc(n)}</button>`).join(""); }
@@ -2198,6 +2286,7 @@ function showSheet(html, state, push) {
 }
 function closeSheet() {
   document.getElementById("sheet").classList.remove("open");
+  document.getElementById("sheet").style.setProperty("--drag", "0px");
   document.body.style.overflow = "";
 }
 
