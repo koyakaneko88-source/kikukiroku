@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -54,3 +55,16 @@ jobs:
       - id: deploy2
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+      # 失敗したら、リポジトリにお知らせ（Issue）を作る → 持ち主にメールが届く。同じ件は重ねない
+      - name: 失敗のお知らせ
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="きくきろくの更新に失敗しました"
+          n=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$title in:title" --json number --jq length)
+          if [ "$n" = "0" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "自動更新が失敗しました（$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')）。
+          実行の記録: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID
+          Audibleのログインが切れた場合は、README の「最初の設定」の 1〜2 をやり直してください。直ったら、この Issue は閉じてください。"
+          fi
