@@ -43,7 +43,9 @@
    "spine": {
     "bg": "#474f7e",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#ce4360",
+    "accent": "#0f3b8a"
    }
   },
   "B07L3PZZWL": {
@@ -85,7 +87,9 @@
    "spine": {
     "bg": "#20407d",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#b38f65",
+    "accent": "#c4a888"
    }
   },
   "B07L3Q5JF4": {
@@ -127,7 +131,9 @@
    "spine": {
     "bg": "#18457d",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#5da3a4",
+    "accent": "#d8ce73"
    }
   },
   "B01M06GWC4": {
@@ -169,7 +175,9 @@
    "spine": {
     "bg": "#d4c067",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#a58f51",
+    "accent": "#c8c683"
    }
   },
   "B0DCFWJ2BH": {
@@ -205,7 +213,9 @@
    "spine": {
     "bg": "#44333a",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#878b91",
+    "accent": "#e3e269"
    }
   },
   "B0GSQLZL28": {
@@ -247,7 +257,9 @@
    "spine": {
     "bg": "#45abbd",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#4bafcd",
+    "accent": "#73c1d8"
    }
   },
   "B0GSQPNXXD": {
@@ -289,7 +301,9 @@
    "spine": {
     "bg": "#3182b4",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#bf8b5a",
+    "accent": "#e5d667"
    }
   },
   "B0FT32HN73": {
@@ -331,7 +345,9 @@
    "spine": {
     "bg": "#35b3c2",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#9ea078",
+    "accent": "#d5de6e"
    }
   },
   "B0CJC4L9YB": {
@@ -379,7 +395,9 @@
    "spine": {
     "bg": "#1981a0",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#71a884",
+    "accent": "#bcd478"
    }
   },
   "B0CTKKVN8X": {
@@ -417,7 +435,9 @@
    "spine": {
     "bg": "#272e24",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#70725e",
+    "accent": "#cbc87b"
    }
   },
   "B0G57ZLMK9": {
@@ -459,7 +479,9 @@
    "spine": {
     "bg": "#2d1176",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#958384",
+    "accent": "#d0cd7b"
    }
   },
   "B0FT3187WW": {
@@ -501,7 +523,9 @@
    "spine": {
     "bg": "#e4cb43",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#9bab6e",
+    "accent": "#c2a36c"
    }
   },
   "B0BCHX2SS5": {
@@ -540,7 +564,9 @@
    "spine": {
     "bg": "#3f3a36",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#b49d63",
+    "accent": "#b49d63"
    }
   },
   "B0G583HTX7": {
@@ -582,7 +608,9 @@
    "spine": {
     "bg": "#e4cd3f",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#cac34f",
+    "accent": "#d5d076"
    }
   },
   "B0GS8TFNMD": {
@@ -618,7 +646,9 @@
    "spine": {
     "bg": "#6d675c",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#9e8b7a",
+    "accent": "#d8cc73"
    }
   },
   "B0H25QSH8T": {
@@ -652,7 +682,9 @@
    "spine": {
     "bg": "#2e749e",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#46a7d2",
+    "accent": "#5db2d8"
    }
   },
   "B0B8C34MZ2": {
@@ -695,7 +727,9 @@
    "spine": {
     "bg": "#244669",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#a9a84c",
+    "accent": "#a9a84c"
    }
   },
   "B0DL5NJJQ3": {
@@ -737,7 +771,9 @@
    "spine": {
     "bg": "#442225",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#9a8c7f",
+    "accent": "#d7cd75"
    }
   },
   "B0GWGVDD7Y": {
@@ -774,7 +810,9 @@
    "spine": {
     "bg": "#4c3420",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#9f9e7a",
+    "accent": "#ddd76f"
    }
   },
   "B0GZ36ZYN2": {
@@ -808,7 +846,9 @@
    "spine": {
     "bg": "#443a0e",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#907b62",
+    "accent": "#857114"
    }
   },
   "B0GS8Y3T9P": {
@@ -847,7 +887,9 @@
    "spine": {
     "bg": "#891540",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#a37577",
+    "accent": "#d35a84"
    }
   },
   "B0G88KCHB1": {
@@ -889,7 +931,9 @@
    "spine": {
     "bg": "#303358",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#af9f6a",
+    "accent": "#1f6b91"
    }
   },
   "B09RFM82NF": {
@@ -923,7 +967,9 @@
    "spine": {
     "bg": "#2a3025",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#1f1f1f",
+    "accent": "#3d5c3d"
    }
   },
   "B0DL5QBVRZ": {
@@ -965,7 +1011,9 @@
    "spine": {
     "bg": "#3c4537",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#a6a572",
+    "accent": "#d9d373"
    }
   },
   "B0CK4BZSH4": {
@@ -1008,7 +1056,9 @@
    "spine": {
     "bg": "#e1b85b",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#bd7830",
+    "accent": "#f2db5a"
    }
   },
   "B08KDHYQ45": {
@@ -1051,7 +1101,9 @@
    "spine": {
     "bg": "#c9a674",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#8a7558",
+    "accent": "#dfdd6c"
    }
   },
   "B0C8X7MH9T": {
@@ -1085,7 +1137,9 @@
    "spine": {
     "bg": "#121840",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#2f487a",
+    "accent": "#2f487a"
    }
   },
   "B0FTTL7HF3": {
@@ -1119,7 +1173,9 @@
    "spine": {
     "bg": "#3b5b60",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#845e73",
+    "accent": "#d1cd7b"
    }
   },
   "B0DGPL7F4N": {
@@ -1158,7 +1214,9 @@
    "spine": {
     "bg": "#29331f",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#343409",
+    "accent": "#8e8e0b"
    }
   },
   "B0GXHX88JP": {
@@ -1181,14 +1239,14 @@
    ],
    "series": [
     {
-     "asin": "B0CP9YF7R1",
-     "title": "ぎんなみ商店街の事件簿",
-     "sequence": "白雪姫と五枚の絵"
-    },
-    {
      "asin": "B0H2KZ19PX",
      "title": "From GOAT Vol.3",
      "sequence": ""
+    },
+    {
+     "asin": "B0CP9YF7R1",
+     "title": "ぎんなみ商店街の事件簿",
+     "sequence": "白雪姫と五枚の絵"
     }
    ],
    "genres": [
@@ -1207,7 +1265,9 @@
    "spine": {
     "bg": "#405d44",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#74aa6e",
+    "accent": "#d4e26a"
    }
   },
   "B0G5834Q3H": {
@@ -1246,7 +1306,9 @@
    "spine": {
     "bg": "#312124",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#826156",
+    "accent": "#ded06e"
    }
   },
   "B0FW5RTKK8": {
@@ -1280,7 +1342,9 @@
    "spine": {
     "bg": "#acba83",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#554228",
+    "accent": "#e78923"
    }
   },
   "B0G5827SDK": {
@@ -1319,7 +1383,9 @@
    "spine": {
     "bg": "#1d9dcc",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#40b0d9",
+    "accent": "#5fbddf"
    }
   },
   "B09Z2K1CB7": {
@@ -1352,7 +1418,9 @@
    "spine": {
     "bg": "#81ab9f",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#5fbaaa",
+    "accent": "#d1d774"
    }
   },
   "B0G57Z8VKB": {
@@ -1394,7 +1462,9 @@
    "spine": {
     "bg": "#e3cc39",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#bda821",
+    "accent": "#ecd013"
    }
   },
   "B0GY71ZRFN": {
@@ -1431,7 +1501,9 @@
    "spine": {
     "bg": "#285ed4",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#9c3a59",
+    "accent": "#e42812"
    }
   },
   "B0FL25Y7BL": {
@@ -1473,7 +1545,9 @@
    "spine": {
     "bg": "#c4a878",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#b99760",
+    "accent": "#e3d669"
    }
   },
   "B0G57T8QBZ": {
@@ -1515,7 +1589,9 @@
    "spine": {
     "bg": "#312131",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#6f574b",
+    "accent": "#d6ca75"
    }
   },
   "B0G5829DPD": {
@@ -1557,7 +1633,9 @@
    "spine": {
     "bg": "#ce2c39",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#c38d56",
+    "accent": "#cda173"
    }
   },
   "B0G6LQ5DBX": {
@@ -1594,7 +1672,9 @@
    "spine": {
     "bg": "#9999a3",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#a29377",
+    "accent": "#d6d175"
    }
   },
   "B0GR98VDZ8": {
@@ -1636,7 +1716,9 @@
    "spine": {
     "bg": "#ab9f92",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#745f4f",
+    "accent": "#745f4f"
    }
   },
   "B07QV2QSHH": {
@@ -1676,7 +1758,9 @@
    "spine": {
     "bg": "#361b20",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#3cdbdd",
+    "accent": "#5af0f2"
    }
   },
   "B09HBXV4ZP": {
@@ -1709,7 +1793,9 @@
    "spine": {
     "bg": "#17414f",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#54716c",
+    "accent": "#bbbf3e"
    }
   },
   "B083NCYLFR": {
@@ -1751,7 +1837,9 @@
    "spine": {
     "bg": "#a6a58b",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#635a48",
+    "accent": "#d6d14d"
    }
   },
   "B0DP4LZZGP": {
@@ -1790,7 +1878,9 @@
    "spine": {
     "bg": "#d14d1e",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#6e2c17",
+    "accent": "#7f331a"
    }
   },
   "B0BWPQP9V4": {
@@ -1832,7 +1922,9 @@
    "spine": {
     "bg": "#203124",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#9cac6d",
+    "accent": "#b2be8d"
    }
   },
   "B0F7XSVW9C": {
@@ -1875,7 +1967,9 @@
    "spine": {
     "bg": "#6f3033",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#62716b",
+    "accent": "#68c5db"
    }
   },
   "B0DGPLRJYG": {
@@ -1911,7 +2005,9 @@
    "spine": {
     "bg": "#292929",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#63573d",
+    "accent": "#b0a747"
    }
   },
   "B0GSQJTTPL": {
@@ -1944,7 +2040,9 @@
    "spine": {
     "bg": "#6b7f75",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#5bbd9b",
+    "accent": "#e5ed5e"
    }
   },
   "B0GGHF1SXM": {
@@ -1991,7 +2089,9 @@
    "spine": {
     "bg": "#5d6365",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#242724",
+    "accent": "#d4d078"
    }
   },
   "B0GGHMGGQF": {
@@ -2013,14 +2113,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGHGZ34J",
-     "title": "｢館｣シリーズ",
-     "sequence": ""
-    },
-    {
      "asin": "B0GGZ3KK3Q",
      "title": "時計館の殺人",
      "sequence": "上"
+    },
+    {
+     "asin": "B0GGHGZ34J",
+     "title": "｢館｣シリーズ",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -2038,7 +2138,9 @@
    "spine": {
     "bg": "#434635",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#48a4d0",
+    "accent": "#54aad3"
    }
   },
   "B0GP6L52TZ": {
@@ -2076,7 +2178,9 @@
    "spine": {
     "bg": "#2e2323",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#7b7459",
+    "accent": "#f1eb55"
    }
   },
   "B0FL22T9WS": {
@@ -2109,7 +2213,9 @@
    "spine": {
     "bg": "#5eafcf",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#1e6f7a",
+    "accent": "#1e707b"
    }
   },
   "B0G4W9K832": {
@@ -2151,7 +2257,9 @@
    "spine": {
     "bg": "#9fb18c",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#68b07a",
+    "accent": "#dcd56f"
    }
   },
   "B0BKH5XL55": {
@@ -2188,7 +2296,9 @@
    "spine": {
     "bg": "#918070",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#3f403f",
+    "accent": "#c0bb77"
    }
   },
   "B0DKCJQ2QS": {
@@ -2224,7 +2334,9 @@
    "spine": {
     "bg": "#3a506f",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#707d86",
+    "accent": "#c7ca81"
    }
   },
   "B0GQ51D122": {
@@ -2260,7 +2372,9 @@
    "spine": {
     "bg": "#9d9d9f",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#382a29",
+    "accent": "#584241"
    }
   },
   "B0CJDGBHMB": {
@@ -2294,7 +2408,9 @@
    "spine": {
     "bg": "#38434c",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#747f78",
+    "accent": "#c8c87c"
    }
   },
   "B0G47VZCY3": {
@@ -2337,7 +2453,9 @@
    "spine": {
     "bg": "#465178",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#28213f",
+    "accent": "#c7ca82"
    }
   },
   "B0DP5NXLGM": {
@@ -2373,7 +2491,9 @@
    "spine": {
     "bg": "#3e3114",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#775c34",
+    "accent": "#eadc50"
    }
   },
   "B0DR2VZHLL": {
@@ -2412,7 +2532,9 @@
    "spine": {
     "bg": "#312f3e",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#7f7f87",
+    "accent": "#e0dd6c"
    }
   },
   "B0FXVH6349": {
@@ -2445,7 +2567,9 @@
    "spine": {
     "bg": "#b99276",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#cc4d47",
+    "accent": "#cc4d47"
    }
   },
   "B014JZSMB0": {
@@ -2482,7 +2606,9 @@
    "spine": {
     "bg": "#82a3ba",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#112e63",
+    "accent": "#103a89"
    }
   },
   "B0CLN1Y3YS": {
@@ -2524,7 +2650,9 @@
    "spine": {
     "bg": "#b69e86",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#a38b75",
+    "accent": "#e6cf65"
    }
   },
   "B092J3R8DC": {
@@ -2561,7 +2689,9 @@
    "spine": {
     "bg": "#1f2f49",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#48668d",
+    "accent": "#48668d"
    }
   },
   "B0FL23MPKY": {
@@ -2597,7 +2727,9 @@
    "spine": {
     "bg": "#949fa8",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#6f6d6a",
+    "accent": "#f0f04a"
    }
   },
   "B0CQYTNG15": {
@@ -2630,7 +2762,9 @@
    "spine": {
     "bg": "#19392e",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#ac9268",
+    "accent": "#d5d177"
    }
   },
   "B0CJB4N8QY": {
@@ -2666,7 +2800,9 @@
    "spine": {
     "bg": "#e6df4e",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#999971",
+    "accent": "#f2ea5a"
    }
   },
   "B0CSDCVJ75": {
@@ -2709,7 +2845,9 @@
    "spine": {
     "bg": "#1f3328",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#1d3e73",
+    "accent": "#1f427a"
    }
   },
   "B09H2CLL8X": {
@@ -2751,7 +2889,9 @@
    "spine": {
     "bg": "#3e5284",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#b92b21",
+    "accent": "#bd281d"
    }
   },
   "B0FDKFXMJ5": {
@@ -2787,7 +2927,9 @@
    "spine": {
     "bg": "#9e8a66",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#2d1e11",
+    "accent": "#6f4a2a"
    }
   },
   "B0DVLNLWWN": {
@@ -2823,7 +2965,9 @@
    "spine": {
     "bg": "#64697c",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#828296",
+    "accent": "#434556"
    }
   },
   "B091KQNLXX": {
@@ -2865,7 +3009,9 @@
    "spine": {
     "bg": "#0e2b5f",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#899381",
+    "accent": "#d4da72"
    }
   },
   "B0CSDCG9YG": {
@@ -2908,7 +3054,9 @@
    "spine": {
     "bg": "#21437d",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#887f84",
+    "accent": "#beb68d"
    }
   },
   "B07L3PTYY6": {
@@ -2950,7 +3098,9 @@
    "spine": {
     "bg": "#1c3e7e",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#13192b",
+    "accent": "#2f3e6a"
    }
   },
   "B0CP7VQX8C": {
@@ -2993,7 +3143,9 @@
    "spine": {
     "bg": "#216e8f",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#253e50",
+    "accent": "#2c9cc9"
    }
   },
   "B0CP7Y1MS9": {
@@ -3036,7 +3188,9 @@
    "spine": {
     "bg": "#72555d",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#a58573",
+    "accent": "#e3d168"
    }
   },
   "B0F7XTMRX9": {
@@ -3079,7 +3233,9 @@
    "spine": {
     "bg": "#ab524e",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#ab816e",
+    "accent": "#e4cf68"
    }
   },
   "B0D8VZ3LTG": {
@@ -3115,7 +3271,9 @@
    "spine": {
     "bg": "#432563",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#864b8b",
+    "accent": "#d576a6"
    }
   },
   "B09CTD7BV7": {
@@ -3151,7 +3309,9 @@
    "spine": {
     "bg": "#e45b3f",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#dc983c",
+    "accent": "#efd95c"
    }
   },
   "B0F7XTNDC5": {
@@ -3187,7 +3347,9 @@
    "spine": {
     "bg": "#757530",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#aea443",
+    "accent": "#d2c279"
    }
   },
   "B0F7XV3DZC": {
@@ -3230,7 +3392,9 @@
    "spine": {
     "bg": "#442c23",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#db4f32",
+    "accent": "#f2de5a"
    }
   },
   "B0BWRVH7N6": {
@@ -3266,7 +3430,9 @@
    "spine": {
     "bg": "#a1a09b",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#3ca9dd",
+    "accent": "#5cbbef"
    }
   },
   "B0B58HCHKY": {
@@ -3309,7 +3475,9 @@
    "spine": {
     "bg": "#a1a39a",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#374859",
+    "accent": "#c3c389"
    }
   },
   "B097PGZ69N": {
@@ -3345,7 +3513,9 @@
    "spine": {
     "bg": "#424298",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#48a2d0",
+    "accent": "#71b7da"
    }
   },
   "B09DFYV8Z2": {
@@ -3381,7 +3551,9 @@
    "spine": {
     "bg": "#6d7b89",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#c6c253",
+    "accent": "#d2d079"
    }
   },
   "B0DVLF6CC1": {
@@ -3423,7 +3595,9 @@
    "spine": {
     "bg": "#ded45e",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#9d9a7b",
+    "accent": "#e2dd69"
    }
   },
   "B0CSD3P8D2": {
@@ -3466,7 +3640,9 @@
    "spine": {
     "bg": "#aeae8e",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#9e9e7a",
+    "accent": "#dfdd6d"
    }
   },
   "B0F7XQYX43": {
@@ -3508,7 +3684,9 @@
    "spine": {
     "bg": "#90ac94",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#693a55",
+    "accent": "#e4e268"
    }
   },
   "B0B1TN2T72": {
@@ -3544,7 +3722,9 @@
    "spine": {
     "bg": "#7da7bf",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#3a3e42",
+    "accent": "#c7b55f"
    }
   },
   "B0DK6DH73S": {
@@ -3586,7 +3766,9 @@
    "spine": {
     "bg": "#97ab91",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#849e7b",
+    "accent": "#e0d26b"
    }
   },
   "B0FP9Y45ZV": {
@@ -3628,7 +3810,9 @@
    "spine": {
     "bg": "#243440",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#6f636f",
+    "accent": "#c0d07b"
    }
   },
   "B0CZ6D6RRM": {
@@ -3670,7 +3854,9 @@
    "spine": {
     "bg": "#ba8b82",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#6a4f52",
+    "accent": "#ddc96e"
    }
   },
   "B0CR3SY6B2": {
@@ -3712,7 +3898,9 @@
    "spine": {
     "bg": "#9cab91",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#675553",
+    "accent": "#dac671"
    }
   },
   "B0CL7H63TD": {
@@ -3754,7 +3942,9 @@
    "spine": {
     "bg": "#ae9c8e",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#604a4e",
+    "accent": "#c8c384"
    }
   },
   "B0BBLZ974X": {
@@ -3796,7 +3986,9 @@
    "spine": {
     "bg": "#665855",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#899385",
+    "accent": "#e4dd67"
    }
   },
   "B09WZ3KQ3F": {
@@ -3838,7 +4030,9 @@
    "spine": {
     "bg": "#412610",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#62b6b1",
+    "accent": "#862613"
    }
   },
   "B0F3HTT7H5": {
@@ -3881,7 +4075,9 @@
    "spine": {
     "bg": "#613a63",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#9f8b79",
+    "accent": "#dbd870"
    }
   },
   "B09WZ8TDXC": {
@@ -3923,7 +4119,9 @@
    "spine": {
     "bg": "#3d2414",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#947579",
+    "accent": "#ebbd61"
    }
   },
   "B0B1HZP1VW": {
@@ -3965,7 +4163,9 @@
    "spine": {
     "bg": "#e3c03d",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#c19f22",
+    "accent": "#c18926"
    }
   },
   "B08X9X9FK5": {
@@ -4005,7 +4205,9 @@
    "spine": {
     "bg": "#69a2d3",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#5193c8",
+    "accent": "#5ab8f2"
    }
   },
   "B09CT83MZK": {
@@ -4041,7 +4243,9 @@
    "spine": {
     "bg": "#6fafcd",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#5ea5ba",
+    "accent": "#82b9ca"
    }
   },
   "B09WY7MVQG": {
@@ -4083,7 +4287,9 @@
    "spine": {
     "bg": "#e15b95",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#dc3d86",
+    "accent": "#e7d465"
    }
   },
   "B09FP3SBZS": {
@@ -4125,7 +4331,9 @@
    "spine": {
     "bg": "#ada28f",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#9b8e7d",
+    "accent": "#d6d774"
    }
   },
   "B093WR96Y4": {
@@ -4167,7 +4375,9 @@
    "spine": {
     "bg": "#a3a894",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#9e877a",
+    "accent": "#c9c982"
    }
   },
   "B0F9VWY5SK": {
@@ -4209,7 +4419,9 @@
    "spine": {
     "bg": "#31393e",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#b18068",
+    "accent": "#dcd570"
    }
   },
   "B093WPC426": {
@@ -4251,7 +4463,9 @@
    "spine": {
     "bg": "#a8a894",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#949683",
+    "accent": "#d1dc70"
    }
   },
   "B093WQ2YJ4": {
@@ -4293,7 +4507,9 @@
    "spine": {
     "bg": "#665958",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#799f90",
+    "accent": "#ddc86e"
    }
   },
   "B093WNNBGK": {
@@ -4335,7 +4551,9 @@
    "spine": {
     "bg": "#b18b99",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#a5748a",
+    "accent": "#c7c584"
    }
   },
   "B093WNWRNS": {
@@ -4377,7 +4595,9 @@
    "spine": {
     "bg": "#acae8e",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#75434f",
+    "accent": "#dbdb70"
    }
   },
   "B093WQ5N55": {
@@ -4419,7 +4639,9 @@
    "spine": {
     "bg": "#ada68f",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#999980",
+    "accent": "#dccb6f"
    }
   },
   "B093WPLS1V": {
@@ -4461,7 +4683,9 @@
    "spine": {
     "bg": "#b48996",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#a87184",
+    "accent": "#dfd66c"
    }
   },
   "B093WP7SXH": {
@@ -4503,7 +4727,9 @@
    "spine": {
     "bg": "#a6a496",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#6c5157",
+    "accent": "#d3d278"
    }
   },
   "B093WN7QCQ": {
@@ -4545,7 +4771,9 @@
    "spine": {
     "bg": "#665351",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#9c967d",
+    "accent": "#dad772"
    }
   },
   "B093WPPTKL": {
@@ -4588,7 +4816,9 @@
    "spine": {
     "bg": "#b1998b",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#ac6c71",
+    "accent": "#cec47e"
    }
   },
   "B093WP2BZB": {
@@ -4630,7 +4860,9 @@
    "spine": {
     "bg": "#6f5c5b",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#a58873",
+    "accent": "#c7c784"
    }
   },
   "B0F538D8TZ": {
@@ -4672,7 +4904,9 @@
    "spine": {
     "bg": "#ad9091",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#6d9fac",
+    "accent": "#dcca70"
    }
   },
   "B0CG56681B": {
@@ -4714,7 +4948,9 @@
    "spine": {
     "bg": "#9d3d4d",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#a87079",
+    "accent": "#eb6a60"
    }
   },
   "B0BCVW5LVB": {
@@ -4755,7 +4991,9 @@
    "spine": {
     "bg": "#5a2c30",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#998c7f",
+    "accent": "#c7763c"
    },
    "last_listened": "2025-06-14"
   },
@@ -4798,7 +5036,9 @@
    "spine": {
     "bg": "#373251",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#6b6a92",
+    "accent": "#cac281"
    }
   },
   "B0CYBCT2XP": {
@@ -4840,7 +5080,9 @@
    "spine": {
     "bg": "#b17b55",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#566c76",
+    "accent": "#ebd660"
    },
    "last_listened": "2025-05-29"
   },
@@ -4882,7 +5124,9 @@
    "spine": {
     "bg": "#5d515b",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#a88770",
+    "accent": "#429593"
    },
    "last_listened": "2025-05-24"
   },
@@ -4925,7 +5169,9 @@
    "spine": {
     "bg": "#4b2a5a",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#83616d",
+    "accent": "#e2de6a"
    }
   },
   "B0BXQNGDS6": {
@@ -4967,7 +5213,9 @@
    "spine": {
     "bg": "#9b837f",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#4f7189",
+    "accent": "#4f7189"
    }
   },
   "B0BXQ1PT1Z": {
@@ -5009,7 +5257,9 @@
    "spine": {
     "bg": "#233355",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#69483e",
+    "accent": "#69483e"
    }
   },
   "B0BXR3VDYX": {
@@ -5050,7 +5300,9 @@
    "spine": {
     "bg": "#182b50",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#968391",
+    "accent": "#7c225a"
    },
    "last_listened": "2025-05-09"
   },
@@ -5093,7 +5345,9 @@
    "spine": {
     "bg": "#522f44",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#996c63",
+    "accent": "#dcac6f"
    }
   },
   "B0BCV3CY82": {
@@ -5132,7 +5386,9 @@
    "spine": {
     "bg": "#8fa9ad",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#4a4659",
+    "accent": "#bea28d"
    }
   },
   "B0BJDQ4D69": {
@@ -5174,7 +5430,9 @@
    "spine": {
     "bg": "#a0a597",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#231d39",
+    "accent": "#334e66"
    }
   },
   "B0BJDNCX91": {
@@ -5216,7 +5474,9 @@
    "spine": {
     "bg": "#33283f",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#806f7e",
+    "accent": "#4b4f6d"
    }
   },
   "B0BJK8TBYZ": {
@@ -5262,7 +5522,9 @@
    "spine": {
     "bg": "#86cb71",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#9e927b",
+    "accent": "#cfdb71"
    }
   },
   "B0CTKJDY68": {
@@ -5308,7 +5570,9 @@
    "spine": {
     "bg": "#a3a199",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#929086",
+    "accent": "#b39b99"
    }
   },
   "B0CH18NJ4X": {
@@ -5356,7 +5620,9 @@
    "spine": {
     "bg": "#635b39",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#828174",
+    "accent": "#d1d279"
    }
   },
   "B09DSH73GS": {
@@ -5399,7 +5665,9 @@
    "spine": {
     "bg": "#baa982",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#a48e5b",
+    "accent": "#c1af8b"
    }
   },
   "B0HJCLMRRJ": {
@@ -5437,7 +5705,9 @@
    "spine": {
     "bg": "#9da399",
     "fg": "#2a1d12",
-    "foil": "#6e4f17"
+    "foil": "#6e4f17",
+    "band": "#a17457",
+    "accent": "#dcda70"
    }
   },
   "B0HPKNYSSD": {
@@ -5477,7 +5747,9 @@
    "spine": {
     "bg": "#231d35",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#737e70",
+    "accent": "#c4d378"
    }
   },
   "B0HS7SWFS2": {
@@ -5511,7 +5783,9 @@
    "spine": {
     "bg": "#40414b",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#878b91",
+    "accent": "#ebe841"
    }
   },
   "B0FNWJGJMB": {
@@ -5545,7 +5819,9 @@
    "spine": {
     "bg": "#2c7687",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#293934",
+    "accent": "#b5b663"
    }
   },
   "B0CH18FTTS": {
@@ -5590,7 +5866,9 @@
    "spine": {
     "bg": "#615935",
     "fg": "#f3e7cc",
-    "foil": "#d9b46a"
+    "foil": "#d9b46a",
+    "band": "#9e9e7b",
+    "accent": "#4c6580"
    }
   }
  },
