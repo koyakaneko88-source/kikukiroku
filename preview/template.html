@@ -249,7 +249,8 @@
   .tile .label { color: var(--sub); font-size: calc(13px * var(--fs)); line-height: 1.4; }
   .tile .num { font-size: 28px; font-weight: 800; color: var(--accent); line-height: 1.2; margin-top: 4px; }
   .tile .num small { font-size: 14px; color: var(--sub); font-weight: 500; margin-left: 2px; }
-  .sec-h { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+  .sec-h { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 8px; margin-bottom: 12px; }
+  .sec-h h3 { white-space: nowrap; }
   .sec-h h3 { margin: 0; }
   .sec-h span { color: var(--sub); font-size: calc(13px * var(--fs)); }
   .rank { display: grid; grid-template-columns: 30px minmax(0,1fr) auto; gap: 10px; align-items: center; width: 100%;
@@ -487,6 +488,75 @@
   .pile { flex: none; display: flex; flex-direction: column; align-items: center; margin-left: 10px; }
   .pile .bk.flat { margin-left: 0 !important; }
   .cab-row.floor { background: linear-gradient(180deg, #1f130a 0%, #2b1b0e 60%, #3a2614 100%); }
+
+  /* ---- 新刊・おすすめ ---- */
+  .news { background: #fff8e6; border: 2px solid #d4952b; border-radius: var(--radius); padding: 14px 14px 6px; margin-bottom: 14px; }
+  .news h3 { margin: 0 0 8px; font-size: calc(17px * var(--fs)); color: #8a5a10; }
+  .nrow { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; font: inherit; color: inherit; background: none; border: 0;
+    border-top: 1px solid #f0dcb0; padding: 10px 0; }
+  .nrow:first-of-type { border-top: 0; }
+  .nrow img, .nrow .ph { flex: none; width: 56px; height: 56px; border-radius: 6px; object-fit: cover; background: var(--line); }
+  .nrow .t { flex: 1; min-width: 0; }
+  .nrow .t b { display: block; font-size: calc(16px * var(--fs)); line-height: 1.4; }
+  .nrow .t small { display: block; color: var(--sub); font-size: calc(14px * var(--fs)); margin-top: 2px; }
+  .nrow .t em { font-style: normal; color: #b5562f; font-weight: 700; }
+  .reco h3 { margin: 0 0 4px; }
+  .reco .nrow { border-top-color: var(--line); }
+  /* ---- カレンダー ---- */
+  .streak { display: flex; gap: 12px; margin-bottom: 12px; }
+  .streak > div { flex: 1; background: var(--paper); border-radius: 12px; padding: 10px 12px; }
+  .streak .label { color: var(--sub); font-size: calc(13px * var(--fs)); }
+  .streak .num { font-size: 26px; font-weight: 800; color: var(--accent); }
+  .streak .num small { font-size: 14px; color: var(--sub); font-weight: 500; margin-left: 2px; }
+  .cal { margin-top: 14px; }
+  .cal-h { display: flex; justify-content: space-between; align-items: baseline; font-weight: 700; margin-bottom: 6px; font-size: calc(16px * var(--fs)); }
+  .cal-h small { color: var(--sub); font-weight: 400; font-size: calc(13px * var(--fs)); }
+  .cal-g { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+  .cal-g .wd { text-align: center; font-size: 12px; color: var(--sub); }
+  .cal-g button { aspect-ratio: 1; border: 0; border-radius: 6px; font: inherit; font-size: 13px; padding: 0; color: var(--ink);
+    background: var(--paper); display: grid; place-items: center; }
+  .cal-g button.l1 { background: #f1d6c6; } .cal-g button.l2 { background: #e3a888; } .cal-g button.l3 { background: #c9714a; color: #fff; }
+  .cal-g button.l4 { background: #9c4424; color: #fff; font-weight: 700; }
+  .cal-g button.nod { background: repeating-linear-gradient(45deg, #f3ede2 0 3px, #ebe3d4 3px 6px); color: #b3a894; }
+  .cal-g button.fut { background: none; color: #cfc4b4; }
+  .cal-g button.today { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .cal-legend { display: flex; gap: 6px; align-items: center; justify-content: flex-end; font-size: 12px; color: var(--sub); margin-top: 8px; }
+  .cal-legend i { width: 14px; height: 14px; border-radius: 4px; display: inline-block; }
+  .cal-info { margin-top: 10px; min-height: 1.6em; font-size: calc(15px * var(--fs)); }
+  /* ---- 今年のまとめ（スライド） ---- */
+  .wrapbtn { width: 100%; font: inherit; font-weight: 700; font-size: calc(17px * var(--fs)); color: #fff8f0; border: 0; border-radius: 14px;
+    padding: 14px; margin-top: 14px; background: linear-gradient(120deg, #9c4424, #c9952b); box-shadow: 0 4px 14px rgba(120,60,20,.25); }
+  .wrapbanner { margin-bottom: 14px; }
+  .wrapbanner .wrapbtn { margin-top: 0; }
+  .wrap { position: fixed; inset: 0; z-index: 40; display: none; color: #fff8f0; overflow: hidden; touch-action: pan-y; }
+  .wrap.open { display: block; }
+  .wrap .bars { position: absolute; top: calc(env(safe-area-inset-top) + 10px); left: 12px; right: 12px; display: flex; gap: 4px; z-index: 3; }
+  .wrap .bars i { flex: 1; height: 4px; border-radius: 4px; background: rgba(255,255,255,.3); }
+  .wrap .bars i.on { background: #fff8f0; }
+  .wrap .x { position: absolute; top: calc(env(safe-area-inset-top) + 22px); right: 12px; z-index: 3; font: inherit; font-size: 15px; font-weight: 700;
+    color: #fff8f0; background: rgba(0,0,0,.25); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 8px 14px; }
+  .slide { position: absolute; inset: 0; padding: calc(env(safe-area-inset-top) + 74px) 26px 56px; display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
+  .slide h2 { font-family: var(--mincho); font-weight: 700; font-size: 30px; line-height: 1.35; margin: 0 0 14px; }
+  .slide .kick { font-size: 16px; opacity: .85; margin-bottom: 6px; }
+  .slide .huge { font-size: 76px; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+  .slide .huge small { font-size: 22px; font-weight: 600; margin-left: 6px; }
+  .slide p { font-size: 17px; line-height: 1.75; margin: 12px 0 0; opacity: .95; }
+  .slide .top3 { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 14px; }
+  .slide .top3 li { display: flex; gap: 14px; align-items: center; }
+  .slide .top3 li > span:last-child { min-width: 0; }
+  .slide .top3 .rk { flex: none; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,.18); display: grid; place-items: center; font-weight: 800; font-size: 20px; }
+  .slide .top3 li:first-child .rk { background: #fff8f0; color: #9c4424; }
+  .slide .top3 b { font-size: 20px; display: block; line-height: 1.35; } .slide .top3 small { opacity: .85; font-size: 14px; }
+  .slide .covs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; } .slide .covs img { width: 34px; height: 34px; border-radius: 4px; object-fit: cover; border: 2px solid rgba(255,255,255,.6); }
+  .slide .mos { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 4px; margin: 10px 0 0; max-height: 46vh; overflow: hidden; }
+  .slide .mos img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 3px; }
+  .slide .bigcov { width: 56%; max-width: 230px; aspect-ratio: 1; object-fit: cover; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,.4); margin: 8px 0 14px; }
+  .slide .mbar { display: flex; align-items: flex-end; gap: 4px; height: 140px; margin-top: 16px; }
+  .slide .mbar div { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+  .slide .mbar span { width: 100%; border-radius: 4px 4px 0 0; background: rgba(255,255,255,.35); }
+  .slide .mbar .best span { background: #fff8f0; }
+  .slide .mbar em { font-style: normal; font-size: 11px; opacity: .85; margin-top: 4px; }
+  .wrap .whint { position: absolute; bottom: calc(env(safe-area-inset-bottom) + 18px); left: 0; right: 0; text-align: center; font-size: 13px; opacity: .75; }
 </style>
 </head>
 <body>
@@ -510,6 +580,8 @@
   <div class="sheet-top"><button class="close" id="close">‹ もどる</button></div>
   <div class="detail" id="detail"></div>
 </div>
+
+<div class="wrap" id="wrap" role="dialog" aria-modal="true" aria-label="今年のまとめ"></div>
 
 <div class="flip" id="flip" role="dialog" aria-modal="true">
   <div class="fbar"><button class="back" id="flipBack">← 本棚に戻る</button><div class="when" id="flipWhen"></div></div>
@@ -664,8 +736,11 @@ function renderWeek() {
       <div class="range">${isThis ? "今週" : "この週"}<small>${jpMid(weekStart)} 〜 ${jpMid(end)}</small></div>
       <button id="next" aria-label="次の週" ${isThis ? "disabled" : ""}>›</button>
     </div>
+    ${isThis && wrapYearNow() ? `<div class="wrapbanner"><button class="wrapbtn" data-wrap="${wrapYearNow()}">きくきろく ${wrapYearNow()}（今年のまとめ）を見る</button></div>` : ""}
+    ${isThis ? newsHtml() : ""}
     ${hasDaily ? weekChart(days) : ""}
-    ${cards || `<div class="empty">${weekStart < firstDay ? "この週の本の記録はありません<br><small>（" + esc(jp(DATA.tracking_since, true)) + "から記録しています）</small>" : isThis ? "今週はまだ聴いていません" : "この週は聴いていません"}</div>`}`;
+    ${cards || `<div class="empty">${weekStart < firstDay ? "この週の本の記録はありません<br><small>（" + esc(jp(DATA.tracking_since, true)) + "から記録しています）</small>" : isThis ? "今週はまだ聴いていません" : "この週は聴いていません"}</div>`}
+    ${isThis ? recoHtml() : ""}`;
   document.getElementById("prev").onclick = () => { weekStart = addDays(weekStart, -7); renderWeek(); };
   document.getElementById("next").onclick = () => { weekStart = addDays(weekStart, 7); renderWeek(); };
 }
@@ -825,6 +900,7 @@ function renderSum() {
       </div>
       <div class="chart dense">${cols}</div>
       <div class="chart-note">${hasMin ? "棒の上の数字：月ごとの聴いた時間（時間）<br><span style=\"color:var(--green);font-weight:700\">緑の数字</span>：聴き終えた冊数" : "棒：月ごとの聴き終えた冊数"}</div>
+      <button class="wrapbtn" data-wrap="${sumYear}">きくきろく ${sumYear}（今年のまとめ）をひらく</button>
     </div>
     <div class="panel">
       <h3>これまで全部</h3>
@@ -833,6 +909,7 @@ function renderSum() {
         ${hasMin ? `<div><div class="label">聴いた時間</div><div class="big">${Math.round(totalMin / 60)}<small>時間</small></div></div>` : `<div><div class="label">持っている本</div><div class="big">${BOOKS.length}<small>冊</small></div></div>`}
       </div>
     </div>
+    ${calendarHtml(sumYear)}
     ${seriesHtml ? `<div class="section-title">シリーズ</div>${seriesHtml}` : ""}`;
   document.querySelectorAll("[data-y]").forEach(b => b.onclick = () => { sumYear = Number(b.dataset.y); renderSum(); });
 }
@@ -1327,6 +1404,228 @@ function turn(dir) {
   window.addEventListener("keydown", e => { if (!FB) return; if (e.key === "ArrowRight") turn(1); if (e.key === "ArrowLeft") turn(-1); if (e.key === "Escape") document.getElementById("flipBack").click(); });
 })();
 
+// ---- 次に聴く本のおすすめ ----
+function recommendations() {
+  const authorCount = {};
+  BOOKS.filter(b => b.finished).forEach(b => (b.authors || []).forEach(a => authorCount[a] = (authorCount[a] || 0) + 1));
+  const reached = {};  // シリーズごとの、聴き始めた最大の巻
+  BOOKS.forEach(b => { const k = seriesKey(b); if (k && started(b)) reached[k] = Math.max(reached[k] ?? 0, parseFloat(b.series[0].sequence) || 0); });
+  const firstUnread = {};  // シリーズごとに、まだ聴いていない中でいちばん若い巻
+  const unread = BOOKS.filter(x => !started(x));
+  unread.forEach(b => {
+    const k = seriesKey(b); if (!k) return;
+    const q = parseFloat(b.series[0].sequence) || 0;
+    if (!firstUnread[k] || q < firstUnread[k].q) firstUnread[k] = { q, b };
+  });
+  const cands = [];
+  for (const b of unread) {
+    const k = seriesKey(b);
+    if (k && firstUnread[k].b !== b) continue;
+    const q = k ? parseFloat(b.series[0].sequence) || 0 : NaN;
+    const a = (b.authors || [])[0];
+    let score, why;
+    if (k && reached[k] != null && q > reached[k]) {
+      score = 100 - Math.min(5, q - reached[k]) * 8;
+      why = `<em>続きの巻</em>です（「${esc(b.series[0].title)}」${esc(b.series[0].sequence)}巻）`;
+    } else if (a && (authorCount[a] || 0) >= 2) {
+      score = 40 + authorCount[a];
+      why = `よく聴く <em>${esc(a)}さん</em>の本です（${authorCount[a]}冊聴き終えています）`;
+    } else {
+      const d = b.purchase_date ? daysBetween(b.purchase_date, todayJST()) : 9999;
+      score = 20 - d / 100;
+      why = b.purchase_date ? `${esc(jp(b.purchase_date, true))}に買った本です` : "まだ聴いていない本です";
+    }
+    cands.push({ b, score, why });
+  }
+  return cands.sort((x, y) => y.score - x.score).slice(0, 3);
+}
+function recoHtml() {
+  const r = recommendations();
+  if (!r.length) return "";
+  return `<div class="panel reco"><h3>次に聴くなら</h3><div class="hint">まだ聴いていない本から選びました</div>
+    ${r.map(({ b, why }) => `<button class="nrow" data-asin="${esc(b.asin)}">
+      ${b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : `<span class="ph"></span>`}
+      <span class="t"><b>${esc(b.title)}</b><small>${why}</small></span></button>`).join("")}</div>`;
+}
+
+// ---- シリーズの新刊のお知らせ ----
+function seriesNews() {
+  const t = todayJST(), seen = DATA.series_item_seen || {}, out = [];
+  for (const [id, sr] of Object.entries(DATA.series || {})) {
+    for (const v of sr.items || []) {
+      if (DATA.books[v.asin]) continue;
+      const rel = v.release_date || "", fs = seen[v.asin] || "0000-00-00";
+      const recent = rel && rel >= addDays(t, -90);
+      const found = fs !== "0000-00-00" && fs >= addDays(t, -30);
+      if (recent || found) out.push({ id, sr, v, rel, upcoming: rel > t });
+    }
+  }
+  return out.sort((a, b) => (b.rel || "").localeCompare(a.rel || "")).slice(0, 5);
+}
+function newsHtml() {
+  const n = seriesNews();
+  if (!n.length) return "";
+  return `<div class="news"><h3>シリーズの新しい巻が出ています</h3>
+    ${n.map(({ id, sr, v, rel, upcoming }) => `<button class="nrow" data-series="${esc(id)}">
+      ${v.cover ? `<img src="${esc(v.cover)}" alt="" loading="lazy">` : `<span class="ph"></span>`}
+      <span class="t"><b>${esc(cleanTitle(v.title || ""))}</b>
+      <small>${esc(sr.title)}${v.sequence ? `　${esc(v.sequence)}巻` : ""}${rel ? `　<em>${esc(jp(rel, true))}${upcoming ? "発売予定" : "発売"}</em>` : ""}</small></span></button>`).join("")}</div>`;
+}
+
+// ---- 聴いた日カレンダー ----
+let calShowAll = false, calPick = null;
+function calLevel(m) { return !m ? "" : m < 30 ? "l1" : m < 60 ? "l2" : m < 120 ? "l3" : "l4"; }
+function streaks() {
+  const days = Object.keys(DAILY).sort();
+  if (!days.length) return { now: 0, best: 0 };
+  let best = 0, run = 0, prev = null;
+  for (const d of days) { run = prev && addDays(prev, 1) === d ? run + 1 : 1; best = Math.max(best, run); prev = d; }
+  const t = todayJST();
+  let now = 0, d = DAILY[t] ? t : addDays(t, -1);  // 今日まだ聴いていなくても、昨日まで続いていれば数える
+  while (DAILY[d]) { now++; d = addDays(d, -1); }
+  return { now, best };
+}
+function calInfo(day) {
+  const min = DAILY[day] || 0;
+  const books = BOOKS.filter(b => (b.listened_days || []).includes(day)).map(b => b.title);
+  return `<b>${esc(jp(day))}</b>　${min ? esc(length(min)) : "聴いていません"}${books.length ? `<br>${books.map(esc).join("、")}` : ""}`;
+}
+function calendarHtml(year) {
+  const first = Object.keys(DAILY).sort()[0];
+  if (!first) return "";
+  const t = todayJST(), ty = Number(t.slice(0, 4)), fy = Number(first.slice(0, 4));
+  if (year < fy || year > ty) return "";
+  const lastMonth = year === ty ? Number(t.slice(5, 7)) : 12;
+  const firstMonth = year === fy ? Number(first.slice(5, 7)) : 1;
+  const months = []; for (let m = lastMonth; m >= firstMonth; m--) months.push(m);
+  const shown = calShowAll ? months : months.slice(0, 2);
+  const st = streaks();
+  const grid = m => {
+    const mm = String(m).padStart(2, "0"), start = `${year}-${mm}-01`;
+    const offset = (parse(start).getUTCDay() + 6) % 7, len = new Date(Date.UTC(year, m, 0)).getUTCDate();
+    let total = 0, cells = "";
+    for (let i = 0; i < offset; i++) cells += `<span></span>`;
+    for (let d = 1; d <= len; d++) {
+      const day = `${year}-${mm}-${String(d).padStart(2, "0")}`, min = DAILY[day] || 0;
+      total += min;
+      const cls = day > t ? "fut" : day < first ? "nod" : calLevel(min);
+      cells += `<button class="${cls} ${day === t ? "today" : ""}" data-day="${day}" aria-label="${m}月${d}日 ${min ? length(min) : "聴いていない"}">${d}</button>`;
+    }
+    return `<div class="cal"><div class="cal-h">${m}月<small>合計 ${length(total)}</small></div>
+      <div class="cal-g">${["月", "火", "水", "木", "金", "土", "日"].map(w => `<span class="wd">${w}</span>`).join("")}${cells}</div></div>`;
+  };
+  return `<div class="panel"><div class="sec-h"><h3>聴いた日カレンダー</h3><span>色が濃いほど長く聴いた日</span></div>
+    <div class="streak">
+      <div><div class="label">いま続いている</div><div class="num">${st.now}<small>日連続</small></div></div>
+      <div><div class="label">いちばん長く続いた</div><div class="num">${st.best}<small>日</small></div></div>
+    </div>
+    ${shown.map(grid).join("")}
+    <div class="cal-legend">短い <i style="background:#f1d6c6"></i><i style="background:#e3a888"></i><i style="background:#c9714a"></i><i style="background:#9c4424"></i> 長い</div>
+    <div class="cal-info" id="calInfo">${calPick ? calInfo(calPick) : "日にちを押すと、その日に聴いた本が出ます"}</div>
+    ${months.length > 2 ? `<button class="more" id="calMore">${calShowAll ? "少なく表示" : `ほかの月も見る（${months.length - 2}か月）`}</button>` : ""}
+    <div class="hint" style="margin-top:6px">斜線の日は、Audibleに記録が残っていない日です</div></div>`;
+}
+document.addEventListener("click", e => {
+  const d = e.target.closest("[data-day]");
+  if (d) { calPick = d.dataset.day; const box = document.getElementById("calInfo"); if (box) box.innerHTML = calInfo(calPick); }
+  if (e.target.id === "calMore") { calShowAll = !calShowAll; renderSum(); }
+});
+
+// ---- 今年のまとめ（きくきろく YYYY） ----
+const WRAP_BG = ["linear-gradient(160deg,#3a1d12,#9c4424)", "linear-gradient(160deg,#1f2c52,#4a6b8a)", "linear-gradient(160deg,#2f4a2a,#6f8f5a)",
+  "linear-gradient(160deg,#4a2e5c,#8a5a83)", "linear-gradient(160deg,#5c3a12,#b07a1f)", "linear-gradient(160deg,#1a1d2e,#3b4a6b)"];
+let WR = null;
+function wrapSlides(y) {
+  const done = BOOKS.filter(b => b.finished && b.finished_at && b.finished_at.startsWith(y + "-")).sort((a, b) => a.finished_at.localeCompare(b.finished_at));
+  const mm = DATA.monthly_minutes || {};
+  const monthly = Object.entries(mm).filter(([m]) => m.startsWith(y + "-"));
+  const totalMin = monthly.reduce((a, [, v]) => a + v, 0);
+  const days = y === Number(todayJST().slice(0, 4)) ? daysBetween(`${y}-01-01`, todayJST()) + 1 : 365;
+  const cov = b => b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : "";
+  const S = [];
+  S.push(`<div class="kick">${y}年の</div><h2>きくきろく<br>${y}</h2><p>今年聴いた本を、ふりかえってみましょう。</p>
+    <div class="mos">${done.slice(-24).map(cov).join("")}</div>`);
+  S.push(`<div class="kick">今年 聴き終えた本は</div><div class="huge">${done.length}<small>冊</small></div>
+    ${totalMin ? `<div class="kick" style="margin-top:26px">聴いた時間は</div><div class="huge">${Math.round(totalMin / 60)}<small>時間</small></div>
+    <p>1日あたり、およそ <b>${Math.round(totalMin / days)}分</b>。${totalMin >= 1440 ? `まる <b>${Math.floor(totalMin / 1440)}日</b>以上、物語の中にいたことになります。` : ""}</p>` : ""}`);
+  if (monthly.length) {
+    const ms = [...Array(12)].map((_, i) => mm[`${y}-${String(i + 1).padStart(2, "0")}`] || 0);
+    const bi = ms.indexOf(Math.max(...ms)), mx = Math.max(...ms, 1);
+    S.push(`<div class="kick">いちばん聴いた月は</div><h2>${bi + 1}月</h2><p>${Math.round(ms[bi] / 60)}時間 聴きました。</p>
+      <div class="mbar">${ms.map((v, i) => `<div class="${i === bi ? "best" : ""}"><span style="height:${Math.round(v / mx * 120)}px"></span><em>${i + 1}</em></div>`).join("")}</div>`);
+  }
+  const rank = keyFn => {
+    const m = {};
+    done.forEach(b => keyFn(b).forEach(k => { if (k) (m[k] ||= []).push(b); }));
+    return Object.entries(m).sort((a, b) => b[1].length - a[1].length).slice(0, 3);
+  };
+  const top = list => `<ol class="top3">${list.map(([n, bs], i) =>
+      `<li><span class="rk">${i + 1}</span><span><b>${esc(n)}</b><small>${bs.length}冊</small><div class="covs">${bs.slice(0, 6).map(cov).join("")}</div></span></li>`).join("")}</ol>`;
+  const au = rank(b => b.authors || []), na = rank(b => b.narrators || []);
+  if (au.length) S.push(`<div class="kick">今年のトップ3</div><h2>よく聴いた著者</h2>${top(au)}`);
+  if (na.length) S.push(`<div class="kick">この声と、たくさん過ごしました</div><h2>よく聴いたナレーター</h2>${top(na)}`);
+  const ge = rank(b => [(b.genres || []).slice(-1)[0]]);
+  if (ge.length) S.push(`<div class="kick">いちばん多かったジャンルは</div><h2>${esc(ge[0][0])}</h2>
+    <p>聴き終えた本の <b>${Math.round(ge[0][1].length / Math.max(1, done.length) * 100)}%</b> が${esc(ge[0][0])}でした。${ge[1] ? `つぎは ${esc(ge[1][0])}（${ge[1][1].length}冊）。` : ""}</p>`);
+  const longest = done.filter(b => b.length_min).sort((a, b) => b.length_min - a.length_min)[0];
+  if (longest) S.push(`<div class="kick">いちばん長かった本は</div>${longest.cover ? `<img class="bigcov" src="${esc(longest.cover)}" alt="">` : ""}
+    <h2 style="font-size:24px">${esc(longest.title)}</h2><p>${esc(length(longest.length_min))}。よく聴きとおしました。</p>`);
+  const sg = rank(b => [seriesKey(b) ? b.series[0].title : null]);
+  if (sg.length && sg[0][1].length >= 2) S.push(`<div class="kick">今年いちばん進んだシリーズは</div><h2>${esc(sg[0][0])}</h2>
+    <p>${sg[0][1].length}冊 聴き終えました。</p><div class="covs" style="margin-top:12px">${sg[0][1].slice(0, 10).map(cov).join("")}</div>`);
+  const starred = done.filter(b => note(b.asin).stars).sort((a, b) => note(b.asin).stars - note(a.asin).stars).slice(0, 3);
+  if (starred.length) S.push(`<div class="kick">お気に入り</div><h2>★をつけた本</h2><ol class="top3">${starred.map((b, i) =>
+      `<li><span class="rk">${i + 1}</span><span><b>${esc(b.title)}</b><small>${"★".repeat(note(b.asin).stars)}</small><div class="covs">${cov(b)}</div></span></li>`).join("")}</ol>`);
+  S.push(`<div class="kick">${y}年に聴き終えた ${done.length}冊</div><div class="mos" style="max-height:54vh">${done.map(cov).join("")}</div>
+    <p>来年も、たくさんの物語に出会えますように。</p>`);
+  return S;
+}
+function openWrap(y, push = true) {
+  WR = { y, slides: wrapSlides(y), i: 0 };
+  document.getElementById("wrap").classList.add("open");
+  document.body.style.overflow = "hidden";
+  drawWrap();
+  if (push) history.pushState({ view: "wrap", id: String(y) }, "", location.search + "#wrap" + y);
+}
+function closeWrap() {
+  const el = document.getElementById("wrap");
+  if (!el) return;
+  el.classList.remove("open"); el.innerHTML = "";
+  if (WR) document.body.style.overflow = "";
+  WR = null;
+}
+function drawWrap() {
+  const el = document.getElementById("wrap"), n = WR.slides.length;
+  el.style.background = WRAP_BG[WR.i % WRAP_BG.length];
+  el.innerHTML = `<div class="bars">${WR.slides.map((_, i) => `<i class="${i <= WR.i ? "on" : ""}"></i>`).join("")}</div>
+    <button class="x" id="wrapX">閉じる ✕</button>
+    <div class="slide">${WR.slides[WR.i]}</div>
+    <div class="whint">${WR.i < n - 1 ? `右側を押すと次へ　左側で前へ（${WR.i + 1} / ${n}）` : "最後のページです"}</div>`;
+  document.getElementById("wrapX").onclick = e => { e.stopPropagation(); history.state && history.state.view === "wrap" ? history.back() : closeWrap(); };
+}
+function wrapStep(d) { if (!WR) return; const j = WR.i + d; if (j >= 0 && j < WR.slides.length) { WR.i = j; drawWrap(); } }
+(() => {
+  const el = document.getElementById("wrap");
+  let x0 = null;
+  el.addEventListener("pointerdown", e => { x0 = e.clientX; });
+  el.addEventListener("pointerup", e => {
+    if (!WR || x0 === null || e.target.closest("button")) { x0 = null; return; }
+    const dx = e.clientX - x0; x0 = null;
+    wrapStep((Math.abs(dx) > 40 ? dx < 0 : e.clientX > innerWidth * 0.35) ? 1 : -1);
+  });
+  window.addEventListener("keydown", e => {
+    if (!WR) return;
+    if (e.key === "ArrowRight") wrapStep(1);
+    if (e.key === "ArrowLeft") wrapStep(-1);
+    if (e.key === "Escape") document.getElementById("wrapX").click();
+  });
+})();
+document.addEventListener("click", e => { const w = e.target.closest("[data-wrap]"); if (w) openWrap(Number(w.dataset.wrap)); });
+function wrapYearNow() {  // 12月〜2月は「今年（1〜2月は去年）のまとめ」を今週タブで案内
+  const t = todayJST(), m = Number(t.slice(5, 7)), y = Number(t.slice(0, 4));
+  return m === 12 ? y : m <= 2 ? y - 1 : null;
+}
+
 // ---- 詳細（本・シリーズ） ----
 function row(label, value) { return value ? `<div><dt>${label}</dt><dd>${value}</dd></div>` : ""; }
 function nameLinks(names) { return (names || []).map(n => `<button class="link" data-search="${esc(n)}">${esc(n)}</button>`).join(""); }
@@ -1426,7 +1725,9 @@ function openSeries(id, push = true) {
 }
 
 function openView(st) {
-  if (!st) { closeFlip(); return closeSheet(); }
+  if (!st) { closeWrap(); closeFlip(); return closeSheet(); }
+  if (st.view === "wrap") { closeSheet(); closeFlip(); return openWrap(Number(st.id), false); }
+  closeWrap();
   if (st.view === "flip") { closeSheet(); return openFlip(st.id, false, st.page ?? -1); }
   closeFlip();
   if (st.view === "book") openBook(st.id, false);

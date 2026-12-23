@@ -16,7 +16,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from kiroku import JST, build_series, merge_daily_stats, merge_monthly_stats, update_state
+from kiroku import JST, build_series, mark_series_seen, merge_daily_stats, merge_monthly_stats, update_state
 
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "data" / "state.json"
@@ -128,7 +128,8 @@ def fetch_stats(client, state: dict, today: dt.date) -> None:
 
 def fetch_series(client, state: dict, today: str) -> None:
     """シリーズの全巻一覧（1日1回）。"""
-    if state.get("series_updated") == today:
+    has_dates = all("release_date" in it for sr in (state.get("series") or {}).values() for it in sr.get("items", []))
+    if state.get("series_updated") == today and has_dates:
         return
     wanted = {}
     for b in state["books"].values():
@@ -161,7 +162,7 @@ def fetch_series(client, state: dict, today: str) -> None:
         except Exception as e:
             print(f"warn: 未購入の巻の情報 取得失敗 ({e})", file=sys.stderr)
     for asin, b in state["books"].items():  # 持っている巻はライブラリの情報を使う
-        products.setdefault(asin, {"title": b["title"], "product_images": {"500": b.get("cover")}})
+        products.setdefault(asin, {"title": b["title"], "product_images": {"500": b.get("cover")}, "release_date": b.get("release_date")})
 
     series = {}
     for sasin, cat in catalogs.items():
@@ -171,6 +172,7 @@ def fetch_series(client, state: dict, today: str) -> None:
     if series:
         state["series"] = series
         state["series_updated"] = today
+        mark_series_seen(state, today)
 
 
 def _write(template: Path, out: Path, data: str) -> None:

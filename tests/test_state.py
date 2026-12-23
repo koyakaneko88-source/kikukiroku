@@ -144,7 +144,7 @@ def test_build_series_orders_children_and_fills_titles():
     s = build_series("S1", catalog, products, fallback_title="X")
     assert s["title"] == "シリーズX"
     assert [v["asin"] for v in s["items"]] == ["B1", "B3"]
-    assert s["items"][1] == {"asin": "B3", "sequence": "3", "title": "三巻", "cover": "c3"}
+    assert s["items"][1] == {"asin": "B3", "sequence": "3", "title": "三巻", "cover": "c3", "release_date": None}
 
 
 def test_dominant_color_skips_white_margin():
@@ -198,3 +198,26 @@ def test_normal_start_after_tracking_is_kept():
     state = update_state(state, [item(pct=100, finished=True)], {"A1": "2026-12-21 10:00:00"}, "2026-12-22")
     b = state["books"]["A1"]
     assert b["started"] == "2026-12-16" and b["finished_at"] == "2026-12-21"
+
+
+from kiroku import mark_series_seen
+
+
+def test_build_series_keeps_release_date():
+    catalog = {"product": {"title": "S", "relationships": [
+        {"asin": "N5", "relationship_to_product": "child", "sequence": "5", "sort": "5"}]}}
+    s = build_series("S1", catalog, {"N5": {"title": "五巻", "release_date": "2026-12-20"}})
+    assert s["items"][0]["release_date"] == "2026-12-20"
+
+
+def test_mark_series_seen_first_time_marks_everything_old():
+    state = {"series": {"S1": {"items": [{"asin": "B1"}, {"asin": "B2"}]}}}
+    mark_series_seen(state, "2026-12-23")
+    assert state["series_item_seen"] == {"B1": "0000-00-00", "B2": "0000-00-00"}
+
+
+def test_mark_series_seen_records_new_volume_date():
+    state = {"series": {"S1": {"items": [{"asin": "B1"}, {"asin": "B9"}]}}, "series_item_seen": {"B1": "0000-00-00"}}
+    mark_series_seen(state, "2026-12-23")
+    assert state["series_item_seen"]["B9"] == "2026-12-23"
+    assert state["series_item_seen"]["B1"] == "0000-00-00"

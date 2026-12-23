@@ -208,5 +208,19 @@ def build_series(series_asin: str, catalog: dict, products: dict, fallback_title
             "sequence": r.get("sequence"),
             "title": p.get("title") or r.get("title"),
             "cover": _cover(p),
+            "release_date": p.get("release_date") or r.get("release_date"),
         })
     return {"asin": series_asin, "title": prod.get("title") or fallback_title, "items": items}
+
+
+def mark_series_seen(state: dict, today: str) -> None:
+    """シリーズの各巻を初めて見つけた日を覚える（新刊のお知らせ用）。
+
+    初めて動かしたときに今ある巻は全部「前から有る」扱いにして、いっせいに新刊扱いになるのを防ぐ。
+    """
+    first = "series_item_seen" not in state
+    seen = state.setdefault("series_item_seen", {})
+    for s in (state.get("series") or {}).values():
+        for it in s.get("items") or []:
+            if it.get("asin") and it["asin"] not in seen:
+                seen[it["asin"]] = "0000-00-00" if first else today
