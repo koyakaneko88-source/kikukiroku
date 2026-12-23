@@ -515,7 +515,7 @@
   .cal-g .wd { text-align: center; font-size: 12px; color: var(--sub); }
   .cal-g button { aspect-ratio: 1; border: 0; border-radius: 6px; font: inherit; font-size: 13px; padding: 0; color: var(--ink);
     background: var(--paper); display: grid; place-items: center; }
-  .cal-g button.l1 { background: #f1d6c6; } .cal-g button.l2 { background: #e3a888; } .cal-g button.l3 { background: #c9714a; color: #fff; }
+  .cal-g button.l1 { background: #f1d6c6; } .cal-g button.l2 { background: #e3a888; } .cal-g button.l3 { background: #d9875f; color: #2b2118; font-weight: 700; }
   .cal-g button.l4 { background: #9c4424; color: #fff; font-weight: 700; }
   .cal-g button.nod { background: repeating-linear-gradient(45deg, #f3ede2 0 3px, #ebe3d4 3px 6px); color: #b3a894; }
   .cal-g button.fut { background: none; color: #cfc4b4; }
@@ -647,11 +647,21 @@
   :root[data-night] .tabs button[aria-selected="true"], :root[data-night] .yearchips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #1c1713; }
   :root[data-night] .news { background: #2e2416; border-color: #8a6a2a; } :root[data-night] .news h3 { color: #e8c88a; }
   :root[data-night] .lead, :root[data-night] .hero { filter: brightness(.9); }
-  :root[data-night] .cal-g button { background: #2e2620; color: var(--ink); }
-  :root[data-night] .cal-g button.nod { background: repeating-linear-gradient(45deg, #2a231d 0 3px, #241e19 3px 6px); color: #6f6456; }
+  :root[data-night] .cal-g button:not(.l1):not(.l2):not(.l3):not(.l4):not(.nod):not(.fut) { background: #2e2620; color: var(--ink); }
+  :root[data-night] .cal-g button.l1, :root[data-night] .cal-g button.l2, :root[data-night] .cal-g button.l3 { color: #2b2118; }
+  :root[data-night] .cal-g button.nod { background: repeating-linear-gradient(45deg, #2a231d 0 3px, #241e19 3px 6px); color: #93877a; }
   :root[data-night] .cal-g button.fut { background: none; color: #5a5046; }
   :root[data-night] .cal-g button.today { outline-color: var(--ink); }
   :root[data-night] img { filter: brightness(.92); }
+  /* 夜の画面：読みにくかった所 */
+  :root[data-night] .days i { color: #cbbfae; border-color: #5a4e42; }
+  :root[data-night] .days i.on { color: #1c1713; }
+  :root[data-night] .cal-g button.fut { color: #8a7e70; }
+  :root[data-night] .rank .no { background: #3a3129; color: #d8ccba; }
+  :root[data-night] .rate button { color: #85735d; }
+  :root[data-night] .rate button.on { color: #f0b545; }
+  :root[data-night] .save, :root[data-night] .tabs button[aria-selected="true"] { color: #1c1713; }
+  :root[data-night] .bar { background: #3d342b; }
   .nightbtn { flex: none; font: inherit; font-size: 15px; font-weight: 700; padding: 8px 10px; margin-top: 4px; border-radius: 12px;
     border: 2px solid var(--line); background: var(--card); color: var(--ink); }
   .hbtns { display: flex; gap: 6px; }
@@ -1672,7 +1682,7 @@ function calendarHtml(year) {
       <div><div class="label">いちばん長く続いた</div><div class="num">${st.best}<small>日</small></div></div>
     </div>
     ${shown.map(grid).join("")}
-    <div class="cal-legend">短い <i style="background:#f1d6c6"></i><i style="background:#e3a888"></i><i style="background:#c9714a"></i><i style="background:#9c4424"></i> 長い</div>
+    <div class="cal-legend">短い <i style="background:#f1d6c6"></i><i style="background:#e3a888"></i><i style="background:#d9875f"></i><i style="background:#9c4424"></i> 長い</div>
     <div class="cal-info" id="calInfo">${calPick ? calInfo(calPick) : "日にちを押すと、その日に聴いた本が出ます"}</div>
     ${months.length > 2 ? `<button class="more" id="calMore">${calShowAll ? "少なく表示" : `ほかの月も見る（${months.length - 2}か月）`}</button>` : ""}
     <div class="hint" style="margin-top:6px">斜線の日は、Audibleに記録が残っていない日です</div></div>`;
