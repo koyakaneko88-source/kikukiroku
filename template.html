@@ -582,6 +582,123 @@
     .slide.in-next, .slide.in-prev, .slide .mos img, .slide .mbar span, .slide .top3 li, .slide .top3 li .covs img { animation: none !important; }
     .confetti { display: none; }
   }
+
+  /* ---- 今年のまとめ：派手な演出 ---- */
+  .wrap.dark { background: radial-gradient(90% 70% at 50% 45%, #2a1a0e, #070504 75%) !important; }
+  .opening { position: absolute; inset: 0; display: grid; place-items: center; perspective: 1000px; }
+  .ob { position: relative; width: 150px; height: 200px; transform-style: preserve-3d; animation: obFly 1.3s cubic-bezier(.2,.8,.25,1) both; }
+  @keyframes obFly { from { transform: translateZ(-1600px) rotateY(-40deg) rotateX(18deg); opacity: 0; } 60% { opacity: 1; } to { transform: none; } }
+  .ob-pages { position: absolute; inset: 4px 4px 4px 8px; background: repeating-linear-gradient(90deg, #f3e8cf 0 2px, #e6d7b5 2px 3px); border-radius: 2px 6px 6px 2px; }
+  .ob-cover { position: absolute; inset: 0; border-radius: 4px 10px 10px 4px; transform-origin: left center; backface-visibility: hidden;
+    background: linear-gradient(160deg, #2c2150, #141332); box-shadow: inset 0 0 0 6px #1a1838, inset 0 0 0 7.5px rgba(217,180,106,.6), 0 20px 40px rgba(0,0,0,.6);
+    display: grid; place-items: center; animation: obOpen 1s cubic-bezier(.5,0,.2,1) 1.35s both; }
+  .ob-cover span { font-family: var(--mincho); color: #d9b46a; letter-spacing: .3em; font-size: 15px; writing-mode: vertical-rl; }
+  @keyframes obOpen { to { transform: rotateY(-165deg); } }
+  .ob-year { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-family: var(--mincho); font-weight: 700; font-size: 84px; color: #ffe6a8;
+    text-shadow: 0 0 18px rgba(255,214,140,.9), 0 0 50px rgba(255,180,90,.7); animation: obYear 1.2s cubic-bezier(.2,.8,.2,1) 1.9s both; pointer-events: none; }
+  @keyframes obYear { from { opacity: 0; transform: translate(-50%, -10%) scale(.3); filter: blur(10px); } to { opacity: 1; transform: translate(-50%, -50%) scale(1); filter: none; } }
+  .ob-tap { position: absolute; bottom: calc(env(safe-area-inset-bottom) + 70px); left: 0; right: 0; text-align: center; color: #d9b46a; font-size: 15px;
+    animation: popIn .6s ease 3.2s both, blink 2s ease-in-out 3.8s infinite; }
+  @keyframes blink { 50% { opacity: .35; } }
+  .rain { position: relative; margin-top: 18px; }
+  .rain img { position: absolute; border-radius: 4px; object-fit: cover; box-shadow: 0 4px 10px rgba(0,0,0,.35); transform: rotate(var(--rot));
+    animation: rainFall .9s cubic-bezier(.45,0,.6,1.3) var(--dl) both; }
+  @keyframes rainFall { from { transform: translateY(-120vh) rotate(calc(var(--rot) * -3)); } to { transform: rotate(var(--rot)); } }
+  .slot { display: inline-flex; }
+  .reel { display: inline-block; height: 1em; overflow: hidden; line-height: 1; }
+  .strip { display: block; }
+  .strip b { display: block; height: 1em; line-height: 1em; text-align: center; font-weight: inherit; }
+  .shock { position: absolute; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; border: 4px solid #fff3d6; pointer-events: none; z-index: 4;
+    animation: shock 1.1s ease-out forwards; }
+  @keyframes shock { from { transform: scale(.3); opacity: 1; } to { transform: scale(14); opacity: 0; } }
+  .slide h2 .ch { display: inline-block; animation: chJump .6s cubic-bezier(.3,1.6,.5,1) both; animation-delay: calc(var(--i) * 60ms + .2s); }
+  @keyframes chJump { from { opacity: 0; transform: translateY(-40px) scale(.6); } to { opacity: 1; transform: none; } }
+  .spot { position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: 0; transition: opacity .35s ease; background: rgba(0,0,0,.82); }
+  .spot.dim { opacity: 1; }
+  .spot.hole { background: radial-gradient(var(--rx) var(--ry) at var(--sx) var(--sy), transparent 70%, rgba(0,0,0,.8) 100%); }
+  .spot.out { opacity: 0; transition: opacity 1s ease; }
+  @keyframes shake { 0%, 100% { transform: translate(0); } 20% { transform: translate(-4px, 2px); } 40% { transform: translate(4px, -2px); } 60% { transform: translate(-3px, -1px); } 80% { transform: translate(3px, 1px); } }
+  .slide.shake { animation: shake .18s linear 6 !important; }
+  .slide .top3 li:nth-child(1) { animation: zoomWin .7s cubic-bezier(.2,1.4,.4,1) 2.25s both !important; }
+  @keyframes zoomWin { from { opacity: 0; transform: scale(1.6); } to { opacity: 1; transform: none; } }
+  .slide .top3 li:nth-child(1) .covs img { animation: bounce .5s ease 2.9s both; }
+  .carou { position: relative; height: 250px; margin-top: 16px; perspective: 1100px; perspective-origin: 50% 30%; touch-action: none; }
+  .ring { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d; }
+  .ring img { position: absolute; left: 0; top: 0; translate: -50% -50%; object-fit: cover; border-radius: 6px; box-shadow: 0 8px 20px rgba(0,0,0,.45); backface-visibility: hidden; }
+  .fw { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+  @media (prefers-reduced-motion: reduce) {
+    .ob, .ob-cover, .ob-year, .ob-tap, .rain img, .slide h2 .ch { animation: none !important; }
+    .ob-cover { transform: rotateY(-165deg); }
+  }
+
+  /* ---- Audibleで聴く ---- */
+  .audbtn { display: block; text-align: center; font-weight: 700; font-size: calc(17px * var(--fs)); color: #fff; background: #e8731a;
+    border-radius: 999px; padding: 13px; margin: 14px 0 4px; text-decoration: none; }
+  .nitem { border-top: 1px solid var(--line); } .nitem:first-of-type { border-top: 0; }
+  .nitem .nrow { border-top: 0; padding-bottom: 4px; }
+  .nlink { display: inline-block; margin: 0 0 10px 68px; font-size: calc(14px * var(--fs)); font-weight: 700; color: #c2580f; text-decoration: none; }
+  .news .nitem { border-top-color: #f0dcb0; }
+  /* ---- 夜の画面 ---- */
+  :root[data-night] { --paper: #1c1713; --card: #27201a; --ink: #efe6d8; --sub: #b6a996; --line: #3d342b; --accent: #e08a5c; --accent-soft: #4a2f22; --green: #8fbf7f; }
+  :root[data-night] body { background: var(--paper); }
+  :root[data-night] .tabs, :root[data-night] .sheet, :root[data-night] .sheet-top { background: var(--paper); }
+  :root[data-night] .tabs button, :root[data-night] .chips button, :root[data-night] .yearchips button, :root[data-night] .fontbtn, :root[data-night] .close,
+  :root[data-night] .weeknav button, :root[data-night] .search, :root[data-night] textarea.memo { background: var(--card); color: var(--ink); border-color: var(--line); }
+  :root[data-night] .tabs button[aria-selected="true"], :root[data-night] .yearchips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #1c1713; }
+  :root[data-night] .news { background: #2e2416; border-color: #8a6a2a; } :root[data-night] .news h3 { color: #e8c88a; }
+  :root[data-night] .lead, :root[data-night] .hero { filter: brightness(.9); }
+  :root[data-night] .cal-g button { background: #2e2620; color: var(--ink); }
+  :root[data-night] .cal-g button.nod { background: repeating-linear-gradient(45deg, #2a231d 0 3px, #241e19 3px 6px); color: #6f6456; }
+  :root[data-night] .cal-g button.fut { background: none; color: #5a5046; }
+  :root[data-night] .cal-g button.today { outline-color: var(--ink); }
+  :root[data-night] img { filter: brightness(.92); }
+  .nightbtn { flex: none; font: inherit; font-size: 15px; font-weight: 700; padding: 8px 10px; margin-top: 4px; border-radius: 12px;
+    border: 2px solid var(--line); background: var(--card); color: var(--ink); }
+  .hbtns { display: flex; gap: 6px; }
+  @media (max-width: 374px) { header h1 { font-size: 23px; letter-spacing: .04em; } .hbtns { gap: 4px; } .nightbtn, .fontbtn { font-size: 13px; padding: 7px 7px; } }
+  /* ---- カード・バッジのかぶせ画面 ---- */
+  .cardov { position: fixed; inset: 0; z-index: 50; background: rgba(20,12,6,.72); display: none; place-items: center; padding: 20px; }
+  .cardov.open { display: grid; }
+  .cardbox { position: relative; background: var(--card); color: var(--ink); border-radius: 18px; padding: 18px; max-width: 420px; width: 100%; text-align: center; max-height: 90vh; overflow: auto; }
+  .cardbox img { width: 100%; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.3); }
+  .cardbox .close { margin-top: 10px; }
+  .sharebtn { width: 100%; font: inherit; font-weight: 700; font-size: calc(16px * var(--fs)); padding: 12px; margin-top: 8px; border-radius: 999px;
+    border: 2px solid #c9a45c; background: #fff8e6; color: #8a5a10; }
+  :root[data-night] .sharebtn { background: #2e2416; color: #e8c88a; }
+  /* ---- 達成バッジ ---- */
+  .badges { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+  .badge { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; padding: 10px 4px; border-radius: 12px;
+    background: var(--paper); color: var(--sub); }
+  .badge .bi { font-size: 28px; filter: grayscale(1); opacity: .45; }
+  .badge .bn { font-size: calc(12px * var(--fs)); line-height: 1.35; }
+  .badge .bp { font-size: 11px; color: var(--sub); }
+  .badge.got { background: linear-gradient(160deg, #fff3cf, #f1d58f); color: #5c3a12; box-shadow: inset 0 0 0 2px #d9b46a; }
+  .badge.got .bi { filter: none; opacity: 1; }
+  :root[data-night] .badge.got { background: linear-gradient(160deg, #4a3a1a, #3a2c12); color: #f3dca0; }
+  .badgewin h2 { font-family: var(--mincho); margin: 4px 0 12px; } .badgewin .kick { color: var(--sub); }
+  .badge.big { flex-direction: row; justify-content: center; gap: 10px; padding: 14px; margin-bottom: 8px; } .badge.big .bi { font-size: 34px; } .badge.big .bn { font-size: 17px; font-weight: 700; }
+  /* ---- 目標 ---- */
+  .goal-row { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 4px 0 10px; }
+  .gbtn { width: 48px; height: 48px; border-radius: 50%; font: inherit; font-size: 26px; border: 2px solid var(--line); background: var(--card); color: var(--ink); }
+  .gnum { font-size: 18px; color: var(--sub); } .gnum b { font-size: 40px; color: var(--accent); } .gnum small { margin-left: 2px; }
+  .gbar { position: relative; height: 16px; border-radius: 99px; background: var(--paper); overflow: visible; }
+  .gbar span { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #c9714a, #9c4424); }
+  .gbar i { position: absolute; top: 18px; width: 0; height: 0; margin-left: -7px; border: 7px solid transparent; border-bottom-color: var(--ink); transform: translateY(-14px) rotate(180deg); }
+  .goal .sec-h span { white-space: normal; }
+  /* ---- 今月の1冊 ---- */
+  .pickm { margin-top: 10px; }
+  .picks { display: flex; flex-wrap: wrap; gap: 10px 8px; padding: 4px 2px 10px; }
+  .pk { position: relative; flex: none; width: 74px; height: 74px; padding: 0; border: 0; border-radius: 8px; background: none; }
+  .pk img, .pk .ph { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; display: block; background: var(--line); opacity: .85; }
+  .pk.on img { opacity: 1; box-shadow: 0 0 0 3px #e8c15a, 0 4px 12px rgba(160,110,20,.5); }
+  .pk i { position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%); white-space: nowrap; font-style: normal; font-size: 10px; font-weight: 800;
+    color: #5c3a12; background: #f3d38a; border-radius: 999px; padding: 1px 6px; }
+  .bk.pick { box-shadow: 0 0 0 2px #e8c15a, 0 0 14px rgba(232,193,90,.75), 1px 0 1px rgba(0,0,0,.55); }
+  .bk .bk-crown { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); font-size: 13px; z-index: 2; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
+  /* ---- 更新が止まったとき ---- */
+  .stale { margin: 10px 16px 0; padding: 12px 14px; border-radius: 12px; background: #fde4dc; color: #7a2a14; border: 2px solid #d9785a; font-size: calc(15px * var(--fs)); line-height: 1.6; }
+  .stale b { font-size: calc(17px * var(--fs)); }
+  .memory h3 { margin: 0 0 4px; }
 </style>
 </head>
 <body>
@@ -590,7 +707,7 @@
     <h1>きくきろく</h1>
     <div class="updated" id="updated"></div>
   </div>
-  <button class="fontbtn" id="fontbtn">文字 大きく</button>
+  <div class="hbtns"><button class="nightbtn" id="nightbtn">☀️ 自動</button><button class="fontbtn" id="fontbtn">文字 大きく</button></div>
 </header>
 <nav class="tabs" role="tablist">
   <button role="tab" data-tab="week" aria-selected="true">今週</button>
@@ -599,7 +716,9 @@
   <button role="tab" data-tab="trend" aria-selected="false">傾向</button>
   <button role="tab" data-tab="shelf" aria-selected="false">本棚</button>
 </nav>
+<div id="stalebox"></div>
 <main id="main"></main>
+<div class="cardov" id="cardov" role="dialog" aria-modal="true"></div>
 
 <div class="sheet" id="sheet" role="dialog" aria-modal="true">
   <div class="sheet-top"><button class="close" id="close">‹ もどる</button></div>
@@ -765,6 +884,7 @@ function renderWeek() {
     ${isThis ? newsHtml() : ""}
     ${hasDaily ? weekChart(days) : ""}
     ${cards || `<div class="empty">${weekStart < firstDay ? "この週の本の記録はありません<br><small>（" + esc(jp(DATA.tracking_since, true)) + "から記録しています）</small>" : isThis ? "今週はまだ聴いていません" : "この週は聴いていません"}</div>`}
+    ${isThis ? memoryHtml() : ""}
     ${isThis ? recoHtml() : ""}`;
   document.getElementById("prev").onclick = () => { weekStart = addDays(weekStart, -7); renderWeek(); };
   document.getElementById("next").onclick = () => { weekStart = addDays(weekStart, 7); renderWeek(); };
@@ -916,6 +1036,7 @@ function renderSum() {
   }).join("");
 
   document.getElementById("main").innerHTML = `
+    ${sumYear === Number(todayJST().slice(0, 4)) ? goalHtml() : ""}
     <div class="yearchips">${years.map(y => `<button data-y="${y}" aria-pressed="${y === sumYear}">${y}年</button>`).join("")}</div>
     <div class="panel">
       <h3>${sumYear}年</h3>
@@ -935,6 +1056,8 @@ function renderSum() {
       </div>
     </div>
     ${calendarHtml(sumYear)}
+    ${pickHtml()}
+    ${badgesHtml()}
     ${seriesHtml ? `<div class="section-title">シリーズ</div>${seriesHtml}` : ""}`;
   document.querySelectorAll("[data-y]").forEach(b => b.onclick = () => { sumYear = Number(b.dataset.y); renderSum(); });
 }
@@ -1164,14 +1287,15 @@ function bookEl(b, dateLabel, opt = {}) {
     + (!b.finished && b.percent > 0 ? `<i class="tab" style="top:${Math.round((1 - b.percent / 100) * (H - 30)) + 8}px" aria-hidden="true"></i>` : "");
   const label = `${b.title}${n.stars ? `、★${n.stars}` : ""}${n.memo ? "、メモあり" : ""}`;
   const author = !flat && W >= 28 && (b.authors || [])[0] ? `<span class="bk-a">${esc(b.authors[0])}</span>` : "";
-  return `<button class="bk ${flat ? "flat" : ""} ${opt.lean ? "lean" : ""}" data-book="${esc(b.asin)}" aria-label="${esc(label)}"
+  const picked = !flat && isPicked(b.asin);
+  return `<button class="bk ${flat ? "flat" : ""} ${opt.lean ? "lean" : ""} ${picked ? "pick" : ""}" data-book="${esc(b.asin)}" aria-label="${esc(label)}"
     data-cv="${esc(smallCover(head.cover))}" data-x="${5 + (h % 30)}"
     style="width:${W}px;height:${H}px;--bg:${esc(sp.bg)};--fg:${esc(sp.fg)};--foil:${esc(sp.foil)}">
     <span class="bk-art"></span>
     <span class="bk-panel"><span class="bk-t">${esc(cleanTitle(b.title))}</span>${author}</span>
     ${vol && !isNew ? `<span class="bk-vol ${vol.length >= 2 ? "v2" : ""}">${esc(vol)}</span>` : !flat && !isNew && W >= 27 && dateLabel ? `<span class="bk-d">${esc(dateLabel)}</span>` : ""}
     ${!flat && isNew ? `<span class="bk-obi"><span>新着</span></span>` : ""}
-    <span class="bk-light"></span>${extras}</button>`;
+    <span class="bk-light"></span>${extras}${picked ? `<span class="bk-crown" aria-hidden="true">👑</span>` : ""}</button>`;
 }
 
 let coverObserver = null;
@@ -1314,7 +1438,8 @@ function bookPages(b) {
     `<h4>わたしの評価とメモ</h4>
       <div class="stars">${[1, 2, 3, 4, 5].map(i => `<span class="${i <= n.stars ? "" : "off"}">★</span>`).join("")}</div>
       <p class="memo">${n.memo ? esc(n.memo) : "まだメモはありません。"}</p>
-      <button class="btn" data-edit="${esc(b.asin)}">★とメモを書く・直す</button>`,
+      <button class="btn" data-edit="${esc(b.asin)}">★とメモを書く・直す</button>
+      <a class="btn" style="background:#e8731a;text-decoration:none;margin-left:6px" href="${audibleUrl(b.asin)}" target="_blank" rel="noopener">Audibleで聴く</a>`,
     `<h4>聴いた日</h4>${days.length ? `<div class="days">${days.map(d => `<span>${jpShort(d)}</span>`).join("")}</div>`
       : `<p>${esc(jp(DATA.tracking_since, true))}から記録しています。この本はまだ記録がありません。</p>`}
       <p style="margin-top:22px;color:#8a7458">— おわり —</p>`,
@@ -1468,9 +1593,10 @@ function recoHtml() {
   const r = recommendations();
   if (!r.length) return "";
   return `<div class="panel reco"><h3>次に聴くなら</h3><div class="hint">まだ聴いていない本から選びました</div>
-    ${r.map(({ b, why }) => `<button class="nrow" data-asin="${esc(b.asin)}">
+    ${r.map(({ b, why }) => `<div class="nitem"><button class="nrow" data-asin="${esc(b.asin)}">
       ${b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : `<span class="ph"></span>`}
-      <span class="t"><b>${esc(b.title)}</b><small>${why}</small></span></button>`).join("")}</div>`;
+      <span class="t"><b>${esc(b.title)}</b><small>${why}</small></span></button>
+      <a class="nlink" href="${audibleUrl(b.asin)}" target="_blank" rel="noopener">Audibleで聴く ›</a></div>`).join("")}</div>`;
 }
 
 // ---- シリーズの新刊のお知らせ ----
@@ -1491,10 +1617,11 @@ function newsHtml() {
   const n = seriesNews();
   if (!n.length) return "";
   return `<div class="news"><h3>シリーズの新しい巻が出ています</h3>
-    ${n.map(({ id, sr, v, rel, upcoming }) => `<button class="nrow" data-series="${esc(id)}">
+    ${n.map(({ id, sr, v, rel, upcoming }) => `<div class="nitem"><button class="nrow" data-series="${esc(id)}">
       ${v.cover ? `<img src="${esc(v.cover)}" alt="" loading="lazy">` : `<span class="ph"></span>`}
       <span class="t"><b>${esc(cleanTitle(v.title || ""))}</b>
-      <small>${esc(sr.title)}${v.sequence ? `　${esc(v.sequence)}巻` : ""}</small>${rel ? `<small><em>${esc(jp(rel))}${upcoming ? " 発売予定" : " 発売"}</em></small>` : ""}</span></button>`).join("")}</div>`;
+      <small>${esc(sr.title)}${v.sequence ? `　${esc(v.sequence)}巻` : ""}</small>${rel ? `<small><em>${esc(jp(rel))}${upcoming ? " 発売予定" : " 発売"}</em></small>` : ""}</span></button>
+      <a class="nlink" href="${audibleUrl(v.asin)}" target="_blank" rel="noopener">Audibleで見る ›</a></div>`).join("")}</div>`;
 }
 
 // ---- 聴いた日カレンダー ----
@@ -1568,8 +1695,9 @@ function wrapSlides(y) {
   const days = y === Number(todayJST().slice(0, 4)) ? daysBetween(`${y}-01-01`, todayJST()) + 1 : 365;
   const cov = (b, i = 0) => b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy" style="--i:${i}">` : "";
   const S = [];
+  S.push(openingHtml(y));
   S.push(`<div class="kick">${y}年の</div><h2>きくきろく<br>${y}</h2><p>今年聴いた本を、ふりかえってみましょう。</p>
-    <div class="mos">${done.slice(-24).map((b, i) => cov(b, i)).join("")}</div>`);
+    <div class="rain">${done.slice(-30).map((b, i) => cov(b, i)).join("")}</div>`);
   S.push(`<div class="kick">今年 聴き終えた本は</div><div class="huge"><span class="cnt" data-to="${done.length}">${done.length}</span><small>冊</small></div>
     ${totalMin ? `<div class="kick" style="margin-top:26px">聴いた時間は</div><div class="huge"><span class="cnt" data-to="${Math.round(totalMin / 60)}">${Math.round(totalMin / 60)}</span><small>時間</small></div>
     <p>1日あたり、およそ <b>${Math.round(totalMin / days)}分</b>。${totalMin >= 1440 ? `まる <b>${Math.floor(totalMin / 1440)}日</b>以上、物語の中にいたことになります。` : ""}</p>` : ""}`);
@@ -1601,20 +1729,190 @@ function wrapSlides(y) {
   const starred = done.filter(b => note(b.asin).stars).sort((a, b) => note(b.asin).stars - note(a.asin).stars).slice(0, 3);
   if (starred.length) S.push(`<div class="kick">お気に入り</div><h2>★をつけた本</h2><ol class="top3">${starred.map((b, i) =>
       `<li><span class="rk">${i + 1}</span><span><b>${esc(b.title)}</b><small>${"★".repeat(note(b.asin).stars)}</small><div class="covs">${cov(b)}</div></span></li>`).join("")}</ol>`);
+  if (done.length >= 5) S.push(`<div class="kick">今年の本を、くるっと</div><h2>指でなでると回ります</h2>
+    <div class="carou"><div class="ring">${done.slice(-16).map(b => b.cover ? `<img src="${esc(b.cover)}" alt="">` : "").join("")}</div></div>`);
   S.push(`<div class="kick">${y}年に聴き終えた ${done.length}冊</div><div class="mos" style="max-height:54vh">${done.map((b, i) => cov(b, Math.min(i, 40))).join("")}</div>
     <p>来年も、たくさんの物語に出会えますように。</p>`);
   return S;
 }
+// ---- 今年のまとめ：派手な演出 ----
+const REDUCE = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// 効果音はなし（呼び出し側を残すための空の入れ物）
+const SFX = { ching() {}, tick() {}, whoosh() {}, boom() {}, drum() {}, fanfare() {} };
+
+function wrapTimer(fn, ms) { const id = setTimeout(fn, ms); WR.timers.push(id); return id; }
+
+// 1 オープニング（本が飛び出して開き、2026 が光る）
+function openingHtml(y) {
+  return `<div class="opening">
+    <div class="ob"><div class="ob-pages"></div><div class="ob-cover"><span>きくきろく</span><i></i></div></div>
+    <div class="ob-year">${y}</div><div class="ob-tap">押すと はじまります</div></div>`;
+}
+
+// 2 表紙の雨（上から降って、下に積もる）
+function layoutRain(slide) {
+  const box = slide.querySelector(".rain"); if (!box) return;
+  const imgs = [...box.querySelectorAll("img")], W = box.clientWidth, size = Math.max(46, Math.min(64, Math.floor(W / 6)));
+  const perRow = Math.max(1, Math.floor(W / (size * .86)));
+  imgs.forEach((im, i) => {
+    const r = Math.floor(i / perRow), c = i % perRow;
+    const h = hash(im.src || String(i));
+    const x = c * (W - size) / Math.max(1, perRow - 1) + ((h % 11) - 5);
+    im.style.width = im.style.height = size + "px";
+    im.style.left = Math.max(0, Math.min(W - size, x)) + "px";
+    im.style.bottom = (r * size * .78) + "px";
+    im.style.setProperty("--rot", ((h >> 3) % 21 - 10) + "deg");
+    im.style.setProperty("--dl", (r * .22 + (h % 9) * .05 + .2) + "s");
+    im.style.zIndex = String(r * 10 + c);
+  });
+  box.style.height = (Math.ceil(imgs.length / perRow) * size * .78 + size * .3) + "px";
+}
+
+// 3 スロットマシンの数字（止まったら光の輪）
+function slots(slide) {
+  const cnts = [...slide.querySelectorAll(".cnt")];
+  if (!cnts.length) return;
+  if (REDUCE()) return;
+  cnts.forEach((el, k) => {
+    const s = String(el.dataset.to || "0");
+    el.classList.add("slot");
+    el.innerHTML = [...s].map(d => `<span class="reel"><span class="strip">${[..."0123456789".repeat(3) + d].map(c => `<b>${c}</b>`).join("")}</span></span>`).join("");
+    const reels = [...el.querySelectorAll(".strip")];
+    reels.forEach((st, i) => {
+      const dur = 1.1 + i * .35 + k * .5;
+      st.style.transition = "none"; st.style.transform = "translateY(0)";
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        st.style.transition = `transform ${dur}s cubic-bezier(.15,.85,.25,1.04)`;
+        st.style.transform = `translateY(-${30}em)`;
+      }));
+      if (i === reels.length - 1) wrapTimer(() => { shock(el); SFX.ching(); }, dur * 1000);
+    });
+    for (let t = 0; t < 1100 + k * 500; t += 110) wrapTimer(() => SFX.tick(), t);
+  });
+}
+function shock(el) {
+  const r = el.getBoundingClientRect(), w = document.getElementById("wrap"), o = w.getBoundingClientRect();
+  const ring = document.createElement("i"); ring.className = "shock";
+  ring.style.left = (r.left - o.left + r.width / 2) + "px"; ring.style.top = (r.top - o.top + r.height / 2) + "px";
+  w.appendChild(ring); setTimeout(() => ring.remove(), 1200);
+}
+
+// 7 大きな文字が1文字ずつ跳ねて登場
+function bounceTitles(slide) {
+  if (REDUCE()) return;
+  slide.querySelectorAll("h2").forEach(h => {
+    let i = 0;
+    const walk = node => [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        for (const ch of n.textContent) { const sp = document.createElement("span"); sp.className = "ch"; sp.style.setProperty("--i", i++); sp.textContent = ch; frag.appendChild(sp); }
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1 && n.tagName !== "BR") walk(n);
+    });
+    walk(h);
+  });
+}
+
+// 6 1位発表のスポットライト（暗転 → 揺れ → スポットライト → ズーム）
+function spotlight(slide) {
+  const first = slide.querySelector(".top3 li:first-child");
+  if (!first || REDUCE()) return;
+  const w = document.getElementById("wrap");
+  const spot = document.createElement("div"); spot.className = "spot"; w.appendChild(spot);
+  wrapTimer(() => { spot.classList.add("dim"); slide.classList.add("shake"); SFX.drum(1); }, 1250);
+  wrapTimer(() => {
+    const r = first.getBoundingClientRect(), o = w.getBoundingClientRect();
+    spot.style.setProperty("--sx", (r.left - o.left + r.width / 2) + "px");
+    spot.style.setProperty("--sy", (r.top - o.top + r.height / 2) + "px");
+    spot.style.setProperty("--rx", (r.width / 2 + 40) + "px");
+    spot.style.setProperty("--ry", (r.height / 2 + 34) + "px");
+    spot.classList.add("hole"); slide.classList.remove("shake"); SFX.fanfare();
+  }, 2250);
+  wrapTimer(() => spot.classList.add("out"), 3700);
+}
+
+// 5 3Dの本の回転木馬（指でなでると回る）
+function carousel(slide) {
+  const box = slide.querySelector(".carou"); if (!box) return;
+  const ring = box.querySelector(".ring"), n = ring.children.length;
+  const size = Math.min(84, box.clientWidth / 4.4), r = Math.round(size / 2 / Math.tan(Math.PI / Math.max(3, n)) + 10);
+  [...ring.children].forEach((im, i) => { im.style.width = im.style.height = size + "px"; im.style.transform = `rotateY(${i * 360 / n}deg) translateZ(${r}px)`; });
+  box.style.setProperty("--r", r + "px");
+  let rot = 0, x0 = null, last = 0, vel = 0, raf = null;
+  const apply = () => { ring.style.transform = `translateZ(-${r * .6}px) rotateX(-12deg) rotateY(${rot}deg)`; };
+  const spin = () => { if (x0 === null) { rot += vel; vel = vel * .96 + (REDUCE() ? 0 : .12) * .04; } apply(); raf = requestAnimationFrame(spin); };
+  WR.stopCarousel = () => cancelAnimationFrame(raf);
+  vel = REDUCE() ? 0 : .12; spin();
+  box.addEventListener("pointerdown", e => { x0 = last = e.clientX; WR.dragged = false; box.setPointerCapture(e.pointerId); });
+  box.addEventListener("pointermove", e => { if (x0 === null) return; const dx = e.clientX - last; last = e.clientX; rot += dx * .5; vel = dx * .5; if (Math.abs(e.clientX - x0) > 8) WR.dragged = true; });
+  const up = () => { x0 = null; };
+  box.addEventListener("pointerup", up); box.addEventListener("pointercancel", up);
+}
+
+// 4 打ち上げ花火（最後のページ）
+function fireworks(root) {
+  if (REDUCE()) return;
+  const cv = document.createElement("canvas"); cv.className = "fw"; root.appendChild(cv);
+  const dpr = Math.min(2, devicePixelRatio || 1), W = root.clientWidth, H = root.clientHeight;
+  cv.width = W * dpr; cv.height = H * dpr; const g = cv.getContext("2d"); g.scale(dpr, dpr);
+  const colors = ["#ffd88a", "#fff3d6", "#ffb26b", "#f3c25a", "#ffe9b0", "#ff9e7a"];
+  const parts = [], rockets = [];
+  const launch = (x, ty, c) => rockets.push({ x, y: H + 10, vy: -(Math.sqrt(2 * .18 * (H - ty))), ty, c });
+  const shots = [[.3, .28], [.7, .22], [.5, .16], [.2, .35], [.8, .3], [.45, .25], [.62, .18]];
+  shots.forEach(([fx, fy], i) => wrapTimer(() => launch(W * fx, H * fy, colors[i % colors.length]), 200 + i * 520));
+  const t0 = performance.now();
+  const step = now => {
+    g.globalCompositeOperation = "destination-out"; g.fillStyle = "rgba(0,0,0,.16)"; g.fillRect(0, 0, W, H);
+    g.globalCompositeOperation = "lighter";
+    for (let i = rockets.length - 1; i >= 0; i--) {
+      const r = rockets[i]; r.y += r.vy; r.vy += .18;
+      g.fillStyle = r.c; g.beginPath(); g.arc(r.x, r.y, 2.4, 0, 7); g.fill();
+      if (r.vy >= 0 || r.y <= r.ty) {
+        rockets.splice(i, 1); SFX.boom();
+        for (let k = 0; k < 80; k++) { const a = Math.random() * 6.283, sp = 1.5 + Math.random() * 3.6;
+          parts.push({ x: r.x, y: r.y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, life: 1, c: Math.random() < .25 ? "#ffffff" : r.c }); }
+      }
+    }
+    for (let i = parts.length - 1; i >= 0; i--) {
+      const p = parts[i]; p.x += p.vx; p.y += p.vy; p.vy += .05; p.vx *= .985; p.vy *= .985; p.life -= .009;
+      if (p.life <= 0) { parts.splice(i, 1); continue; }
+      g.globalAlpha = Math.max(0, p.life); g.fillStyle = p.c; g.beginPath(); g.arc(p.x, p.y, 2.8, 0, 7); g.fill(); g.globalAlpha = 1;
+    }
+    if (now - t0 < 6500 || parts.length || rockets.length) WR.fwRaf = requestAnimationFrame(step);
+    else cv.remove();
+  };
+  WR.fwRaf = requestAnimationFrame(step);
+}
+
+function setupSlide(el) {
+  const slide = el.querySelector(".slide");
+  layoutRain(slide);
+  carousel(slide);
+  slots(slide);
+  bounceTitles(slide);
+  spotlight(slide);
+  if (slide.querySelector(".opening")) { el.classList.add("dark"); wrapTimer(() => SFX.fanfare(), 1500); } else el.classList.remove("dark");
+  if (WR.i === WR.slides.length - 1) { fireworks(el); wrapTimer(() => confetti(el), 3200); }
+}
+
 function openWrap(y, push = true) {
-  WR = { y, slides: wrapSlides(y), i: 0 };
+  WR = { y, slides: wrapSlides(y), i: 0, timers: [] };
   document.getElementById("wrap").classList.add("open");
   document.body.style.overflow = "hidden";
   drawWrap();
   if (push) history.pushState({ view: "wrap", id: String(y) }, "", location.search + "#wrap" + y);
 }
+function stopWrapFx() {
+  if (!WR) return;
+  (WR.timers || []).forEach(clearTimeout); WR.timers = [];
+  if (WR.fwRaf) cancelAnimationFrame(WR.fwRaf);
+  if (WR.stopCarousel) { WR.stopCarousel(); WR.stopCarousel = null; }
+}
 function closeWrap() {
   const el = document.getElementById("wrap");
   if (!el) return;
+  stopWrapFx();
   el.classList.remove("open"); el.innerHTML = "";
   if (WR) document.body.style.overflow = "";
   WR = null;
@@ -1642,6 +1940,7 @@ function confetti(root) {
   root.appendChild(box);
 }
 function drawWrap(dir = 0) {
+  stopWrapFx();
   const el = document.getElementById("wrap"), n = WR.slides.length;
   el.style.background = WRAP_BG[WR.i % WRAP_BG.length];
   el.innerHTML = `<div class="bars">${WR.slides.map((_, i) => `<i class="${i <= WR.i ? "on" : ""}"></i>`).join("")}</div>
@@ -1649,8 +1948,7 @@ function drawWrap(dir = 0) {
     <div class="slide ${dir > 0 ? "in-next" : dir < 0 ? "in-prev" : "in-next"}">${WR.slides[WR.i]}</div>
     <div class="whint">${WR.i < n - 1 ? `右側を押すと次へ　左側で前へ（${WR.i + 1} / ${n}）` : "最後のページです"}</div>`;
   document.getElementById("wrapX").onclick = e => { e.stopPropagation(); history.state && history.state.view === "wrap" ? history.back() : closeWrap(); };
-  countUp(el);
-  if (WR.i === n - 1) confetti(el);
+  setupSlide(el);
 }
 function wrapStep(d) { if (!WR) return; const j = WR.i + d; if (j >= 0 && j < WR.slides.length) { WR.i = j; drawWrap(d); } }
 (() => {
@@ -1659,6 +1957,7 @@ function wrapStep(d) { if (!WR) return; const j = WR.i + d; if (j >= 0 && j < WR
   el.addEventListener("pointerdown", e => { x0 = e.clientX; });
   el.addEventListener("pointerup", e => {
     if (!WR || x0 === null || e.target.closest("button")) { x0 = null; return; }
+    if (e.target.closest(".carou") && WR.dragged) { WR.dragged = false; x0 = null; return; }
     const dx = e.clientX - x0; x0 = null;
     wrapStep((Math.abs(dx) > 40 ? dx < 0 : e.clientX > innerWidth * 0.35) ? 1 : -1);
   });
@@ -1673,6 +1972,207 @@ document.addEventListener("click", e => { const w = e.target.closest("[data-wrap
 function wrapYearNow() {  // 12月〜2月は「今年（1〜2月は去年）のまとめ」を今週タブで案内
   const t = todayJST(), m = Number(t.slice(5, 7)), y = Number(t.slice(0, 4));
   return m === 12 ? y : m <= 2 ? y - 1 : null;
+}
+
+// ---- 1 Audibleで聴く ----
+function audibleUrl(asin) { return `https://www.audible.co.jp/pd/${encodeURIComponent(asin)}`; }
+function audibleBtn(asin, label = "Audibleで聴く") {
+  return `<a class="audbtn" href="${audibleUrl(asin)}" target="_blank" rel="noopener">${esc(label)} ›</a>`;
+}
+
+// ---- 3 夜のやさしい画面（自動／昼／夜） ----
+const NIGHT_MODES = ["auto", "day", "night"];
+let nightMode = (() => { try { return localStorage.getItem("kk_night") || "auto"; } catch (e) { return "auto"; } })();
+function isNightNow() { const h = Number(new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Tokyo", hour: "numeric", hour12: false }).format(new Date())) % 24; return h >= 19 || h < 6; }
+function applyNight() {
+  const on = nightMode === "night" || (nightMode === "auto" && isNightNow());
+  document.documentElement.toggleAttribute("data-night", on);
+  const b = document.getElementById("nightbtn");
+  if (b) b.textContent = { auto: on ? "🌙 自動" : "☀️ 自動", day: "☀️ 昼", night: "🌙 夜" }[nightMode];
+  const meta = document.querySelector('meta[name="theme-color"]'); if (meta) meta.content = on ? "#1c1713" : "#f5efe4";
+}
+setInterval(() => { if (nightMode === "auto") applyNight(); }, 5 * 60 * 1000);
+
+// ---- 5 ★5の本を家族に見せるカード（画像） ----
+function loadImg(src) {
+  return new Promise((ok, ng) => { const im = new Image(); im.crossOrigin = "anonymous"; im.onload = () => ok(im); im.onerror = ng; im.src = src; });
+}
+function wrapText(g, text, maxW, maxLines) {
+  const lines = []; let cur = "";
+  for (const ch of String(text)) {
+    if (ch === "\n") { lines.push(cur); cur = ""; continue; }
+    if (g.measureText(cur + ch).width > maxW) { lines.push(cur); cur = ch; } else cur += ch;
+    if (lines.length >= maxLines) break;
+  }
+  if (lines.length < maxLines && cur) lines.push(cur);
+  if (lines.length === maxLines && (lines.join("").length < String(text).replace(/\n/g, "").length)) lines[maxLines - 1] = lines[maxLines - 1].slice(0, -1) + "…";
+  return lines;
+}
+async function makeShareCard(asin) {
+  const b = DATA.books[asin], n = note(asin);
+  const W = 1080, H = 1350, c = document.createElement("canvas"); c.width = W; c.height = H;
+  const g = c.getContext("2d");
+  const grd = g.createLinearGradient(0, 0, 0, H); grd.addColorStop(0, "#f8f1e3"); grd.addColorStop(1, "#efe2c8");
+  g.fillStyle = grd; g.fillRect(0, 0, W, H);
+  g.strokeStyle = "#c9a45c"; g.lineWidth = 6; g.strokeRect(36, 36, W - 72, H - 72);
+  const mincho = '"Shippori Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif', gothic = '"BIZ UDPGothic","Hiragino Sans",sans-serif';
+  g.fillStyle = "#9c4424"; g.font = `700 40px ${gothic}`; g.textAlign = "center"; g.fillText("お気に入りの1冊", W / 2, 120);
+  try {
+    const im = await loadImg(b.cover);
+    const s = 560, x = (W - s) / 2, y = 170;
+    g.save(); g.shadowColor = "rgba(60,30,10,.35)"; g.shadowBlur = 40; g.shadowOffsetY = 16; g.drawImage(im, x, y, s, s); g.restore();
+  } catch (e) { g.fillStyle = "#e2d6c3"; g.fillRect((W - 560) / 2, 170, 560, 560); }
+  g.fillStyle = "#c98a1f"; g.font = `64px ${gothic}`; g.fillText("★".repeat(n.stars || 5), W / 2, 830);
+  g.fillStyle = "#2b2118"; g.font = `700 52px ${mincho}`;
+  wrapText(g, cleanTitle(b.title), W - 200, 2).forEach((l, i) => g.fillText(l, W / 2, 920 + i * 66));
+  g.fillStyle = "#6f655b"; g.font = `34px ${gothic}`; g.fillText((b.authors || []).join("、"), W / 2, 1060);
+  if (n.memo) {
+    g.fillStyle = "#3a2a1c"; g.font = `36px ${mincho}`;
+    wrapText(g, `「${n.memo}」`, W - 220, 3).forEach((l, i) => g.fillText(l, W / 2, 1130 + i * 50));
+  }
+  g.fillStyle = "#a08b6a"; g.font = `26px ${gothic}`; g.fillText("きくきろく", W / 2, H - 70);
+  return c;
+}
+async function openShareCard(asin) {
+  const ov = document.getElementById("cardov");
+  ov.innerHTML = `<div class="cardbox"><p>カードを作っています…</p></div>`; ov.classList.add("open");
+  try {
+    const c = await makeShareCard(asin);
+    const url = c.toDataURL("image/jpeg", .9);
+    const blob = await new Promise(r => c.toBlob(r, "image/jpeg", .9));
+    const file = new File([blob], "kikukiroku.jpg", { type: "image/jpeg" });
+    const canShare = navigator.canShare && navigator.canShare({ files: [file] });
+    ov.innerHTML = `<div class="cardbox"><img src="${url}" alt="お気に入りの1冊のカード">
+      ${canShare ? `<button class="save" id="cardShare">LINEなどで送る</button>` : `<p class="hint">画像を長押しすると保存できます</p>`}
+      <button class="close" id="cardClose">閉じる</button></div>`;
+    if (canShare) document.getElementById("cardShare").onclick = () => navigator.share({ files: [file], title: "お気に入りの1冊" }).catch(() => {});
+  } catch (e) {
+    ov.innerHTML = `<div class="cardbox"><p>カードを作れませんでした。電波のよいところでもう一度お試しください。</p><button class="close" id="cardClose">閉じる</button></div>`;
+  }
+  document.getElementById("cardClose").onclick = () => ov.classList.remove("open");
+}
+
+// ---- 6 達成バッジ ----
+function badgeList() {
+  const done = BOOKS.filter(b => b.finished);
+  const st = streaks();
+  const narr = new Set(done.flatMap(b => b.narrators || [])), auth = new Set(done.flatMap(b => b.authors || []));
+  const seriesDone = Object.values(DATA.series || {}).filter(s => s.items.length >= 2 && s.items.every(v => DATA.books[v.asin] && DATA.books[v.asin].finished)).length;
+  const perMonth = {}; done.forEach(b => { if (b.finished_at) perMonth[b.finished_at.slice(0, 7)] = (perMonth[b.finished_at.slice(0, 7)] || 0) + 1; });
+  const bestMonth = Math.max(0, ...Object.values(perMonth));
+  const longest = Math.max(0, ...done.map(b => b.length_min || 0));
+  const rated = BOOKS.filter(b => note(b.asin).stars).length;
+  const B = [];
+  const add = (id, icon, name, have, need, unit) => B.push({ id, icon, name, have, need, got: have >= need, unit });
+  [10, 50, 100, 150, 200, 300].forEach(n => add(`books${n}`, "📚", `${n}冊 聴き終えた`, done.length, n, "冊"));
+  [7, 30, 60, 100, 365].forEach(n => add(`streak${n}`, "🔥", `${n}日 続けて聴いた`, st.best, n, "日"));
+  [1, 3, 5, 10].forEach(n => add(`series${n}`, "🏁", `${n}シリーズを完走`, seriesDone, n, "シリーズ"));
+  [10, 30, 50].forEach(n => add(`narr${n}`, "🎙️", `ナレーター${n}人と出会った`, narr.size, n, "人"));
+  [10, 30, 50].forEach(n => add(`auth${n}`, "✒️", `著者${n}人の本を聴いた`, auth.size, n, "人"));
+  add("month10", "🗓️", "ひと月に10冊", bestMonth, 10, "冊");
+  add("long15", "🏔️", "15時間をこえる長い本", Math.floor(longest / 60), 15, "時間");
+  add("long20", "🗻", "20時間をこえる長い本", Math.floor(longest / 60), 20, "時間");
+  [1, 10, 30].forEach(n => add(`rate${n}`, "⭐", `★を${n}冊につけた`, rated, n, "冊"));
+  return B;
+}
+function badgesHtml() {
+  const B = badgeList(), got = B.filter(b => b.got).length;
+  return `<div class="panel"><div class="sec-h"><h3>達成バッジ</h3><span>${got} / ${B.length} こ</span></div>
+    <div class="badges">${B.map(b => `<div class="badge ${b.got ? "got" : ""}" title="${esc(b.name)}">
+      <span class="bi">${b.got ? b.icon : "🔒"}</span><span class="bn">${esc(b.name)}</span>
+      ${b.got ? "" : `<span class="bp">あと ${b.need - b.have}${b.unit}</span>`}</div>`).join("")}</div></div>`;
+}
+function checkNewBadges() {
+  const got = badgeList().filter(b => b.got);
+  let seen = null; try { seen = JSON.parse(localStorage.getItem("kk_badges_seen") || "null"); } catch (e) {}
+  if (!seen) { try { localStorage.setItem("kk_badges_seen", JSON.stringify(got.map(b => b.id))); } catch (e) {} return; }  // 初めては、今あるものを「見た」扱い
+  const fresh = got.filter(b => !seen.includes(b.id));
+  if (!fresh.length) return;
+  try { localStorage.setItem("kk_badges_seen", JSON.stringify(got.map(b => b.id))); } catch (e) {}
+  const ov = document.getElementById("cardov");
+  ov.innerHTML = `<div class="cardbox badgewin"><div class="kick">おめでとうございます</div><h2>新しいバッジ</h2>
+    ${fresh.map(b => `<div class="badge got big"><span class="bi">${b.icon}</span><span class="bn">${esc(b.name)}</span></div>`).join("")}
+    <button class="close" id="cardClose">とじる</button></div>`;
+  ov.classList.add("open");
+  confetti(ov);
+  document.getElementById("cardClose").onclick = () => { ov.classList.remove("open"); ov.querySelectorAll(".confetti").forEach(e => e.remove()); };
+}
+
+// ---- 7 今年の目標とペース ----
+function goalKey(y) { return "kk_goal_" + y; }
+function getGoal(y) {
+  try { const v = Number(localStorage.getItem(goalKey(y))); if (v > 0) return v; } catch (e) {}
+  const last = BOOKS.filter(b => b.finished_at && b.finished_at.startsWith((y - 1) + "-")).length;
+  return Math.max(12, Math.ceil((last || 50) / 10) * 10);
+}
+function goalHtml() {
+  const t = todayJST(), y = Number(t.slice(0, 4));
+  const goal = getGoal(y), done = BOOKS.filter(b => b.finished_at && b.finished_at.startsWith(y + "-")).length;
+  const dayN = daysBetween(`${y}-01-01`, t) + 1, yearDays = (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0 ? 366 : 365;
+  const pace = Math.round(done / dayN * yearDays), expect = goal * dayN / yearDays;
+  const msg = done >= goal ? "目標を達成しました！" : pace >= goal ? `このペースだと、年末には約${pace}冊。目標に届きそうです` : `このペースだと、年末には約${pace}冊。あと${goal - done}冊です`;
+  return `<div class="panel goal"><div class="sec-h"><h3>${y}年の目標</h3><span>${esc(msg)}</span></div>
+    <div class="goal-row"><button class="gbtn" data-goal="-5" aria-label="目標を5冊へらす">−</button>
+      <div class="gnum"><b>${done}</b> / ${goal}<small>冊</small></div>
+      <button class="gbtn" data-goal="5" aria-label="目標を5冊ふやす">＋</button></div>
+    <div class="gbar"><span style="width:${Math.min(100, done / goal * 100)}%"></span><i style="left:${Math.min(100, expect / goal * 100)}%" title="今日までの目安"></i></div>
+    <div class="hint" style="margin-top:6px">▲は「今日までに聴き終えていたい冊数」の目安です</div></div>`;
+}
+document.addEventListener("click", e => {
+  const gb = e.target.closest("[data-goal]"); if (!gb) return;
+  const y = Number(todayJST().slice(0, 4)), v = Math.max(5, getGoal(y) + Number(gb.dataset.goal));
+  try { localStorage.setItem(goalKey(y), String(v)); } catch (er) {}
+  renderSum();
+});
+
+// ---- 8 去年の今ごろ ----
+function memoryHtml() {
+  const t = todayJST(), out = [];
+  for (const back of [1, 2, 3]) {
+    const y = Number(t.slice(0, 4)) - back, same = `${y}${t.slice(4)}`;
+    const from = addDays(same, -3), to = addDays(same, 3);
+    const list = BOOKS.filter(b => b.finished_at && b.finished_at >= from && b.finished_at <= to);
+    if (list.length) out.push({ back, list });
+  }
+  if (!out.length) return "";
+  const { back, list } = out[0];
+  return `<div class="panel memory"><h3>${back}年前の今ごろ</h3><div class="hint">${back}年前のこの時期に、聴き終えていた本です</div>
+    ${list.slice(0, 3).map(b => `<button class="nrow" data-asin="${esc(b.asin)}">
+      ${b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : `<span class="ph"></span>`}
+      <span class="t"><b>${esc(b.title)}</b><small>${esc(jp(b.finished_at, true))}に聴き終えました${note(b.asin).stars ? `　${"★".repeat(note(b.asin).stars)}` : ""}</small></span></button>`).join("")}</div>`;
+}
+
+// ---- 9 今月の1冊（スプレッドシートの星とメモの仕組みに「pick-年-月」で保存） ----
+function pickKey(m) { return "pick-" + m; }
+function pickOf(m) { const n = NOTES[pickKey(m)]; return n && n.memo && DATA.books[n.memo] ? n.memo : null; }
+function isPicked(asin) { return Object.keys(NOTES).some(k => k.startsWith("pick-") && NOTES[k].memo === asin); }
+function pickHtml() {
+  const t = todayJST(), months = [];
+  for (let i = 0; i < 3; i++) { const d = new Date(Date.UTC(Number(t.slice(0, 4)), Number(t.slice(5, 7)) - 1 - i, 1)); months.push(d.toISOString().slice(0, 7)); }
+  const rows = months.map(m => {
+    const list = BOOKS.filter(b => b.finished_at && b.finished_at.startsWith(m)).sort((a, b) => a.finished_at.localeCompare(b.finished_at));
+    if (!list.length) return "";
+    const chosen = pickOf(m);
+    return `<div class="pickm"><div class="cal-h">${Number(m.slice(5))}月<small>${chosen ? "選びました（押すと選び直せます）" : "いちばん心に残った本を押してください"}</small></div>
+      <div class="picks">${list.map(b => `<button class="pk ${chosen === b.asin ? "on" : ""}" data-pick="${m}" data-pasin="${esc(b.asin)}" aria-label="${esc(b.title)}">
+        ${b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : `<span class="ph"></span>`}${chosen === b.asin ? `<i>今月の1冊</i>` : ""}</button>`).join("")}</div></div>`;
+  }).join("");
+  if (!rows) return "";
+  return `<div class="panel"><div class="sec-h"><h3>今月の1冊</h3><span>本棚で特別な装丁になります</span></div>${rows}</div>`;
+}
+document.addEventListener("click", async e => {
+  const pk = e.target.closest("[data-pick]"); if (!pk) return;
+  const m = pk.dataset.pick, asin = pk.dataset.pasin;
+  try { await saveNote(pickKey(m), 0, asin); } catch (er) {}
+  renderSum();
+});
+
+// ---- 10 更新が止まったときのお知らせ ----
+function staleHtml() {
+  if (!DATA.updated_at) return "";
+  const days = daysBetween(DATA.updated_at, todayJST());
+  if (days < 2) return "";
+  return `<div class="stale"><b>記録の更新が ${days}日 止まっています</b><br>Audibleとのつながりが切れたかもしれません。家族に「きくきろくが止まってる」と伝えてください。</div>`;
 }
 
 // ---- 詳細（本・シリーズ） ----
@@ -1712,7 +2212,9 @@ function openBook(asin, push = true) {
       <textarea class="memo" id="memo" maxlength="1000" placeholder="感想や、覚えておきたいことを書けます">${esc(n.memo)}</textarea>
       <button class="save" id="save">保存する</button>
       <div class="saved-msg" id="savedmsg"></div>
+      ${n.stars === 5 ? `<button class="sharebtn" data-card="${esc(asin)}">家族に見せるカードを作る</button>` : ""}
     </div>
+    ${audibleBtn(asin)}
 
     <dl>
       ${row("著者", nameLinks(b.authors))}
@@ -1786,6 +2288,8 @@ document.getElementById("close").onclick = () => history.state && history.state.
 window.addEventListener("popstate", e => openView(e.state));
 
 document.addEventListener("click", e => {
+  const cd = e.target.closest("[data-card]");
+  if (cd) return openShareCard(cd.dataset.card);
   const sp = e.target.closest("[data-book]");
   if (sp) return openFlip(sp.dataset.book);
   const ed = e.target.closest("[data-edit]");
@@ -1836,9 +2340,16 @@ document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => setTab(b.
 
 document.getElementById("updated").textContent = DATA.updated_at ? `${jp(DATA.updated_at)} 更新` : "まだデータがありません";
 applyZoom();
+applyNight();
+document.getElementById("nightbtn").onclick = () => {
+  nightMode = NIGHT_MODES[(NIGHT_MODES.indexOf(nightMode) + 1) % NIGHT_MODES.length];
+  try { localStorage.setItem("kk_night", nightMode); } catch (e) {}
+  applyNight();
+};
+document.getElementById("stalebox").innerHTML = staleHtml();
 history.replaceState(null, "", location.pathname + location.search);
 setTab("week");
-loadNotes();
+loadNotes().then(checkNewBadges);
 </script>
 </body>
 </html>
