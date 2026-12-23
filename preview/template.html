@@ -626,8 +626,6 @@
   .ring { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d; }
   .ring img { position: absolute; left: 0; top: 0; translate: -50% -50%; object-fit: cover; border-radius: 6px; box-shadow: 0 8px 20px rgba(0,0,0,.45); backface-visibility: hidden; }
   .fw { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
-  .wrap .snd { position: absolute; top: calc(env(safe-area-inset-top) + 22px); left: 12px; z-index: 3; font: inherit; font-size: 15px; font-weight: 700;
-    color: #fff8f0; background: rgba(0,0,0,.25); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 8px 14px; }
   @media (prefers-reduced-motion: reduce) {
     .ob, .ob-cover, .ob-year, .ob-tap, .rain img, .slide h2 .ch { animation: none !important; }
     .ob-cover { transform: rotateY(-165deg); }
@@ -1661,34 +1659,8 @@ function wrapSlides(y) {
 // ---- 今年のまとめ：派手な演出 ----
 const REDUCE = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// 効果音（音声ファイルなし。その場で合成。最初はオフ）
-const SFX = {
-  on: (() => { try { return localStorage.getItem("kk_wrap_sound") === "1"; } catch (e) { return false; } })(),
-  ctx: null,
-  ac() { if (!this.ctx) { const C = window.AudioContext || window.webkitAudioContext; if (C) this.ctx = new C(); } if (this.ctx && this.ctx.state === "suspended") this.ctx.resume(); return this.ctx; },
-  tone(freq, t0, dur, type = "sine", vol = .18) {
-    const c = this.ac(); if (!c) return;
-    const o = c.createOscillator(), g = c.createGain();
-    o.type = type; o.frequency.value = freq; o.connect(g); g.connect(c.destination);
-    const t = c.currentTime + t0;
-    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .02); g.gain.exponentialRampToValueAtTime(.001, t + dur);
-    o.start(t); o.stop(t + dur + .05);
-  },
-  noise(t0, dur, vol = .2, lp = 800) {
-    const c = this.ac(); if (!c) return;
-    const buf = c.createBuffer(1, Math.floor(c.sampleRate * dur), c.sampleRate), d = buf.getChannelData(0);
-    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length);
-    const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
-    f.type = "lowpass"; f.frequency.value = lp; s.buffer = buf; s.connect(f); f.connect(g); g.connect(c.destination);
-    const t = c.currentTime + t0; g.gain.setValueAtTime(vol, t); s.start(t);
-  },
-  ching() { if (!this.on) return; [523, 659, 784, 1047].forEach((f, i) => this.tone(f, i * .05, .9, "triangle", .14)); },
-  tick() { if (!this.on) return; this.tone(1400, 0, .04, "square", .04); },
-  whoosh() { if (!this.on) return; this.noise(0, .35, .12, 1800); },
-  boom() { if (!this.on) return; this.tone(70, 0, .6, "sine", .35); this.noise(0, .5, .25, 500); this.noise(.12, .6, .08, 4000); },
-  drum(dur) { if (!this.on) return; for (let t = 0; t < dur; t += .06) this.noise(t, .05, .09 + t / dur * .12, 900); },
-  fanfare() { if (!this.on) return; [[392, 0], [523, .15], [659, .3], [784, .45], [1047, .7]].forEach(([f, t]) => this.tone(f, t, .7, "triangle", .15)); },
-};
+// 効果音はなし（呼び出し側を残すための空の入れ物）
+const SFX = { ching() {}, tick() {}, whoosh() {}, boom() {}, drum() {}, fanfare() {} };
 
 function wrapTimer(fn, ms) { const id = setTimeout(fn, ms); WR.timers.push(id); return id; }
 
@@ -1893,18 +1865,10 @@ function drawWrap(dir = 0) {
   const el = document.getElementById("wrap"), n = WR.slides.length;
   el.style.background = WRAP_BG[WR.i % WRAP_BG.length];
   el.innerHTML = `<div class="bars">${WR.slides.map((_, i) => `<i class="${i <= WR.i ? "on" : ""}"></i>`).join("")}</div>
-    <button class="snd" id="wrapSnd">${SFX.on ? "🔊 音あり" : "🔇 音なし"}</button>
     <button class="x" id="wrapX">閉じる ✕</button>
     <div class="slide ${dir > 0 ? "in-next" : dir < 0 ? "in-prev" : "in-next"}">${WR.slides[WR.i]}</div>
     <div class="whint">${WR.i < n - 1 ? `右側を押すと次へ　左側で前へ（${WR.i + 1} / ${n}）` : "最後のページです"}</div>`;
   document.getElementById("wrapX").onclick = e => { e.stopPropagation(); history.state && history.state.view === "wrap" ? history.back() : closeWrap(); };
-  document.getElementById("wrapSnd").onclick = e => {
-    e.stopPropagation(); SFX.on = !SFX.on;
-    try { localStorage.setItem("kk_wrap_sound", SFX.on ? "1" : "0"); } catch (er) {}
-    if (SFX.on) { SFX.ac(); SFX.ching(); }
-    e.currentTarget.textContent = SFX.on ? "🔊 音あり" : "🔇 音なし";
-  };
-  if (dir) SFX.whoosh();
   setupSlide(el);
 }
 function wrapStep(d) { if (!WR) return; const j = WR.i + d; if (j >= 0 && j < WR.slides.length) { WR.i = j; drawWrap(d); } }
