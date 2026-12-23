@@ -1181,14 +1181,14 @@
    ],
    "series": [
     {
-     "asin": "B0CP9YF7R1",
-     "title": "ぎんなみ商店街の事件簿",
-     "sequence": "白雪姫と五枚の絵"
-    },
-    {
      "asin": "B0H2KZ19PX",
      "title": "From GOAT Vol.3",
      "sequence": ""
+    },
+    {
+     "asin": "B0CP9YF7R1",
+     "title": "ぎんなみ商店街の事件簿",
+     "sequence": "白雪姫と五枚の絵"
     }
    ],
    "genres": [
@@ -1966,14 +1966,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGZ3KK3Q",
-     "title": "時計館の殺人",
-     "sequence": "下"
-    },
-    {
      "asin": "B0GGHGZ34J",
      "title": "｢館｣シリーズ",
      "sequence": ""
+    },
+    {
+     "asin": "B0GGZ3KK3Q",
+     "title": "時計館の殺人",
+     "sequence": "下"
     }
    ],
    "genres": [
@@ -4718,12 +4718,12 @@
    }
   },
   "B0BCVW5LVB": {
-   "started": "2025-06-14",
-   "started_before_tracking": false,
+   "started": null,
+   "started_before_tracking": true,
    "listened_days": [
     "2025-06-14"
    ],
-   "finished_at": "2026-12-13",
+   "finished_at": "2025-06-14",
    "first_seen": "2026-12-13",
    "asin": "B0BCVW5LVB",
    "title": "[3巻] 憧れの作家は人間じゃありませんでした3",
@@ -4802,12 +4802,12 @@
    }
   },
   "B0CYBCT2XP": {
-   "started": "2025-05-29",
-   "started_before_tracking": false,
+   "started": null,
+   "started_before_tracking": true,
    "listened_days": [
     "2025-05-29"
    ],
-   "finished_at": "2026-12-13",
+   "finished_at": "2025-05-29",
    "first_seen": "2026-12-13",
    "asin": "B0CYBCT2XP",
    "title": "[10巻] 准教授・高槻彰良の推察10 帰る家は何処に",
@@ -4845,12 +4845,12 @@
    "last_listened": "2025-05-29"
   },
   "B0CJBK3Z9P": {
-   "started": "2025-05-24",
-   "started_before_tracking": false,
+   "started": null,
+   "started_before_tracking": true,
    "listened_days": [
     "2025-05-24"
    ],
-   "finished_at": "2026-12-13",
+   "finished_at": "2025-05-24",
    "first_seen": "2026-12-13",
    "asin": "B0CJBK3Z9P",
    "title": "[番外編2巻] 准教授・高槻彰良の推察EX2",
@@ -5013,12 +5013,12 @@
    }
   },
   "B0BXR3VDYX": {
-   "started": "2025-05-09",
-   "started_before_tracking": false,
+   "started": null,
+   "started_before_tracking": true,
    "listened_days": [
     "2025-05-09"
    ],
-   "finished_at": "2026-12-13",
+   "finished_at": "2025-05-09",
    "first_seen": "2026-12-13",
    "asin": "B0BXR3VDYX",
    "title": "[番外編] 准教授・高槻彰良の推察EX",
