@@ -709,6 +709,96 @@
   .stale { margin: 10px 16px 0; padding: 12px 14px; border-radius: 12px; background: #fde4dc; color: #7a2a14; border: 2px solid #d9785a; font-size: calc(15px * var(--fs)); line-height: 1.6; }
   .stale b { font-size: calc(17px * var(--fs)); }
   .memory h3 { margin: 0 0 4px; }
+
+  /* ---- 1 タブを画面の下に ---- */
+  body { padding-bottom: calc(env(safe-area-inset-bottom) + 92px); }
+  .tabs { position: fixed; top: auto; bottom: 0; left: 0; right: 0; z-index: 15; gap: 2px; padding: 6px 6px calc(env(safe-area-inset-bottom) + 6px);
+    border-top: 1px solid var(--line); border-bottom: 0; background: color-mix(in srgb, var(--paper) 94%, transparent);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 -4px 14px rgba(60,40,20,.08); }
+  .tabs button { display: flex; flex-direction: column; align-items: center; gap: 2px; border: 0; border-radius: 14px; background: none;
+    padding: 6px 0 5px; font-size: min(13px, 3.4vw); font-weight: 700; color: var(--sub); }
+  .tabs button svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .tabs button[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); border: 0; }
+  :root[data-night] .tabs button { background: none; color: var(--sub); }
+  :root[data-night] .tabs button[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+  :root[data-night] .tabs { background: color-mix(in srgb, var(--paper) 94%, transparent); }
+  /* ---- 2 いま聴いている本 ---- */
+  .now { display: flex; gap: 16px; align-items: center; background: linear-gradient(135deg, var(--card), var(--accent-soft)); border: 1px solid var(--line);
+    border-radius: 20px; padding: 16px; margin: 6px 0 14px; box-shadow: 0 6px 18px rgba(120,60,20,.12); }
+  .now .ncov { flex: none; width: 112px; height: 112px; border-radius: 10px; object-fit: cover; box-shadow: 0 6px 16px rgba(0,0,0,.25); background: var(--line); }
+  .now .nt { min-width: 0; flex: 1; }
+  .now .nk { font-size: calc(13px * var(--fs)); color: var(--accent); font-weight: 700; }
+  .now .nti { font-size: calc(18px * var(--fs)); font-weight: 700; line-height: 1.35; margin: 2px 0;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .now .nau { font-size: calc(13px * var(--fs)); color: var(--sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .now .bar { height: 12px; margin-top: 8px; }
+  .now .nleft { font-size: calc(14px * var(--fs)); color: var(--sub); margin-top: 4px; }
+  .now .nbtns { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  .now .nbtns a, .now .nbtns button { font: inherit; font-weight: 700; font-size: calc(15px * var(--fs)); border-radius: 999px; padding: 9px 16px; text-decoration: none; }
+  .now .nbtns a { background: #e8731a; color: #fff; }
+  .now .nbtns button { background: var(--card); color: var(--ink); border: 2px solid var(--line); }
+  /* ---- 8 押したときの手ごたえ ---- */
+  .card, .nrow, .tabs button, .save, .wrapbtn, .audbtn, .chips button, .yearchips button, .gbtn, .link, .srow, .badge, .pk, .now .nbtns a, .now .nbtns button, .sharebtn, .more, .close {
+    transition: transform .12s ease, background-color .2s ease; }
+  .card:active, .nrow:active, .srow:active, .pk:active { transform: scale(.975); }
+  .tabs button:active, .save:active, .wrapbtn:active, .audbtn:active, .chips button:active, .yearchips button:active, .gbtn:active, .link:active,
+  .now .nbtns a:active, .now .nbtns button:active, .sharebtn:active, .close:active { transform: scale(.94); }
+  /* ---- 9 詳細画面が下から出る ---- */
+  .sheet { display: block; visibility: hidden; transform: translateY(100%); transition: transform .32s cubic-bezier(.2,.8,.2,1), visibility 0s linear .32s;
+    border-radius: 18px 18px 0 0; top: env(safe-area-inset-top); box-shadow: 0 -10px 30px rgba(0,0,0,.25); }
+  .sheet.open { visibility: visible; transform: translateY(var(--drag, 0px)); transition: transform .32s cubic-bezier(.2,.8,.2,1), visibility 0s; }
+  .sheet.dragging { transition: none; }
+  .sheet-top { padding-top: 14px; border-radius: 18px 18px 0 0; touch-action: none; }
+  .sheet-top::before { content: ""; display: block; width: 44px; height: 5px; border-radius: 3px; background: var(--line); margin: -4px auto 10px; }
+  /* ---- 10 表紙がふわっと表示（読み込み中は淡く光る枠） ---- */
+  @keyframes shimmer { from { background-position: -160px 0; } to { background-position: 160px 0; } }
+  img.cover, .nrow img, .big-cover, .srow img, .pk img, .now .ncov {
+    opacity: 0; transition: opacity .45s ease, transform .45s ease; transform: scale(.98);
+    background: linear-gradient(90deg, var(--line) 0, color-mix(in srgb, var(--line) 50%, #fff) 50%, var(--line) 100%) 0 0 / 320px 100%; animation: shimmer 1.2s linear infinite; }
+  img.ld { opacity: 1 !important; transform: none; animation: none; }
+  .pk.on img.ld { opacity: 1; }
+  @media (prefers-reduced-motion: reduce) {
+    .sheet, .sheet.open { transition: none; }
+    img.cover, .nrow img, .big-cover, .srow img, .pk img, .now .ncov { transition: none; animation: none; }
+    .card:active, .nrow:active, .srow:active, .pk:active, .tabs button:active { transform: none; }
+  }
+
+  /* ---- 背表紙：表紙の色から作る装丁＋表紙の窓＋種類で作り分け ---- */
+  .bk.s2 { background-color: var(--bg); overflow: visible; }
+  .s2-top, .s2-bot { position: absolute; left: 0; right: 0; background: var(--band); pointer-events: none; }
+  .s2-top { top: 0; height: 12%; border-bottom: 1.5px solid var(--foil); border-radius: 2px 2px 0 0; }
+  .s2-bot { bottom: 0; height: 14%; border-top: 1.5px solid var(--foil); }
+  .s2-body { position: absolute; left: 0; right: 0; top: 12%; bottom: 14%; display: flex; flex-direction: column; align-items: center;
+    padding: 8px 0 6px; gap: 6px; overflow: hidden; }
+  .s2-t { writing-mode: vertical-rl; font-family: var(--mincho); font-weight: 700; font-size: 13px; line-height: 1; letter-spacing: .06em; color: var(--fg);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1 1 0; min-height: 0; width: 1.2em; }
+  .s2-t.lbl { flex: 0 1 auto; max-height: calc(100% - 40px); background: #efe4c8; color: #2a1d12; border-radius: 2px; padding: 5px 1px;
+    box-shadow: inset 0 0 0 1px rgba(110,79,23,.45); width: auto; }
+  .s2-win { flex: none; width: calc(100% - 6px); aspect-ratio: 1; border: 1.5px solid var(--foil); border-radius: 2px;
+    background: var(--band) center / cover no-repeat; box-shadow: 0 1px 3px rgba(0,0,0,.5); }
+  .s2-dot { flex: none; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+  .s2-foot { position: absolute; left: 0; right: 0; bottom: 0; height: 14%; display: flex; align-items: center; justify-content: center; }
+  .s2-foot .bk-vol, .s2-foot .bk-d { position: static; transform: none; }
+  .s2-foot .bk-d { text-shadow: none; }
+  /* シリーズ：おそろいの斜めの柄 */
+  .k-series .s2-top, .k-series .s2-bot {
+    background: repeating-linear-gradient(45deg, var(--band) 0 4px, color-mix(in srgb, var(--band) 68%, #000) 4px 8px); }
+  /* 長い本：布張り＋金の枠＋背バンド */
+  .k-hard { background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.05) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(0,0,0,.08) 0 1px, transparent 1px 3px); }
+  .k-hard .s2-top, .k-hard .s2-bot { background: transparent; }
+  .k-hard .s2-top::after, .k-hard .s2-bot::before { content: ""; position: absolute; left: 0; right: 0; height: 3px;
+    background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(255,255,255,.25), rgba(0,0,0,.35)); }
+  .k-hard .s2-top::after { bottom: 4px; } .k-hard .s2-bot::before { top: 4px; }
+  .s2-frame { position: absolute; left: 3px; right: 3px; top: calc(12% + 3px); bottom: calc(14% + 3px); border: 1px solid var(--foil); border-radius: 2px; opacity: .85; pointer-events: none; }
+  /* 平積み：帯は左右の端、題名は横書き */
+  .bk.s2.flat .s2-top { top: 0; bottom: 0; left: 0; right: auto; width: 12%; height: auto; border: 0; border-right: 1.5px solid var(--foil); }
+  .bk.s2.flat .s2-bot { top: 0; bottom: 0; right: 0; left: auto; width: 14%; height: auto; border: 0; border-left: 1.5px solid var(--foil); }
+  .bk.s2.flat .s2-body { top: 0; bottom: 0; left: 12%; right: 14%; flex-direction: row; justify-content: center; padding: 0 6px; }
+  .bk.s2.flat .s2-t { writing-mode: horizontal-tb; width: auto; height: auto; font-size: 11px; display: flex; align-items: center; }
+  .bk.s2.flat .s2-foot { top: 0; bottom: 0; left: auto; right: 0; width: 14%; height: auto; }
+  .bk.s2.flat .s2-foot { display: none; }
+  :root[data-night] .s2-win { filter: brightness(.92); }
 </style>
 </head>
 <body>
@@ -720,11 +810,11 @@
   <div class="hbtns"><button class="nightbtn" id="nightbtn">☀️ 自動</button><button class="fontbtn" id="fontbtn">文字 大きく</button></div>
 </header>
 <nav class="tabs" role="tablist">
-  <button role="tab" data-tab="week" aria-selected="true">今週</button>
-  <button role="tab" data-tab="all" aria-selected="false">これまで</button>
-  <button role="tab" data-tab="sum" aria-selected="false">まとめ</button>
-  <button role="tab" data-tab="trend" aria-selected="false">傾向</button>
-  <button role="tab" data-tab="shelf" aria-selected="false">本棚</button>
+  <button role="tab" data-tab="week" aria-selected="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>今週</span></button>
+  <button role="tab" data-tab="all" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M5 5.5h3v13H5zM10.5 5.5h3v13h-3zM16 6l2.8-.7 3 12.6-2.8.7z"/></svg><span>これまで</span></button>
+  <button role="tab" data-tab="sum" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span>まとめ</span></button>
+  <button role="tab" data-tab="trend" aria-selected="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 6"/></svg><span>傾向</span></button>
+  <button role="tab" data-tab="shelf" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M3 20h18M3 13h18M5 13V5h3v8M9.5 13V7h3v6M14 13l1.5-7 2.9.6L17 13M5 20v-5h3v5M10 20v-4h3v4"/></svg><span>本棚</span></button>
 </nav>
 <div id="stalebox"></div>
 <main id="main"></main>
@@ -891,6 +981,7 @@ function renderWeek() {
       <button id="next" aria-label="次の週" ${isThis ? "disabled" : ""}>›</button>
     </div>
     ${isThis && wrapYearNow() ? `<div class="wrapbanner"><button class="wrapbtn" data-wrap="${wrapYearNow()}">きくきろく ${wrapYearNow()}（今年のまとめ）を見る</button></div>` : ""}
+    ${isThis ? nowHtml() : ""}
     ${isThis ? newsHtml() : ""}
     ${hasDaily ? weekChart(days) : ""}
     ${cards || `<div class="empty">${weekStart < firstDay ? "この週の本の記録はありません<br><small>（" + esc(jp(DATA.tracking_since, true)) + "から記録しています）</small>" : isThis ? "今週はまだ聴いていません" : "この週は聴いていません"}</div>`}
@@ -1282,28 +1373,41 @@ function bookDims(b) {
   const W = Math.max(18, Math.min(40, Math.round((b.length_min || 480) / 24)));
   return { w: W, h: H };
 }
+function spineKind(b) {
+  if (seriesKey(b)) return "k-series";
+  const m = b.length_min || 480;
+  return m < 420 ? "k-bunko" : m > 720 ? "k-hard" : "k-std";
+}
 function bookEl(b, dateLabel, opt = {}) {
-  const head = seriesHead(b);  // シリーズは代表の巻の色と絵でそろえる
+  const head = seriesHead(b);  // シリーズは代表の巻の色でそろえる
   const h = hash(head.asin), d = bookDims(b);
-  const sp = head.spine || { bg: SPINE_COLORS[h % SPINE_COLORS.length], fg: "#f3e7cc", foil: "#d9b46a" };
+  const sp0 = head.spine || {};
+  const sp = { bg: sp0.bg || SPINE_COLORS[h % SPINE_COLORS.length], fg: sp0.fg || "#f3e7cc", foil: sp0.foil || "#d9b46a",
+    band: sp0.band || "rgba(0,0,0,.28)", accent: sp0.accent || "#d9b46a" };
   const seqRaw = seriesKey(b) ? String((b.series[0] || {}).sequence || "") : "";
   const vol = /^(\d{1,3}(\.\d)?|[上中下前後])$/.test(seqRaw) ? seqRaw : "";
   const n = note(b.asin);
   const flat = !!opt.flat;
   const W = flat ? Math.round(d.h * 0.7) : d.w, H = flat ? Math.max(14, Math.round(d.w * 0.8)) : d.h;
   const isNew = b.purchase_date && daysBetween(b.purchase_date, todayJST()) <= 21;
+  const kind = spineKind(b);
   const extras = flat ? "" : (n.stars ? `<i class="rib s${n.stars}" aria-hidden="true"></i>` : "")
     + (n.memo ? `<i class="slip" aria-hidden="true"></i>` : "")
     + (!b.finished && b.percent > 0 ? `<i class="tab" style="top:${Math.round((1 - b.percent / 100) * (H - 30)) + 8}px" aria-hidden="true"></i>` : "");
   const label = `${b.title}${n.stars ? `、★${n.stars}` : ""}${n.memo ? "、メモあり" : ""}`;
-  const author = !flat && W >= 28 && (b.authors || [])[0] ? `<span class="bk-a">${esc(b.authors[0])}</span>` : "";
   const picked = !flat && isPicked(b.asin);
-  return `<button class="bk ${flat ? "flat" : ""} ${opt.lean ? "lean" : ""} ${picked ? "pick" : ""}" data-book="${esc(b.asin)}" aria-label="${esc(label)}"
-    data-cv="${esc(smallCover(head.cover))}" data-x="${5 + (h % 30)}"
-    style="width:${W}px;height:${H}px;--bg:${esc(sp.bg)};--fg:${esc(sp.fg)};--foil:${esc(sp.foil)}">
-    <span class="bk-art"></span>
-    <span class="bk-panel"><span class="bk-t">${esc(cleanTitle(b.title))}</span>${author}</span>
-    ${vol && !isNew ? `<span class="bk-vol ${vol.length >= 2 ? "v2" : ""}">${esc(vol)}</span>` : !flat && !isNew && W >= 27 && dateLabel ? `<span class="bk-d">${esc(dateLabel)}</span>` : ""}
+  const title = esc(cleanTitle(b.title));
+  const foot = vol && !isNew ? `<span class="bk-vol ${vol.length >= 2 ? "v2" : ""}">${esc(vol)}</span>`
+    : !flat && !isNew && W >= 27 && dateLabel ? `<span class="bk-d">${esc(dateLabel)}</span>` : "";
+  const body = flat
+    ? `<span class="s2-body"><span class="s2-t">${title}</span></span>`
+    : `<span class="s2-body"><span class="s2-t ${kind === "k-bunko" ? "lbl" : ""}">${title}</span>
+        ${b.cover ? `<span class="s2-win" data-cv="${esc(smallCover(b.cover))}"></span>` : `<span class="s2-dot"></span>`}</span>`;
+  return `<button class="bk s2 ${kind} ${flat ? "flat" : ""} ${opt.lean ? "lean" : ""} ${picked ? "pick" : ""}" data-book="${esc(b.asin)}" aria-label="${esc(label)}"
+    style="width:${W}px;height:${H}px;--bg:${esc(sp.bg)};--fg:${esc(sp.fg)};--foil:${esc(sp.foil)};--band:${esc(sp.band)};--accent:${esc(sp.accent)}">
+    <span class="s2-top"></span><span class="s2-bot"></span>${kind === "k-hard" && !flat ? `<span class="s2-frame"></span>` : ""}
+    ${body}
+    <span class="s2-foot">${foot}</span>
     ${!flat && isNew ? `<span class="bk-obi"><span>新着</span></span>` : ""}
     <span class="bk-light"></span>${extras}${picked ? `<span class="bk-crown" aria-hidden="true">👑</span>` : ""}</button>`;
 }
@@ -1311,12 +1415,9 @@ function bookEl(b, dateLabel, opt = {}) {
 let coverObserver = null;
 function watchCovers(root) {
   if (coverObserver) coverObserver.disconnect();
-  const load = el => {
+  const load = el => {  // 表紙の窓に、見えたときだけ表紙を読み込む
     const u = el.dataset.cv; if (!u) return;
-    const art = el.querySelector(".bk-art");
-    art.style.backgroundImage = `url("${u}")`;
-    art.style.backgroundPosition = el.classList.contains("flat") ? `center ${el.dataset.x}%` : `${el.dataset.x}% 0`;
-    if (el.classList.contains("flat")) art.style.backgroundSize = "100% auto";
+    el.style.backgroundImage = `url("${u}")`;
     el.removeAttribute("data-cv");
   };
   if (!("IntersectionObserver" in window)) return root.querySelectorAll("[data-cv]").forEach(load);
@@ -2185,6 +2286,40 @@ function staleHtml() {
   return `<div class="stale"><b>記録の更新が ${days}日 止まっています</b><br>Audibleとのつながりが切れたかもしれません。家族に「きくきろくが止まってる」と伝えてください。</div>`;
 }
 
+
+// ---- いま聴いている本（今週タブのいちばん上） ----
+function nowHtml() {
+  const b = BOOKS.filter(x => !x.finished && x.percent > 0).sort((a, c) => (c.last_listened || "").localeCompare(a.last_listened || ""))[0];
+  if (!b) return "";
+  const left = b.length_min ? Math.round(b.length_min * (1 - b.percent / 100)) : 0;
+  return `<div class="now">
+    ${b.cover ? `<img class="ncov" src="${esc(b.cover)}" alt="">` : `<span class="ncov"></span>`}
+    <div class="nt"><div class="nk">いま聴いている本</div>
+      <div class="nti">${esc(b.title)}</div><div class="nau">${esc((b.authors || []).join("、"))}</div>
+      <div class="bar"><span style="width:${Math.round(b.percent)}%"></span></div>
+      <div class="nleft">${Math.round(b.percent)}%${left ? `　あと約${esc(length(left))}` : ""}</div>
+      <div class="nbtns"><a href="${audibleUrl(b.asin)}" target="_blank" rel="noopener">続きを聴く ›</a><button data-asin="${esc(b.asin)}">くわしく</button></div>
+    </div></div>`;
+}
+
+// ---- 表紙がふわっと表示 ----
+document.addEventListener("load", e => { if (e.target.tagName === "IMG") e.target.classList.add("ld"); }, true);
+document.addEventListener("error", e => { if (e.target.tagName === "IMG") { e.target.classList.add("ld"); e.target.style.visibility = "hidden"; } }, true);
+
+// ---- 詳細画面：上の帯を下になでると閉じる ----
+(() => {
+  const sheet = document.getElementById("sheet"), top = sheet.querySelector(".sheet-top");
+  let y0 = null, dy = 0;
+  top.addEventListener("pointerdown", e => { if (e.target.closest("button")) return; y0 = e.clientY; dy = 0; sheet.classList.add("dragging"); top.setPointerCapture(e.pointerId); });
+  top.addEventListener("pointermove", e => { if (y0 === null) return; dy = Math.max(0, e.clientY - y0); sheet.style.setProperty("--drag", dy + "px"); });
+  const end = () => {
+    if (y0 === null) return;
+    y0 = null; sheet.classList.remove("dragging"); sheet.style.setProperty("--drag", "0px");
+    if (dy > 90) document.getElementById("close").click();
+  };
+  top.addEventListener("pointerup", end); top.addEventListener("pointercancel", end);
+})();
+
 // ---- 詳細（本・シリーズ） ----
 function row(label, value) { return value ? `<div><dt>${label}</dt><dd>${value}</dd></div>` : ""; }
 function nameLinks(names) { return (names || []).map(n => `<button class="link" data-search="${esc(n)}">${esc(n)}</button>`).join(""); }
@@ -2198,6 +2333,7 @@ function showSheet(html, state, push) {
 }
 function closeSheet() {
   document.getElementById("sheet").classList.remove("open");
+  document.getElementById("sheet").style.setProperty("--drag", "0px");
   document.body.style.overflow = "";
 }
 
