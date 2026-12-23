@@ -559,8 +559,6 @@
   .wrap .whint { position: absolute; bottom: calc(env(safe-area-inset-bottom) + 18px); left: 0; right: 0; text-align: center; font-size: 13px; opacity: .75; }
 
   /* ---- 今年のまとめ：動き ---- */
-  @keyframes wrapBg { from { background-position: 0% 0%; } to { background-position: 100% 100%; } }
-  .wrap { background-size: 220% 220% !important; animation: wrapBg 14s ease-in-out infinite alternate; }               /* 7 背景がゆっくり動く */
   @keyframes inNext { from { opacity: 0; transform: perspective(900px) translateX(60px) rotateY(-12deg); } to { opacity: 1; transform: none; } }
   @keyframes inPrev { from { opacity: 0; transform: perspective(900px) translateX(-60px) rotateY(12deg); } to { opacity: 1; transform: none; } }
   .slide.in-next { animation: inNext .55s cubic-bezier(.2,.7,.2,1) both; transform-origin: left center; }             /* 5 ページのめくり方 */
@@ -581,7 +579,7 @@
     animation: fall var(--d, 3s) linear var(--w, 0s) forwards; }
   @keyframes fall { to { transform: translate3d(var(--x, 0px), 110vh, 0) rotate(var(--r, 540deg)); opacity: .9; } }
   @media (prefers-reduced-motion: reduce) {
-    .wrap, .slide.in-next, .slide.in-prev, .slide .mos img, .slide .mbar span, .slide .top3 li, .slide .top3 li .covs img { animation: none !important; }
+    .slide.in-next, .slide.in-prev, .slide .mos img, .slide .mbar span, .slide .top3 li, .slide .top3 li .covs img { animation: none !important; }
     .confetti { display: none; }
   }
 </style>
