@@ -2278,7 +2278,7 @@ const badgeTier = b => b.special ? 4 : YEAR_TIER[b.key.split(":")[0]] || 3;
 // who＝描く猫の段階（まだ取れていないバッジは tier=0 のまま、次に会える猫を灰色で見せる）
 function medalSvg(icon, tier = 3, who = tier || 1) {
   const [y, r] = who === 4 ? [47, 17] : [45, 20], ink = MEDAL_INK[tier];
-  return `<svg class="mdl" viewBox="-62 -62 124 128" aria-hidden="true"><image href="medal-${tier || "0-" + who}.webp" x="-62" y="-62" width="124" height="128"/>
+  return `<svg class="mdl" viewBox="-62 -62 124 128" aria-hidden="true"><image href="medal-${tier || "0-" + who}.webp?v=2" x="-62" y="-62" width="124" height="128"/>
     <g transform="translate(0 ${y}) scale(${r * .024})" fill="none" stroke="${ink}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="color:${ink}">${MEDAL_ICONS[icon] || MEDAL_ICONS.secret}</g></svg>`;
 }
 
