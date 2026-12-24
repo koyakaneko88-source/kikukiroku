@@ -1239,14 +1239,14 @@
    ],
    "series": [
     {
-     "asin": "B0H2KZ19PX",
-     "title": "From GOAT Vol.3",
-     "sequence": ""
-    },
-    {
      "asin": "B0CP9YF7R1",
      "title": "ぎんなみ商店街の事件簿",
      "sequence": "白雪姫と五枚の絵"
+    },
+    {
+     "asin": "B0H2KZ19PX",
+     "title": "From GOAT Vol.3",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -5861,7 +5861,7 @@
    "purchase_date": "2026-12-21",
    "release_date": "2024-02-09",
    "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
-   "percent": 69.0,
+   "percent": 68.0,
    "finished": false,
    "last_listened": "2026-12-24",
    "spine": {
@@ -5873,7 +5873,7 @@
    }
   }
  },
- "updated_at": "2026-12-24",
+ "updated_at": "2026-12-25",
  "series": {
   "B0CNR4JMSV": {
    "asin": "B0CNR4JMSV",
@@ -6276,6 +6276,13 @@
      "title": "[12巻] 准教授・高槻彰良の推察12 破られた約束",
      "cover": "https://m.media-amazon.com/images/I/51Yon94EP5L._SL500_.jpg",
      "release_date": "2026-05-29"
+    },
+    {
+     "asin": "B0HWKHS1VY",
+     "sequence": "13",
+     "title": "[13巻] 准教授・高槻彰良の推察13 神隠しの子",
+     "cover": "https://m.media-amazon.com/images/I/51MzjCnG04L._SL500_.jpg",
+     "release_date": "2027-06-11"
     }
    ]
   },
@@ -6351,6 +6358,33 @@
      "title": "プラチナハーケン１９８０",
      "cover": "https://m.media-amazon.com/images/I/41LzKga2j4L._SL500_.jpg",
      "release_date": "2025-05-16"
+    }
+   ]
+  },
+  "B0CP9YF7R1": {
+   "asin": "B0CP9YF7R1",
+   "title": "ぎんなみ商店街の事件簿",
+   "items": [
+    {
+     "asin": "B0CP7Y1MS9",
+     "sequence": "Brother編",
+     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg",
+     "release_date": "2024-03-29"
+    },
+    {
+     "asin": "B0CP7VQX8C",
+     "sequence": "Sister編",
+     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg",
+     "release_date": "2024-03-29"
+    },
+    {
+     "asin": "B0GXHX88JP",
+     "sequence": "白雪姫と五枚の絵",
+     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
+     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
+     "release_date": "2026-04-24"
     }
    ]
   },
@@ -6487,33 +6521,6 @@
     {
      "asin": "B0GXHX88JP",
      "sequence": "",
-     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
-     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
-     "release_date": "2026-04-24"
-    }
-   ]
-  },
-  "B0CP9YF7R1": {
-   "asin": "B0CP9YF7R1",
-   "title": "ぎんなみ商店街の事件簿",
-   "items": [
-    {
-     "asin": "B0CP7Y1MS9",
-     "sequence": "Brother編",
-     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg",
-     "release_date": "2024-03-29"
-    },
-    {
-     "asin": "B0CP7VQX8C",
-     "sequence": "Sister編",
-     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg",
-     "release_date": "2024-03-29"
-    },
-    {
-     "asin": "B0GXHX88JP",
-     "sequence": "白雪姫と五枚の絵",
      "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
      "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
      "release_date": "2026-04-24"
@@ -7489,7 +7496,7 @@
    ]
   }
  },
- "series_updated": "2026-12-24",
+ "series_updated": "2026-12-25",
  "daily_minutes": {
   "2026-11-14": 78,
   "2026-11-15": 75,
@@ -7531,7 +7538,7 @@
   "2026-12-21": 76,
   "2026-12-22": 86,
   "2026-12-23": 131,
-  "2026-12-24": 125
+  "2026-12-24": 135
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -7554,7 +7561,7 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 2715
+  "2026-12": 2725
  },
  "series_item_seen": {
   "B01M06GWC4": "0000-00-00",
@@ -7750,6 +7757,7 @@
   "B0CH17X31M": "0000-00-00",
   "B0CH17RWLF": "0000-00-00",
   "B0GKN6P7Y6": "0000-00-00",
-  "B0HJCLMRRJ": "0000-00-00"
+  "B0HJCLMRRJ": "0000-00-00",
+  "B0HWKHS1VY": "2026-12-25"
  }
 }
