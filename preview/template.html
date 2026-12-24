@@ -839,6 +839,11 @@
   .nbi { width: 42px; height: 40px; font-size: 0; }
   :root[data-night] svg.mdl { filter: drop-shadow(0 2px 3px rgba(0,0,0,.5)); }
   :root[data-night] .badge.got { background: #2e261f; }
+
+  /* ---- 軽くする：画面の外の本・段・カードは、見えるまで描かない ---- */
+  .card { content-visibility: auto; contain-intrinsic-size: auto 132px; }
+  .cab-row { content-visibility: auto; contain-intrinsic-size: auto 214px; }
+  .medal { content-visibility: auto; contain-intrinsic-size: auto 96px; }
 </style>
 </head>
 <body>
@@ -2501,6 +2506,7 @@ document.addEventListener("click", async e => {
   const m = pk.dataset.pick, asin = pk.dataset.pasin;
   try { await saveNote(pickKey(m), 0, asin); } catch (er) {}
   renderSum();
+  checkNewBadges();
 });
 
 // ---- 10 更新が止まったときのお知らせ ----
@@ -2619,6 +2625,7 @@ function openBook(asin, push = true) {
       const r = await saveNote(asin, stars, document.getElementById("memo").value.trim());
       msg.className = "saved-msg ok";
       msg.textContent = r === "local" ? "このiPhoneに保存しました" : "保存しました ✓";
+      setTimeout(checkNewBadges, 600);  // ★やメモでバッジが取れていたら、その場でお祝い
     } catch (e) {
       msg.className = "saved-msg ng";
       msg.textContent = "保存できませんでした。電波のよいところでもう一度押してください";
