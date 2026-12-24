@@ -2269,77 +2269,17 @@ const MEDAL_ICONS = {
   "secret-star5": '<path d="M0 -16l5 10 11 1.5-8 7.5 2 11L0 9l-10 5 2-11-8-7.5 11-1.5z"/><path d="M-20 -20l2 5M20 -20l-2 5M-24 2h5M24 2h-5M-14 20l3-4M14 20l-3-4"/>',
   secret: '<path d="M-9 -8c0-7 5-12 11-12s10 4 10 10c0 8-10 9-10 16v2"/><circle cx="2" cy="16" r="2.2"/>',
 };
-const MEDAL_TIER = [  // 0=まだ, 1=銅, 2=銀, 3=金, 4=虹
-  { hi: "#efeae1", mid: "#cbc3b6", lo: "#958c7e", rim: ["#d8d1c5", "#8f877a"], ink: "#7d7466" },
-  { hi: "#f6d2ad", mid: "#c47f44", lo: "#8a5524", rim: ["#e9b07c", "#6e4019"], ink: "#4e2a10" },
-  { hi: "#ffffff", mid: "#c4c7cd", lo: "#7d8086", rim: ["#eef0f3", "#6b6e74"], ink: "#33373e" },
-  { hi: "#fff3b0", mid: "#e2b43a", lo: "#a37a0c", rim: ["#f7dd7a", "#8c650a"], ink: "#5c3f08" },
-  { hi: "#ffffff", mid: "#f3d9f2", lo: "#b9a7e8", rim: ["#f7dd7a", "#8c650a"], ink: "#4a2f66", rainbow: true },
-];
-function medalDefs() {
-  return `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-    ${MEDAL_TIER.map((t, i) => `
-      <radialGradient id="mf${i}" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="${t.hi}"/><stop offset=".55" stop-color="${t.mid}"/><stop offset="1" stop-color="${t.lo}"/></radialGradient>
-      <linearGradient id="mr${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${t.rim[0]}"/><stop offset="1" stop-color="${t.rim[1]}"/></linearGradient>`).join("")}
-    <linearGradient id="mrain" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb3b3"/><stop offset=".25" stop-color="#ffe08a"/><stop offset=".5" stop-color="#b6ec9a"/><stop offset=".75" stop-color="#9ad8f3"/><stop offset="1" stop-color="#c9a8f5"/></linearGradient>
-  ${Object.keys(CATS).map(k => `<g id="catf-${k}">${catFace(k)}</g><g id="catfs-${k}">${catFace(k, true)}</g>`).join("")}
-  </defs></svg>`;
-}
-// ---- うちの3匹をモデルにしたイラスト（写真は使わない） ----
-const CAT_HEAD = "M-37 -2C-38 -26 -22 -35 0 -35S38 -26 37 -2C36 22 20 34 0 34S-36 22 -37 -2Z";
-const CAT_EAR_L = "M-36 -10L-35 -55Q-34 -58 -31 -56L-7 -32Z", CAT_EAR_R = "M36 -10L35 -55Q34 -58 31 -56L7 -32Z";
-const CATS = {
-  hachi: { base: "#fbf8f2", ear: "#2a2728", inner: "#8f7478", line: "#2a2728", eye: "#b9c451", lid: 4,
-    marks: `<path fill="#2a2728" d="M-46 -62H3V-24C-2 -21 -5 -15 -7 -9C-16 -13 -30 -10 -46 -3Z"/>
-      <path fill="#2a2728" d="M2 -62H46V13C37 19 24 18 13 10C7 4 6 -8 4 -17L2 -24Z"/>` },
-  mike: { base: "#a67f55", ear: "#8d6a45", inner: "#dba79a", line: "#4a3524", eye: "#bdb84c", lid: 0,
-    marks: `<path fill="#d58f4c" d="M-46 2C-34 -4 -26 6 -20 18L-46 30ZM46 2C34 -4 26 6 20 18L46 30Z"/>
-      <path fill="#fbf8f2" d="M-3 -27Q0 -31 3 -27C4 -14 6 -6 11 4C20 9 24 18 22 40H-22C-24 18 -20 9 -11 4C-6 -6 -4 -14 -3 -27Z"/>
-      <path fill="none" stroke="#3a2a1d" stroke-width="3.2" stroke-linecap="round" d="M-8 -33L-7 -22M8 -33L7 -22M-16 -32L-13 -20M16 -32L13 -20M-24 -28L-20 -19M24 -28L20 -19M-37 4L-28 5M37 4L28 5M-36 12L-28 11M36 12L28 11"/>` },
-  cha: { base: "#e3a355", ear: "#e3a355", inner: "#f2bfb0", line: "#8a5a2a", eye: "#b98d3e", lid: 0,
-    marks: `<path fill="#fdfaf4" d="M-5 -36H5C6 -22 9 -10 16 5C26 4 34 3 46 4V46H-46V4C-34 3 -26 4 -16 5C-9 -10 -6 -22 -5 -36Z"/>
-      <path fill="none" stroke="#c9833a" stroke-width="2.6" stroke-linecap="round" d="M-13 -31L-12 -22M13 -31L12 -22M-21 -28L-18 -20M21 -28L18 -20M-37 -6L-29 -6M37 -6L29 -6"/>` },
-};
-function catFace(k, short = false) {
-  const c = CATS[k], id = "cat-" + k + (short ? "s" : "");
-  // まぶたは、目そのものを上から切り取って表す（毛の模様に重ならない）
-  const eye = x => `<g transform="translate(${x} -1)"><clipPath id="${id}e${x < 0 ? "l" : "r"}"><rect x="-11" y="${-11 + c.lid * 1.3}" width="22" height="24"/></clipPath>
-    <g clip-path="url(#${id}e${x < 0 ? "l" : "r"})"><ellipse rx="7.6" ry="8" fill="${c.eye}" stroke="#2a211b" stroke-width="1.8"/><ellipse rx="3.6" ry="5.8" fill="#17120f"/><circle cx="1.8" cy="-2" r="1.7" fill="#fff"/></g>
-    ${c.lid ? `<path d="M-8.4 ${-10.5 + c.lid * 1.3}H8.4" stroke="${x < 0 ? "#2a211b" : "#5a5254"}" stroke-width="2" stroke-linecap="round"/>` : ""}</g>`;
-  const w = short ? [40, 40, 39] : [53, 54, 51];
-  const wh = `M-27 13L-${w[0]} 9M-27 18L-${w[1]} 19M-26 23L-${w[2]} 29M27 13L${w[0]} 9M27 18L${w[1]} 19M26 23L${w[2]} 29`;
-  return `<clipPath id="${id}"><path d="${CAT_HEAD}"/></clipPath>
-    <g stroke="${c.line}" stroke-width="1.6" stroke-linejoin="round" fill="${c.ear}"><path d="${CAT_EAR_L}"/><path d="${CAT_EAR_R}"/></g>
-    <path d="M-31 -20L-31 -47L-15 -32ZM31 -20L31 -47L15 -32Z" fill="${c.inner}"/>
-    <path d="${CAT_HEAD}" fill="${c.base}"/><g clip-path="url(#${id})">${c.marks}</g>
-    <path d="${CAT_HEAD}" fill="none" stroke="${c.line}" stroke-width="1.8"/>
-    ${eye(-16)}${eye(16)}
-    <path d="M-4.6 10Q0 8 4.6 10Q3 15 0 16Q-3 15 -4.6 10Z" fill="#ec9aa0" stroke="#b9666d" stroke-width=".8"/>
-    <path d="M0 16V19M0 19Q-4 24 -9 21M0 19Q4 24 9 21" fill="none" stroke="#6b5148" stroke-width="1.6" stroke-linecap="round"/>
-    <path d="${wh}" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>
-    <path d="${wh}" stroke="#8d8078" stroke-width="${short ? 1.5 : 1}" stroke-linecap="round"/>`;
-}
+// 札に描く絵柄の色（0=まだ, 1=銅, 2=銀, 3=金, 4=虹）
+const MEDAL_INK = ["#7d7466", "#4e2a10", "#33373e", "#5c3f08", "#4a2f66"];
 // 段階ごとの担当：銅＝キジ三毛、銀＝茶白、金＝白黒、虹＝3匹いっしょ
-const TIER_CATS = [null, ["mike"], ["cha"], ["hachi"], ["hachi", "mike", "cha"]];
+// 猫と土台は水彩風の絵（assets/medal-*.webp）。絵柄だけを上に重ねる
 const YEAR_TIER = { y10: 1, yAuth: 1, y30: 2, yStreak: 2, ygoal: 3, y12: 3 };  // 今年のバッジは難しさで銅・銀・金
 const badgeTier = b => b.special ? 4 : YEAR_TIER[b.key.split(":")[0]] || 3;
 // who＝描く猫の段階（まだ取れていないバッジは tier=0 のまま、次に会える猫を灰色で見せる）
 function medalSvg(icon, tier = 3, who = tier || 1) {
-  const t = MEDAL_TIER[tier] || MEDAL_TIER[0], body = MEDAL_ICONS[icon] || MEDAL_ICONS.secret;
-  const face = t.rainbow ? "url(#mrain)" : `url(#mf${tier})`, use = k => `<use href="#catf-${k}"/>`;
-  const gray = tier ? "" : ' style="filter:grayscale(1)" opacity=".5"';
-  const tag = (y, r) => `<circle cy="${y}" r="${r}" fill="url(#mr${tier})" stroke="#fffaf0" stroke-width="2"/><circle cy="${y}" r="${r - 3.5}" fill="${face}"/>
-    <g transform="translate(0 ${y}) scale(${r * .024})" fill="none" stroke="${t.ink}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="color:${t.ink}">${body}</g>`;
-  if (who === 4) {
-    const spots = [["hachi", 0, -30], ["mike", -30, 20], ["cha", 30, 20]];
-    const ring = (r, fill) => spots.map(([, x, y]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}"/>`).join("");
-    return `<svg class="mdl" viewBox="-62 -62 124 128" aria-hidden="true">
-      ${ring(31, `url(#mr${tier})`)}<path d="M0 -20L-26 26H26Z" fill="url(#mr${tier})"/>${ring(27, face)}
-      <g${gray}>${spots.map(([k, x, y]) => `<g transform="translate(${x} ${y + 1}) scale(.54)"><use href="#catfs-${k}"/></g>`).join("")}</g>${tag(47, 17)}</svg>`;
-  }
-  return `<svg class="mdl" viewBox="-62 -62 124 128" aria-hidden="true">
-    <circle r="50" fill="url(#mr${tier})"/><circle r="44" fill="${face}"/>
-    <g${gray}><g transform="translate(0 -5) scale(.97)">${use(TIER_CATS[who][0])}</g></g>${tag(45, 20)}</svg>`;
+  const [y, r] = who === 4 ? [47, 17] : [45, 20], ink = MEDAL_INK[tier];
+  return `<svg class="mdl" viewBox="-62 -62 124 128" aria-hidden="true"><image href="medal-${tier || "0-" + who}.webp" x="-62" y="-62" width="124" height="128"/>
+    <g transform="translate(0 ${y}) scale(${r * .024})" fill="none" stroke="${ink}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="color:${ink}">${MEDAL_ICONS[icon] || MEDAL_ICONS.secret}</g></svg>`;
 }
 
 // ---- 6 達成バッジ（育つバッジ・今年のバッジ・ひみつのバッジ） ----
@@ -2793,7 +2733,6 @@ function setTab(t) {
 document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => setTab(b.dataset.tab));
 
 document.getElementById("updated").textContent = DATA.updated_at ? `${jp(DATA.updated_at)} 更新` : "まだデータがありません";
-document.body.insertAdjacentHTML("afterbegin", medalDefs());
 applyZoom();
 applyNight();
 document.getElementById("nightbtn").onclick = () => {
