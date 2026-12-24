@@ -799,6 +799,46 @@
   .bk.s2.flat .s2-foot { top: 0; bottom: 0; left: auto; right: 0; width: 14%; height: auto; }
   .bk.s2.flat .s2-foot { display: none; }
   :root[data-night] .s2-win { filter: brightness(.92); }
+
+  /* ---- 育つバッジ ---- */
+  .medals { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+  .medal { display: grid; grid-template-columns: 40px minmax(0, 1fr); grid-template-rows: auto auto auto auto; column-gap: 8px; align-items: center;
+    padding: 10px; border-radius: 14px; background: var(--paper); }
+  .medal .mi { grid-row: 1 / span 4; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-size: 20px;
+    background: #ddd3c3; box-shadow: inset 0 0 0 3px #c9bda9; filter: grayscale(.2); }
+  .medal .mn { font-size: calc(13px * var(--fs)); font-weight: 700; line-height: 1.3; }
+  .medal .mt { font-size: calc(12px * var(--fs)); color: var(--sub); }
+  .medal .mp { height: 6px; border-radius: 6px; background: var(--line); overflow: hidden; margin-top: 3px; }
+  .medal .mp i { display: block; height: 100%; background: var(--accent); border-radius: 6px; }
+  .medal .mx { font-size: 11px; color: var(--sub); margin-top: 2px; }
+  .medal.t1 .mi { background: radial-gradient(circle at 35% 30%, #f3c9a0, #b87333 70%); box-shadow: inset 0 0 0 3px #8a5524; }
+  .medal.t2 .mi { background: radial-gradient(circle at 35% 30%, #ffffff, #a8a9ad 70%); box-shadow: inset 0 0 0 3px #7d7f84; }
+  .medal.t3 .mi { background: radial-gradient(circle at 35% 30%, #fff3b0, #d4a017 70%); box-shadow: inset 0 0 0 3px #a37a0c; }
+  .medal.t4 .mi { background: conic-gradient(#ff8a8a, #ffd36e, #a8e37a, #7ad3f0, #b18cf2, #ff8a8a); box-shadow: inset 0 0 0 3px rgba(255,255,255,.7), 0 0 10px rgba(255,210,120,.7); }
+  .medal.t0 .mi { filter: grayscale(1); opacity: .6; }
+  .badge.secret { background: repeating-linear-gradient(45deg, var(--paper) 0 6px, color-mix(in srgb, var(--paper) 85%, var(--line)) 6px 12px); }
+  /* ---- もう少しで取れるバッジ ---- */
+  .nb { display: grid; grid-template-columns: 34px minmax(0, 1fr) 70px; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+  .nb:first-of-type { border-top: 0; }
+  .nbi { font-size: 24px; text-align: center; }
+  .nbt { font-size: calc(15px * var(--fs)); line-height: 1.35; }
+  .nbt small { display: block; color: var(--sub); font-size: calc(13px * var(--fs)); } .nbt b { color: var(--accent); font-size: 1.15em; }
+  .nbp { height: 8px; border-radius: 8px; background: var(--line); overflow: hidden; } .nbp i { display: block; height: 100%; background: var(--accent); }
+  :root[data-night] .medal .mi { background-color: #3a3129; }
+  :root[data-night] .medal.t0 .mi { background: #3a3129; box-shadow: inset 0 0 0 3px #4d4237; }
+
+  /* ---- メダルの絵柄 ---- */
+  svg.mdl { display: block; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 2px 3px rgba(60,40,20,.25)); }
+  .medal { grid-template-columns: 56px minmax(0, 1fr); }
+  .medal .mi { width: 56px; height: 52px; border-radius: 0; background: none !important; box-shadow: none !important; filter: none; opacity: 1; }
+  .medal.t0 .mi { opacity: .75; }
+  .badge .bi { width: 56px; height: 52px; font-size: 0; filter: none; opacity: 1; }
+  .badge:not(.got) .bi { opacity: .72; }
+  .badge.got { background: var(--paper); box-shadow: inset 0 0 0 2px #e2c56a; }
+  .badge.big .bi { width: 54px; height: 58px; }
+  .nbi { width: 42px; height: 40px; font-size: 0; }
+  :root[data-night] svg.mdl { filter: drop-shadow(0 2px 3px rgba(0,0,0,.5)); }
+  :root[data-night] .badge.got { background: #2e261f; }
 </style>
 </head>
 <body>
@@ -985,6 +1025,7 @@ function renderWeek() {
     ${isThis ? newsHtml() : ""}
     ${hasDaily ? weekChart(days) : ""}
     ${cards || `<div class="empty">${weekStart < firstDay ? "この週の本の記録はありません<br><small>（" + esc(jp(DATA.tracking_since, true)) + "から記録しています）</small>" : isThis ? "今週はまだ聴いていません" : "この週は聴いていません"}</div>`}
+    ${isThis ? nextHtml(badgeDefs()) : ""}
     ${isThis ? memoryHtml() : ""}
     ${isThis ? recoHtml() : ""}`;
   document.getElementById("prev").onclick = () => { weekStart = addDays(weekStart, -7); renderWeek(); };
@@ -2163,46 +2204,230 @@ async function openShareCard(asin) {
   document.getElementById("cardClose").onclick = () => ov.classList.remove("open");
 }
 
-// ---- 6 達成バッジ ----
-function badgeList() {
+// ---- バッジの絵柄（メダル風） ----
+// お題ごとの線画（中心0,0・およそ ±24 の範囲）
+const MEDAL_ICONS = {
+  books: '<path d="M-22 18h44M-20 18V-6h9v24M-9 18V-14h9v32M2 18V-2h9v20M13 18l3-24 8 1-3 23"/><path d="M-17 -1h3M-6 -9h3M5 3h3"/>',
+  hours: '<path d="M-13 -22h26M-13 22h26M-10 -22c0 14 20 16 20 22s-20 8-20 22M10 -22c0 14-20 16-20 22s20 8 20 22"/><path d="M-5 14h10M-2 -8h4"/>',
+  streak: '<path d="M0 22c-12 0-18-8-18-17 0-9 7-13 9-22 4 5 4 9 3 13 3-3 5-7 5-12 8 6 19 14 19 23 0 9-6 15-18 15z"/><path d="M0 22c-5 0-8-4-8-8 0-4 3-7 6-10 1 3 3 5 5 6 2-2 2-4 2-6 3 3 4 6 4 10 0 4-4 8-9 8z"/>',
+  series: '<path d="M-16 22V-22"/><path d="M-16 -20h30l-6 9 6 9h-30"/><path d="M-6 -20v18M4 -20v18M-16 -11h30"/>',
+  narr: '<rect x="-8" y="-24" width="16" height="28" rx="8"/><path d="M-15 -4c0 9 7 15 15 15s15-6 15-15M0 11v10M-9 21h18M-8 -14h5M-8 -7h5"/>',
+  auth: '<path d="M-14 20l6-18 18-18 8 8-18 18z"/><path d="M-8 2l8 8M12 -12l-6 6M-14 20l-4 4"/><path d="M-20 24h22"/>',
+  favNarr: '<rect x="-14" y="-22" width="14" height="24" rx="7"/><path d="M-20 -4c0 8 6 13 13 13s13-5 13-13M-7 9v10M-14 19h14"/><path d="M14 -12c3-6 12-4 10 3-1 4-10 10-10 10s-9-6-10-10c-2-7 7-9 10-3z"/>',
+  favAuth: '<path d="M-22 -14c8-4 16-4 22 2 6-6 14-6 22-2v30c-8-4-16-4-22 2-6-6-14-6-22-2z"/><path d="M0 -12v30"/><path d="M0 -2c2-4 8-3 7 2-1 3-7 7-7 7"/>',
+  genres: '<circle r="20"/><path d="M0 -20v5M0 15v5M-20 0h5M15 0h5"/><path d="M-6 6l4-12 10-4-4 12z"/><circle r="1.5"/>',
+  nonMys: '<path d="M-16 18c0-22 14-34 34-36-2 20-14 34-34 36z"/><path d="M-16 18c8-10 16-18 26-26M-6 8h8M0 0h8M-10 13l2-8"/>',
+  oneDay: '<path d="M4 -24l-16 26h12l-6 22 18-28H0z"/>',
+  quick: '<circle cx="4" cy="4" r="17"/><path d="M4 -13v-6M-1 -19h10M4 4l7-7M17 -11l3-3"/><path d="M-26 -2h10M-28 6h12M-26 14h10"/>',
+  oldPile: '<path d="M-20 18h36M-18 18v-8h32v8M-14 10V2h26v8M-10 2v-8h22v8"/><circle cx="14" cy="-14" r="8"/><path d="M14 -18v4l3 2"/>',
+  memo: '<path d="M-18 -22h24l8 8v34h-32z"/><path d="M6 -22v8h8M-12 -8h16M-12 0h20M-12 8h14"/><path d="M8 22l14-20 4 3-14 20-6 2z"/>',
+  stars: '<path d="M0 -22l6.5 14 15 1.6-11.2 10 3.2 15L0 11 -13.5 18.6l3.2-15-11.2-10 15-1.6z"/>',
+  long: '<path d="M-24 18l14-24 8 12 8-20 18 32z"/><path d="M-2 -14l4 6 4-4M-10 -6l3 4"/>',
+  month: '<rect x="-20" y="-16" width="40" height="36" rx="4"/><path d="M-20 -6h40M-10 -22v10M10 -22v10M-12 4h6M-2 4h6M8 4h4M-12 12h6M-2 12h6"/>',
+  season: '<path d="M0 -6c-4-6-4-13 0-18 4 5 4 12 0 18zM0 -6c3-7 9-11 16-10-1 7-7 11-16 10zM0 -6c7-3 14-1 18 5-6 4-13 3-18-5zM0 -6c-7-3-14-1-18 5 6 4 13 3 18-5zM0 -6c-3-7-9-11-16-10 1 7 7 11 16 10z"/><circle cx="0" cy="-6" r="2.5"/><path d="M-18 20c6-6 12-6 18 0s12 6 18 0"/>',
+  y10: '<path d="M-20 10c-6-10-4-22 4-30M20 10c6-10 4-22-4-30M-22 0c-4 0-6-4-4-8M-20 -10c-4-1-5-5-2-8M22 0c4 0 6-4 4-8M20 -10c4-1 5-5 2-8M-10 20h20"/><text y="6" text-anchor="middle" font-size="17" font-weight="800" stroke="none" fill="currentColor">10</text>',
+  y30: '<path d="M-20 10c-6-10-4-22 4-30M20 10c6-10 4-22-4-30M-22 0c-4 0-6-4-4-8M-20 -10c-4-1-5-5-2-8M22 0c4 0 6-4 4-8M20 -10c4-1 5-5 2-8M-10 20h20"/><text y="6" text-anchor="middle" font-size="17" font-weight="800" stroke="none" fill="currentColor">30</text>',
+  ygoal: '<circle r="20"/><circle r="12"/><circle r="4"/><path d="M4 -4l16-16M14 -20h6v6"/>',
+  y12: '<rect x="-20" y="-18" width="40" height="38" rx="4"/><path d="M-20 -8h40M-10 -24v10M10 -24v10"/><path d="M-12 0h4M-2 0h4M8 0h4M-12 7h4M-2 7h4M8 7h4M-12 14h4M-2 14h4M8 14h4"/>',
+  yStreak: '<path d="M0 20c-10 0-15-7-15-14 0-8 6-11 8-18 3 4 3 7 2 10 3-2 4-6 4-10 7 5 16 11 16 18 0 8-5 14-15 14z"/><path d="M-22 22h44"/>',
+  yAuth: '<circle cx="-9" cy="-10" r="6"/><circle cx="9" cy="-10" r="6"/><path d="M-20 16c0-10 5-16 11-16s11 6 11 16M-2 16c0-10 5-16 11-16s11 6 11 16"/>',
+  newyear: '<circle cy="-6" r="10"/><path d="M-24 18l14-14 8 8 8-12 18 18z"/><path d="M0 -24v4M-14 -18l3 3M14 -18l-3 3"/>',
+  bigseries: '<path d="M-12 -20h24v10c0 9-6 15-12 15s-12-6-12-15z"/><path d="M-12 -14h-6c0 8 4 12 8 12M12 -14h6c0 8-4 12-8 12M0 5v9M-9 20h18M-6 14h12"/>',
+  picks6: '<path d="M-20 12l-2-24 10 10 12-16 12 16 10-10-2 24z"/><path d="M-20 18h40"/><circle cx="0" cy="2" r="3"/>',
+  "secret-overyear": '<path d="M0 22V2"/><circle cy="-8" r="3"/><path d="M0 -14v-8M0 -2v4M-6 -8h-8M6 -8h8M-4 -12l-6-6M4 -12l6-6M-4 -4l-6 6M4 -4l6 6"/><path d="M-20 10l-3-3M20 10l3-3M-16 18h4M12 18h4"/>',
+  "secret-two": '<path d="M-20 18V-14h14v32M-4 18V-20h14v38"/><path d="M-22 18h36"/><path d="M16 -6l3 5 5 1-4 3 1 5-5-3-5 3 1-5-4-3 5-1z"/>',
+  "secret-star5": '<path d="M0 -16l5 10 11 1.5-8 7.5 2 11L0 9l-10 5 2-11-8-7.5 11-1.5z"/><path d="M-20 -20l2 5M20 -20l-2 5M-24 2h5M24 2h-5M-14 20l3-4M14 20l-3-4"/>',
+  secret: '<path d="M-9 -8c0-7 5-12 11-12s10 4 10 10c0 8-10 9-10 16v2"/><circle cx="2" cy="16" r="2.2"/>',
+};
+const MEDAL_TIER = [  // 0=まだ, 1=銅, 2=銀, 3=金, 4=虹
+  { hi: "#efeae1", mid: "#cbc3b6", lo: "#958c7e", rim: ["#d8d1c5", "#8f877a"], ink: "#7d7466", rib: ["#a9a196", "#8a8276"] },
+  { hi: "#f6d2ad", mid: "#c47f44", lo: "#8a5524", rim: ["#e9b07c", "#6e4019"], ink: "#4e2a10", rib: ["#8f3b2a", "#6e2c1f"] },
+  { hi: "#ffffff", mid: "#c4c7cd", lo: "#7d8086", rim: ["#eef0f3", "#6b6e74"], ink: "#33373e", rib: ["#2f4a6b", "#22374f"] },
+  { hi: "#fff3b0", mid: "#e2b43a", lo: "#a37a0c", rim: ["#f7dd7a", "#8c650a"], ink: "#5c3f08", rib: ["#b8362a", "#8c261d"] },
+  { hi: "#ffffff", mid: "#f3d9f2", lo: "#b9a7e8", rim: ["#f7dd7a", "#8c650a"], ink: "#4a2f66", rib: ["#6a4bb0", "#3f8fb0"], rainbow: true },
+];
+function medalDefs() {
+  return `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    ${MEDAL_TIER.map((t, i) => `
+      <radialGradient id="mf${i}" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="${t.hi}"/><stop offset=".55" stop-color="${t.mid}"/><stop offset="1" stop-color="${t.lo}"/></radialGradient>
+      <linearGradient id="mr${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${t.rim[0]}"/><stop offset="1" stop-color="${t.rim[1]}"/></linearGradient>`).join("")}
+    <linearGradient id="mrain" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb3b3"/><stop offset=".25" stop-color="#ffe08a"/><stop offset=".5" stop-color="#b6ec9a"/><stop offset=".75" stop-color="#9ad8f3"/><stop offset="1" stop-color="#c9a8f5"/></linearGradient>
+    <filter id="memb"><feOffset dy="1.1" in="SourceAlpha" result="o"/><feFlood flood-color="#fff" flood-opacity=".55"/><feComposite in2="o" operator="in" result="h"/><feMerge><feMergeNode in="h"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs></svg>`;
+}
+function medalSvg(icon, tier = 3, cls = "") {  // 猫のメダル（耳とひげ付き）
+  const t = MEDAL_TIER[tier] || MEDAL_TIER[0], body = MEDAL_ICONS[icon] || MEDAL_ICONS.secret;
+  const inner = t.rainbow ? "#f7c9e0" : tier === 0 ? "#e2dbcf" : "#f3c2b8";
+  return `<svg class="mdl ${cls}" viewBox="-60 -58 120 112" aria-hidden="true">
+    <path d="M-40 -14L-34 -54L-6 -38z" fill="url(#mr${tier})" stroke="${t.rim[1]}" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M40 -14L34 -54L6 -38z" fill="url(#mr${tier})" stroke="${t.rim[1]}" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M-34 -22L-31 -44L-16 -35z" fill="${inner}" opacity=".9"/><path d="M34 -22L31 -44L16 -35z" fill="${inner}" opacity=".9"/>
+    <circle cy="4" r="44" fill="url(#mr${tier})"/>
+    <circle cy="4" r="37" fill="${t.rainbow ? "url(#mrain)" : `url(#mf${tier})`}"/>
+    ${t.rainbow ? `<circle cy="4" r="37" fill="url(#mf4)" opacity=".55"/>` : ""}
+    <circle cy="4" r="33" fill="none" stroke="${t.hi}" stroke-width=".9" stroke-dasharray="2 2.6" opacity=".85"/>
+    <g stroke="${t.rim[1]}" stroke-width="2" stroke-linecap="round" opacity=".85">
+      <path d="M-42 6L-58 2M-42 12L-59 12M-42 18L-58 22M42 6L58 2M42 12L59 12M42 18L58 22"/></g>
+    <g transform="translate(0 4) scale(.82)" fill="none" stroke="${t.ink}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color:${t.ink}" filter="url(#memb)">${body}</g>
+  </svg>`;
+}
+
+// ---- 6 達成バッジ（育つバッジ・今年のバッジ・ひみつのバッジ） ----
+const TIERS = ["銅", "銀", "金", "虹"];
+function badgeStats() {
   const done = BOOKS.filter(b => b.finished);
-  const st = streaks();
-  const narr = new Set(done.flatMap(b => b.narrators || [])), auth = new Set(done.flatMap(b => b.authors || []));
-  const seriesDone = Object.values(DATA.series || {}).filter(s => s.items.length >= 2 && s.items.every(v => DATA.books[v.asin] && DATA.books[v.asin].finished)).length;
-  const perMonth = {}; done.forEach(b => { if (b.finished_at) perMonth[b.finished_at.slice(0, 7)] = (perMonth[b.finished_at.slice(0, 7)] || 0) + 1; });
-  const bestMonth = Math.max(0, ...Object.values(perMonth));
-  const longest = Math.max(0, ...done.map(b => b.length_min || 0));
-  const rated = BOOKS.filter(b => note(b.asin).stars).length;
-  const B = [];
-  const add = (id, icon, name, have, need, unit) => B.push({ id, icon, name, have, need, got: have >= need, unit });
-  [10, 50, 100, 150, 200, 300].forEach(n => add(`books${n}`, "📚", `${n}冊 聴き終えた`, done.length, n, "冊"));
-  [7, 30, 60, 100, 365].forEach(n => add(`streak${n}`, "🔥", `${n}日 続けて聴いた`, st.best, n, "日"));
-  [1, 3, 5, 10].forEach(n => add(`series${n}`, "🏁", `${n}シリーズを完走`, seriesDone, n, "シリーズ"));
-  [10, 30, 50].forEach(n => add(`narr${n}`, "🎙️", `ナレーター${n}人と出会った`, narr.size, n, "人"));
-  [10, 30, 50].forEach(n => add(`auth${n}`, "✒️", `著者${n}人の本を聴いた`, auth.size, n, "人"));
-  add("month10", "🗓️", "ひと月に10冊", bestMonth, 10, "冊");
-  add("long15", "🏔️", "15時間をこえる長い本", Math.floor(longest / 60), 15, "時間");
-  add("long20", "🗻", "20時間をこえる長い本", Math.floor(longest / 60), 20, "時間");
-  [1, 10, 30].forEach(n => add(`rate${n}`, "⭐", `★を${n}冊につけた`, rated, n, "冊"));
-  return B;
+  const count = (arr) => { const m = {}; arr.forEach(k => { if (k) m[k] = (m[k] || 0) + 1; }); return m; };
+  const narrCount = count(done.flatMap(b => b.narrators || [])), authCount = count(done.flatMap(b => b.authors || []));
+  const perMonth = count(done.map(b => (b.finished_at || "").slice(0, 7)));
+  const perDay = count(done.map(b => b.finished_at));
+  const seriesFull = Object.values(DATA.series || {}).filter(s => s.items.length >= 2 && s.items.every(v => DATA.books[v.asin] && DATA.books[v.asin].finished));
+  const seasonsByYear = {};
+  done.forEach(b => { if (!b.finished_at) return; const y = b.finished_at.slice(0, 4), m = Number(b.finished_at.slice(5, 7)); (seasonsByYear[y] ||= new Set()).add(m === 12 || m <= 2 ? 3 : m <= 5 ? 0 : m <= 8 ? 1 : 2); });
+  const days = Object.keys(DAILY);
+  const totalMin = Object.values(DATA.monthly_minutes || {}).reduce((a, v) => a + v, 0);
+  return {
+    done, st: streaks(),
+    books: done.length,
+    hours: Math.floor(totalMin / 60),
+    series: seriesFull.length,
+    bigSeries: seriesFull.filter(s => s.items.length >= 10).length,
+    narr: Object.keys(narrCount).length, auth: Object.keys(authCount).length,
+    favNarr: Math.max(0, ...Object.values(narrCount)), favAuth: Math.max(0, ...Object.values(authCount)),
+    genres: new Set(done.map(b => (b.genres || []).slice(-1)[0]).filter(Boolean)).size,
+    nonMystery: done.filter(b => !(b.genres || []).join(" ").includes("ミステリー")).length,
+    oneDay: done.filter(b => b.started && b.finished_at && b.started === b.finished_at).length,
+    quick: done.filter(b => b.purchase_date && b.finished_at && daysBetween(b.purchase_date, b.finished_at) <= 3).length,
+    oldPile: done.filter(b => b.purchase_date && b.finished_at && daysBetween(b.purchase_date, b.finished_at) >= 365).length,
+    memos: BOOKS.filter(b => note(b.asin).memo).length,
+    stars: BOOKS.filter(b => note(b.asin).stars).length,
+    star5: BOOKS.filter(b => note(b.asin).stars === 5).length,
+    longest: Math.floor(Math.max(0, ...done.map(b => b.length_min || 0)) / 60),
+    bestMonth: Math.max(0, ...Object.values(perMonth)),
+    fourSeasonYears: Object.values(seasonsByYear).filter(s => s.size === 4).length,
+    twoInDay: Math.max(0, ...Object.values(perDay)),
+    newYear: days.some(d => /-01-0[123]$/.test(d)) || done.some(b => /-01-0[123]$/.test(b.finished_at || "")),
+    overYear: days.some(d => d.endsWith("-12-31") && DAILY[`${Number(d.slice(0, 4)) + 1}-01-01`]),
+    picks: Object.keys(NOTES).filter(k => k.startsWith("pick-")).length,
+  };
+}
+function badgeDefs() {
+  const S = badgeStats();
+  // [キー, 絵, 名前, 今の値, [銅,銀,金,虹], 単位]
+  const grow = [
+    ["books", "📚", "聴き終えた本", S.books, [25, 50, 100, 200], "冊"],
+    ["hours", "⏳", "聴いた時間の合計", S.hours, [100, 300, 1000, 2000], "時間"],
+    ["streak", "🔥", "続けて聴いた日数", S.st.best, [7, 30, 100, 365], "日"],
+    ["series", "🏁", "完走したシリーズ", S.series, [1, 5, 10, 20], "つ"],
+    ["narr", "🎙️", "出会ったナレーター", S.narr, [10, 30, 60, 100], "人"],
+    ["auth", "✒️", "出会った著者", S.auth, [10, 30, 60, 100], "人"],
+    ["favNarr", "💛", "推しの声（同じナレーター）", S.favNarr, [5, 10, 20, 30], "冊"],
+    ["favAuth", "📖", "推しの作家（同じ著者）", S.favAuth, [5, 10, 20, 30], "冊"],
+    ["genres", "🧭", "ジャンル探検", S.genres, [3, 5, 8, 12], "ジャンル"],
+    ["nonMys", "🌿", "ミステリー以外の本", S.nonMystery, [5, 10, 25, 50], "冊"],
+    ["oneDay", "⚡", "1日で聴き終えた本", S.oneDay, [1, 3, 10, 30], "冊"],
+    ["quick", "🏃", "買って3日以内に聴き終えた", S.quick, [5, 15, 30, 60], "冊"],
+    ["oldPile", "🗂️", "積ん読の消化（買って1年以上）", S.oldPile, [1, 5, 10, 20], "冊"],
+    ["memo", "📝", "メモを書いた本", S.memos, [1, 10, 30, 60], "冊"],
+    ["stars", "⭐", "★をつけた本", S.stars, [1, 10, 30, 60], "冊"],
+    ["long", "🏔️", "いちばん長い本", S.longest, [10, 15, 20, 30], "時間"],
+    ["month", "🗓️", "ひと月に聴き終えた冊数", S.bestMonth, [5, 10, 15, 20], "冊"],
+    ["season", "🌸", "春夏秋冬すべてで聴いた年", S.fourSeasonYears, [1, 2, 3, 5], "年"],
+  ].map(([key, icon, name, have, th, unit]) => {
+    const tier = th.filter(t => have >= t).length;  // 0=まだ, 1=銅 … 4=虹
+    return { key, icon, name, have, th, unit, tier, next: th[tier] };
+  });
+  const y = Number(todayJST().slice(0, 4));
+  const yDone = S.done.filter(b => (b.finished_at || "").startsWith(y + "-"));
+  const yMonths = new Set(yDone.map(b => b.finished_at.slice(5, 7))).size;
+  const yAuthorsBefore = new Set(S.done.filter(b => (b.finished_at || "") < `${y}-01-01`).flatMap(b => b.authors || []));
+  const yNewAuthors = new Set(yDone.flatMap(b => b.authors || []).filter(a => !yAuthorsBefore.has(a))).size;
+  let yStreak = 0, run = 0, prev = null;
+  Object.keys(DAILY).filter(d => d.startsWith(y + "-")).sort().forEach(d => { run = prev && addDays(prev, 1) === d ? run + 1 : 1; yStreak = Math.max(yStreak, run); prev = d; });
+  const goal = getGoal(y);
+  const t = todayJST(), curM = Number(t.slice(5, 7)), daysLeft = daysBetween(t, `${y}-12-31`);
+  const thisMonthDone = yDone.some(b => b.finished_at.slice(5, 7) === t.slice(5, 7));
+  const possible = {  // 今年のうちに取れる見込みがあるか（無いものは「もう少しで取れる」に出さない）
+    y12: yMonths + (12 - curM) + (thisMonthDone ? 0 : 1) >= 12,
+    yStreak: yStreak >= 30 || S.st.now + daysLeft >= 30,
+  };
+  const year = [
+    ["y10", "🎍", `${y}年に10冊`, yDone.length, 10, "冊"],
+    ["y30", "🎋", `${y}年に30冊`, yDone.length, 30, "冊"],
+    ["ygoal", "🎯", `${y}年の目標（${goal}冊）を達成`, yDone.length, goal, "冊"],
+    ["y12", "📅", `${y}年の12か月すべてで聴き終えた`, yMonths, 12, "か月"],
+    ["yStreak", "🔥", `${y}年に30日続けて聴いた`, yStreak, 30, "日"],
+    ["yAuth", "🤝", `${y}年に新しい著者10人と出会った`, yNewAuthors, 10, "人"],
+  ].map(([key, icon, name, have, need, unit]) => ({ key: `${key}:${y}`, icon, name, have, need, unit, got: have >= need, possible: possible[key] !== false }));
+  const special0 = [
+    { key: "newyear", icon: "🎌", name: "お正月に聴いた", got: S.newYear, hint: "1月1日〜3日に聴くと取れます" },
+    { key: "bigseries", icon: "🏆", name: "10巻以上のシリーズを完走", got: S.bigSeries >= 1, have: S.bigSeries, need: 1, unit: "つ" },
+    { key: "picks6", icon: "👑", name: "今月の1冊を6回えらんだ", got: S.picks >= 6, have: S.picks, need: 6, unit: "回" },
+    { key: "secret-overyear", icon: "🎆", name: "年越しをまたいで聴いた", secret: true, got: S.overYear },
+    { key: "secret-two", icon: "✌️", name: "同じ日に2冊聴き終えた", secret: true, got: S.twoInDay >= 2 },
+    { key: "secret-star5", icon: "🌟", name: "★5を10冊につけた", secret: true, got: S.star5 >= 10 },
+  ];
+  const special = special0.map(b => ({ ...b, special: true }));
+  return { grow, year, special, y };
+}
+function earnedIds(D = badgeDefs()) {
+  const ids = [];
+  D.grow.forEach(g => { for (let t = 1; t <= g.tier; t++) ids.push(`${g.key}:${t}`); });
+  D.year.forEach(b => b.got && ids.push(b.key));
+  D.special.forEach(b => b.got && ids.push(b.key));
+  return ids;
+}
+function nextBadges(D = badgeDefs(), n = 3) {
+  const c = [];
+  D.grow.forEach(g => { if (g.next && g.key !== "long") c.push({ k: g.key, t: g.tier + 1, icon: g.icon, text: `${g.name}「${TIERS[g.tier]}」`, left: g.next - g.have, unit: g.unit, r: g.have / g.next }); });
+  D.year.forEach(b => { if (!b.got && b.possible) c.push({ k: b.key.split(":")[0], t: 3, icon: b.icon, text: b.name, left: b.need - b.have, unit: b.unit, r: b.have / b.need }); });
+  D.special.forEach(b => { if (!b.got && !b.secret && b.unit) c.push({ k: b.key, t: 4, icon: b.icon, text: b.name, left: b.need - b.have, unit: b.unit, r: b.have / b.need }); });
+  return c.filter(x => x.left > 0).sort((a, b) => b.r - a.r || a.left - b.left).slice(0, n);
+}
+function nextHtml(D) {
+  const nx = nextBadges(D);
+  if (!nx.length) return "";
+  return `<div class="panel nextb"><div class="sec-h"><h3>もう少しで取れるバッジ</h3></div>
+    ${nx.map(x => `<div class="nb"><span class="nbi">${medalSvg(x.k, x.t)}</span><span class="nbt">${esc(x.text)}<small>あと <b>${x.left}</b>${esc(x.unit)}</small></span>
+      <span class="nbp"><i style="width:${Math.round(x.r * 100)}%"></i></span></div>`).join("")}</div>`;
 }
 function badgesHtml() {
-  const B = badgeList(), got = B.filter(b => b.got).length;
-  return `<div class="panel"><div class="sec-h"><h3>達成バッジ</h3><span>${got} / ${B.length} こ</span></div>
-    <div class="badges">${B.map(b => `<div class="badge ${b.got ? "got" : ""}" title="${esc(b.name)}">
-      <span class="bi">${b.got ? b.icon : "🔒"}</span><span class="bn">${esc(b.name)}</span>
-      ${b.got ? "" : `<span class="bp">あと ${b.need - b.have}${b.unit}</span>`}</div>`).join("")}</div></div>`;
+  const D = badgeDefs();
+  const tiersGot = D.grow.reduce((a, g) => a + g.tier, 0), tiersAll = D.grow.length * 4;
+  const medal = (g) => `<div class="medal t${g.tier}">
+      <span class="mi">${medalSvg(g.key, g.tier)}</span>
+      <span class="mn">${esc(g.name)}</span>
+      <span class="mt">${g.tier ? `${TIERS[g.tier - 1]}・${g.have}${esc(g.unit)}` : `${g.have}${esc(g.unit)}`}</span>
+      ${g.next ? `<span class="mp"><i style="width:${Math.min(100, Math.round(g.have / g.next * 100))}%"></i></span><span class="mx">「${TIERS[g.tier]}」まであと${g.next - g.have}${esc(g.unit)}</span>` : `<span class="mx">最高の「虹」です</span>`}
+    </div>`;
+  const simple = (b) => b.secret && !b.got
+    ? `<div class="badge secret"><span class="bi">${medalSvg("secret", 0)}</span><span class="bn">？？？</span><span class="bp">条件はひみつ</span></div>`
+    : `<div class="badge ${b.got ? "got" : ""}"><span class="bi">${medalSvg(b.key.split(":")[0], b.got ? (b.special ? 4 : 3) : 0)}</span><span class="bn">${esc(b.name)}</span>${b.got ? "" : b.hint ? `<span class="bp">${esc(b.hint)}</span>` : b.need == null ? "" : `<span class="bp">あと ${b.need - b.have}${esc(b.unit)}</span>`}</div>`;
+  return `${nextHtml(D)}
+    <div class="panel"><div class="sec-h"><h3>育つバッジ</h3><span>${tiersGot} / ${tiersAll}　銅→銀→金→虹</span></div>
+      <div class="medals">${D.grow.map(medal).join("")}</div></div>
+    <div class="panel"><div class="sec-h"><h3>${D.y}年のバッジ</h3><span>毎年1月にまっさらになります</span></div>
+      <div class="badges">${D.year.map(simple).join("")}</div></div>
+    <div class="panel"><div class="sec-h"><h3>とくべつなバッジ</h3><span>ひみつのバッジもあります</span></div>
+      <div class="badges">${D.special.map(simple).join("")}</div></div>`;
 }
 function checkNewBadges() {
-  const got = badgeList().filter(b => b.got);
-  let seen = null; try { seen = JSON.parse(localStorage.getItem("kk_badges_seen") || "null"); } catch (e) {}
-  if (!seen) { try { localStorage.setItem("kk_badges_seen", JSON.stringify(got.map(b => b.id))); } catch (e) {} return; }  // 初めては、今あるものを「見た」扱い
-  const fresh = got.filter(b => !seen.includes(b.id));
+  const D = badgeDefs(), ids = earnedIds(D);
+  let seen = null; try { seen = JSON.parse(localStorage.getItem("kk_badges_seen2") || "null"); } catch (e) {}
+  const save = () => { try { localStorage.setItem("kk_badges_seen2", JSON.stringify(ids)); } catch (e) {} };
+  if (!seen) { save(); return; }  // 初めては、今あるものを「見た」扱い（いっせいにお祝いが出ないように）
+  const fresh = ids.filter(id => !seen.includes(id));
   if (!fresh.length) return;
-  try { localStorage.setItem("kk_badges_seen", JSON.stringify(got.map(b => b.id))); } catch (e) {}
+  save();
+  const label = id => {
+    const [k, t] = id.split(":");
+    const g = D.grow.find(x => x.key === k);
+    if (g) return { icon: medalSvg(g.key, Number(t)), name: `${g.name}「${TIERS[Number(t) - 1]}」` };
+    const b = D.year.find(x => x.key === id) || D.special.find(x => x.key === id);
+    return b ? { icon: medalSvg(id.split(":")[0], b.special ? 4 : 3), name: b.name } : { icon: medalSvg("books", 3), name: id };
+  };
   const ov = document.getElementById("cardov");
   ov.innerHTML = `<div class="cardbox badgewin"><div class="kick">おめでとうございます</div><h2>新しいバッジ</h2>
-    ${fresh.map(b => `<div class="badge got big"><span class="bi">${b.icon}</span><span class="bn">${esc(b.name)}</span></div>`).join("")}
+    ${fresh.slice(0, 6).map(id => { const l = label(id); return `<div class="badge got big"><span class="bi">${l.icon}</span><span class="bn">${esc(l.name)}</span></div>`; }).join("")}
     <button class="close" id="cardClose">とじる</button></div>`;
   ov.classList.add("open");
   confetti(ov);
@@ -2485,6 +2710,7 @@ function setTab(t) {
 document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => setTab(b.dataset.tab));
 
 document.getElementById("updated").textContent = DATA.updated_at ? `${jp(DATA.updated_at)} 更新` : "まだデータがありません";
+document.body.insertAdjacentHTML("afterbegin", medalDefs());
 applyZoom();
 applyNight();
 document.getElementById("nightbtn").onclick = () => {
