@@ -867,6 +867,7 @@
   <button role="tab" data-tab="week" aria-selected="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>今週</span></button>
   <button role="tab" data-tab="all" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M5 5.5h3v13H5zM10.5 5.5h3v13h-3zM16 6l2.8-.7 3 12.6-2.8.7z"/></svg><span>これまで</span></button>
   <button role="tab" data-tab="sum" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span>まとめ</span></button>
+  <button role="tab" data-tab="badge" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M4.5 12.5V4l4.6 3.2a9.5 9.5 0 0 1 5.8 0L19.5 4v8.5a7.5 7.5 0 0 1-15 0z"/><path d="M9 12v.6M15 12v.6M10.8 15.4l1.2.9 1.2-.9"/></svg><span>バッジ</span></button>
   <button role="tab" data-tab="trend" aria-selected="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 6"/></svg><span>傾向</span></button>
   <button role="tab" data-tab="shelf" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M3 20h18M3 13h18M5 13V5h3v8M9.5 13V7h3v6M14 13l1.5-7 2.9.6L17 13M5 20v-5h3v5M10 20v-4h3v4"/></svg><span>本棚</span></button>
 </nav>
@@ -1039,7 +1040,7 @@ function renderWeek() {
     ${isThis ? newsHtml() : ""}
     ${hasDaily ? weekChart(days) : ""}
     ${cards || `<div class="empty">${weekStart < firstDay ? "この週の本の記録はありません<br><small>（" + esc(jp(DATA.tracking_since, true)) + "から記録しています）</small>" : isThis ? "今週はまだ聴いていません" : "この週は聴いていません"}</div>`}
-    ${isThis ? nextHtml(badgeDefs()) : ""}
+    ${isThis ? nextHtml(badgeDefs(), true) : ""}
     ${isThis ? memoryHtml() : ""}
     ${isThis ? recoHtml() : ""}`;
   document.getElementById("prev").onclick = () => { weekStart = addDays(weekStart, -7); renderWeek(); };
@@ -1213,10 +1214,12 @@ function renderSum() {
     </div>
     ${calendarHtml(sumYear)}
     ${pickHtml()}
-    ${badgesHtml()}
     ${seriesHtml ? `<div class="section-title">シリーズ</div>${seriesHtml}` : ""}`;
   document.querySelectorAll("[data-y]").forEach(b => b.onclick = () => { sumYear = Number(b.dataset.y); renderSum(); });
 }
+
+// ---- バッジ ----
+function renderBadge() { document.getElementById("main").innerHTML = badgesHtml(); }
 
 // ---- 傾向 ----
 let trendPeriod = "year";
@@ -2438,12 +2441,13 @@ function nextBadges(D = badgeDefs(), n = 3) {
   D.special.forEach(b => { if (!b.got && !b.secret && b.unit) c.push({ k: b.key, t: 4, icon: b.icon, text: b.name, left: b.need - b.have, unit: b.unit, r: b.have / b.need }); });
   return c.filter(x => x.left > 0).sort((a, b) => b.r - a.r || a.left - b.left).slice(0, n);
 }
-function nextHtml(D) {
+function nextHtml(D, link = false) {
   const nx = nextBadges(D);
   if (!nx.length) return "";
   return `<div class="panel nextb"><div class="sec-h"><h3>もう少しで取れるバッジ</h3></div>
     ${nx.map(x => `<div class="nb"><span class="nbi">${medalSvg(x.k, x.t)}</span><span class="nbt">${esc(x.text)}<small>あと <b>${x.left}</b>${esc(x.unit)}</small></span>
-      <span class="nbp"><i style="width:${Math.round(x.r * 100)}%"></i></span></div>`).join("")}</div>`;
+      <span class="nbp"><i style="width:${Math.round(x.r * 100)}%"></i></span></div>`).join("")}
+    ${link ? `<button class="link" data-go="badge">バッジをぜんぶ見る ›</button>` : ""}</div>`;
 }
 function badgesHtml() {
   const D = badgeDefs();
@@ -2716,6 +2720,8 @@ document.getElementById("close").onclick = () => history.state && history.state.
 window.addEventListener("popstate", e => openView(e.state));
 
 document.addEventListener("click", e => {
+  const go = e.target.closest("[data-go]");
+  if (go) return setTab(go.dataset.go);
   const cd = e.target.closest("[data-card]");
   if (cd) return openShareCard(cd.dataset.card);
   const sp = e.target.closest("[data-book]");
@@ -2757,7 +2763,7 @@ document.getElementById("fontbtn").onclick = () => {
 
 // ---- タブ ----
 let tab = "week";
-function rerender() { ({ week: renderWeek, all: renderAll, sum: renderSum, trend: renderTrend, shelf: renderShelf })[tab](); }
+function rerender() { ({ week: renderWeek, all: renderAll, sum: renderSum, badge: renderBadge, trend: renderTrend, shelf: renderShelf })[tab](); }
 function setTab(t) {
   tab = t;
   document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === t));
