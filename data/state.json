@@ -1239,14 +1239,14 @@
    ],
    "series": [
     {
-     "asin": "B0CP9YF7R1",
-     "title": "ぎんなみ商店街の事件簿",
-     "sequence": "白雪姫と五枚の絵"
-    },
-    {
      "asin": "B0H2KZ19PX",
      "title": "From GOAT Vol.3",
      "sequence": ""
+    },
+    {
+     "asin": "B0CP9YF7R1",
+     "title": "ぎんなみ商店街の事件簿",
+     "sequence": "白雪姫と五枚の絵"
     }
    ],
    "genres": [
@@ -2113,14 +2113,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGZ3KK3Q",
-     "title": "時計館の殺人",
-     "sequence": "上"
-    },
-    {
      "asin": "B0GGHGZ34J",
      "title": "｢館｣シリーズ",
      "sequence": ""
+    },
+    {
+     "asin": "B0GGZ3KK3Q",
+     "title": "時計館の殺人",
+     "sequence": "上"
     }
    ],
    "genres": [
@@ -5874,7 +5874,7 @@
    }
   }
  },
- "updated_at": "2026-12-25",
+ "updated_at": "2026-12-26",
  "series": {
   "B0CNR4JMSV": {
    "asin": "B0CNR4JMSV",
@@ -6362,33 +6362,6 @@
     }
    ]
   },
-  "B0CP9YF7R1": {
-   "asin": "B0CP9YF7R1",
-   "title": "ぎんなみ商店街の事件簿",
-   "items": [
-    {
-     "asin": "B0CP7Y1MS9",
-     "sequence": "Brother編",
-     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg",
-     "release_date": "2024-03-29"
-    },
-    {
-     "asin": "B0CP7VQX8C",
-     "sequence": "Sister編",
-     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg",
-     "release_date": "2024-03-29"
-    },
-    {
-     "asin": "B0GXHX88JP",
-     "sequence": "白雪姫と五枚の絵",
-     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
-     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
-     "release_date": "2026-04-24"
-    }
-   ]
-  },
   "B0H2KZ19PX": {
    "asin": "B0H2KZ19PX",
    "title": "From GOAT Vol.3",
@@ -6522,6 +6495,33 @@
     {
      "asin": "B0GXHX88JP",
      "sequence": "",
+     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
+     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
+     "release_date": "2026-04-24"
+    }
+   ]
+  },
+  "B0CP9YF7R1": {
+   "asin": "B0CP9YF7R1",
+   "title": "ぎんなみ商店街の事件簿",
+   "items": [
+    {
+     "asin": "B0CP7Y1MS9",
+     "sequence": "Brother編",
+     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg",
+     "release_date": "2024-03-29"
+    },
+    {
+     "asin": "B0CP7VQX8C",
+     "sequence": "Sister編",
+     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg",
+     "release_date": "2024-03-29"
+    },
+    {
+     "asin": "B0GXHX88JP",
+     "sequence": "白雪姫と五枚の絵",
      "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
      "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
      "release_date": "2026-04-24"
@@ -6988,26 +6988,6 @@
     }
    ]
   },
-  "B0GGHGZ34J": {
-   "asin": "B0GGHGZ34J",
-   "title": "｢館｣シリーズ",
-   "items": [
-    {
-     "asin": "B0GGHMGGQF",
-     "sequence": "",
-     "title": "時計館の殺人〈新装改訂版〉（上）",
-     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg",
-     "release_date": "2026-03-27"
-    },
-    {
-     "asin": "B0GGHF1SXM",
-     "sequence": "",
-     "title": "時計館の殺人〈新装改訂版〉（下）",
-     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
-     "release_date": "2026-03-27"
-    }
-   ]
-  },
   "B0GGZ3KK3Q": {
    "asin": "B0GGZ3KK3Q",
    "title": "時計館の殺人",
@@ -7022,6 +7002,26 @@
     {
      "asin": "B0GGHF1SXM",
      "sequence": "下",
+     "title": "時計館の殺人〈新装改訂版〉（下）",
+     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
+     "release_date": "2026-03-27"
+    }
+   ]
+  },
+  "B0GGHGZ34J": {
+   "asin": "B0GGHGZ34J",
+   "title": "｢館｣シリーズ",
+   "items": [
+    {
+     "asin": "B0GGHMGGQF",
+     "sequence": "",
+     "title": "時計館の殺人〈新装改訂版〉（上）",
+     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg",
+     "release_date": "2026-03-27"
+    },
+    {
+     "asin": "B0GGHF1SXM",
+     "sequence": "",
      "title": "時計館の殺人〈新装改訂版〉（下）",
      "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
      "release_date": "2026-03-27"
@@ -7497,7 +7497,7 @@
    ]
   }
  },
- "series_updated": "2026-12-25",
+ "series_updated": "2026-12-26",
  "daily_minutes": {
   "2026-11-14": 78,
   "2026-11-15": 75,
