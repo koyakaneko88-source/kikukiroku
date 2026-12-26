@@ -1239,14 +1239,14 @@
    ],
    "series": [
     {
-     "asin": "B0H2KZ19PX",
-     "title": "From GOAT Vol.3",
-     "sequence": ""
-    },
-    {
      "asin": "B0CP9YF7R1",
      "title": "ぎんなみ商店街の事件簿",
      "sequence": "白雪姫と五枚の絵"
+    },
+    {
+     "asin": "B0H2KZ19PX",
+     "title": "From GOAT Vol.3",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -2064,14 +2064,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGHGZ34J",
-     "title": "｢館｣シリーズ",
-     "sequence": ""
-    },
-    {
      "asin": "B0GGZ3KK3Q",
      "title": "時計館の殺人",
      "sequence": "下"
+    },
+    {
+     "asin": "B0GGHGZ34J",
+     "title": "｢館｣シリーズ",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -2113,14 +2113,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGZ3KK3Q",
-     "title": "時計館の殺人",
-     "sequence": "上"
-    },
-    {
      "asin": "B0GGHGZ34J",
      "title": "｢館｣シリーズ",
      "sequence": ""
+    },
+    {
+     "asin": "B0GGZ3KK3Q",
+     "title": "時計館の殺人",
+     "sequence": "上"
     }
    ],
    "genres": [
@@ -5832,9 +5832,10 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
-   "finished_at": null,
+   "finished_at": "2026-12-26",
    "first_seen": "2026-12-21",
    "asin": "B0CH18FTTS",
    "title": "[2巻] アンデッドガール・マーダーファルス　２",
@@ -5863,14 +5864,59 @@
    "release_date": "2024-02-09",
    "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
    "percent": 87.0,
-   "finished": false,
-   "last_listened": "2026-12-25",
+   "finished": true,
+   "last_listened": "2026-12-26",
    "spine": {
     "bg": "#615935",
     "fg": "#f3e7cc",
     "foil": "#d9b46a",
     "band": "#9e9e7b",
     "accent": "#4c6580"
+   }
+  },
+  "B0CH17X31M": {
+   "started": "2026-12-26",
+   "started_before_tracking": false,
+   "listened_days": [
+    "2026-12-26"
+   ],
+   "finished_at": null,
+   "first_seen": "2026-12-26",
+   "asin": "B0CH17X31M",
+   "title": "[3巻] アンデッドガール・マーダーファルス　３",
+   "subtitle": "講談社タイガ",
+   "authors": [
+    "青崎 有吾（著）",
+    "大暮 維人（イラスト）"
+   ],
+   "narrators": [
+    "坂本 悠里"
+   ],
+   "series": [
+    {
+     "asin": "B0CH1V193Y",
+     "title": "アンデッドガール・マーダーファルス",
+     "sequence": "3"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 826,
+   "cover": "https://m.media-amazon.com/images/I/61WB3DXC6uL._SL500_.jpg",
+   "purchase_date": "2026-12-26",
+   "release_date": "2024-03-22",
+   "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
+   "percent": 5.0,
+   "finished": false,
+   "last_listened": "2026-12-26",
+   "spine": {
+    "bg": "#a876a5",
+    "fg": "#f3e7cc",
+    "foil": "#d9b46a",
+    "band": "#695267",
+    "accent": "#d7d275"
    }
   }
  },
@@ -7540,7 +7586,8 @@
   "2026-12-22": 86,
   "2026-12-23": 131,
   "2026-12-24": 135,
-  "2026-12-25": 102
+  "2026-12-25": 102,
+  "2026-12-26": 125
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -7563,7 +7610,7 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 2827
+  "2026-12": 2952
  },
  "series_item_seen": {
   "B01M06GWC4": "0000-00-00",
