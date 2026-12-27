@@ -5878,7 +5878,8 @@
    "started": "2026-12-26",
    "started_before_tracking": false,
    "listened_days": [
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "finished_at": null,
    "first_seen": "2026-12-26",
@@ -5908,9 +5909,9 @@
    "purchase_date": "2026-12-26",
    "release_date": "2024-03-22",
    "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
-   "percent": 5.0,
+   "percent": 7.0,
    "finished": false,
-   "last_listened": "2026-12-26",
+   "last_listened": "2026-12-27",
    "spine": {
     "bg": "#a876a5",
     "fg": "#f3e7cc",
