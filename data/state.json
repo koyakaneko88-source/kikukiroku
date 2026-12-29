@@ -1239,14 +1239,14 @@
    ],
    "series": [
     {
-     "asin": "B0H2KZ19PX",
-     "title": "From GOAT Vol.3",
-     "sequence": ""
-    },
-    {
      "asin": "B0CP9YF7R1",
      "title": "ぎんなみ商店街の事件簿",
      "sequence": "白雪姫と五枚の絵"
+    },
+    {
+     "asin": "B0H2KZ19PX",
+     "title": "From GOAT Vol.3",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -2113,14 +2113,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGHGZ34J",
-     "title": "｢館｣シリーズ",
-     "sequence": ""
-    },
-    {
      "asin": "B0GGZ3KK3Q",
      "title": "時計館の殺人",
      "sequence": "上"
+    },
+    {
+     "asin": "B0GGHGZ34J",
+     "title": "｢館｣シリーズ",
+     "sequence": ""
     }
    ],
    "genres": [
@@ -5923,7 +5923,7 @@
    }
   }
  },
- "updated_at": "2026-12-29",
+ "updated_at": "2026-12-30",
  "series": {
   "B0CNR4JMSV": {
    "asin": "B0CNR4JMSV",
@@ -7037,26 +7037,6 @@
     }
    ]
   },
-  "B0GGZ3KK3Q": {
-   "asin": "B0GGZ3KK3Q",
-   "title": "時計館の殺人",
-   "items": [
-    {
-     "asin": "B0GGHMGGQF",
-     "sequence": "上",
-     "title": "時計館の殺人〈新装改訂版〉（上）",
-     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg",
-     "release_date": "2026-03-27"
-    },
-    {
-     "asin": "B0GGHF1SXM",
-     "sequence": "下",
-     "title": "時計館の殺人〈新装改訂版〉（下）",
-     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
-     "release_date": "2026-03-27"
-    }
-   ]
-  },
   "B0GGHGZ34J": {
    "asin": "B0GGHGZ34J",
    "title": "｢館｣シリーズ",
@@ -7071,6 +7051,26 @@
     {
      "asin": "B0GGHF1SXM",
      "sequence": "",
+     "title": "時計館の殺人〈新装改訂版〉（下）",
+     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
+     "release_date": "2026-03-27"
+    }
+   ]
+  },
+  "B0GGZ3KK3Q": {
+   "asin": "B0GGZ3KK3Q",
+   "title": "時計館の殺人",
+   "items": [
+    {
+     "asin": "B0GGHMGGQF",
+     "sequence": "上",
+     "title": "時計館の殺人〈新装改訂版〉（上）",
+     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg",
+     "release_date": "2026-03-27"
+    },
+    {
+     "asin": "B0GGHF1SXM",
+     "sequence": "下",
      "title": "時計館の殺人〈新装改訂版〉（下）",
      "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
      "release_date": "2026-03-27"
@@ -7546,7 +7546,7 @@
    ]
   }
  },
- "series_updated": "2026-12-29",
+ "series_updated": "2026-12-30",
  "daily_minutes": {
   "2026-11-14": 78,
   "2026-11-15": 75,
