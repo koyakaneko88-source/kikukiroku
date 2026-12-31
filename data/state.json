@@ -5928,7 +5928,8 @@
    "started": "2026-12-31",
    "started_before_tracking": false,
    "listened_days": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "finished_at": null,
    "first_seen": "2026-12-31",
@@ -5960,7 +5961,7 @@
    "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
    "percent": 19.0,
    "finished": false,
-   "last_listened": "2026-12-31",
+   "last_listened": "2027-01-01",
    "spine": {
     "bg": "#e65d4d",
     "fg": "#f3e7cc",
@@ -6010,7 +6011,7 @@
    }
   }
  },
- "updated_at": "2026-12-31",
+ "updated_at": "2027-01-01",
  "series": {
   "B0CNR4JMSV": {
    "asin": "B0CNR4JMSV",
@@ -6498,6 +6499,33 @@
     }
    ]
   },
+  "B0CP9YF7R1": {
+   "asin": "B0CP9YF7R1",
+   "title": "ぎんなみ商店街の事件簿",
+   "items": [
+    {
+     "asin": "B0CP7Y1MS9",
+     "sequence": "Brother編",
+     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg",
+     "release_date": "2024-03-29"
+    },
+    {
+     "asin": "B0CP7VQX8C",
+     "sequence": "Sister編",
+     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
+     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg",
+     "release_date": "2024-03-29"
+    },
+    {
+     "asin": "B0GXHX88JP",
+     "sequence": "白雪姫と五枚の絵",
+     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
+     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
+     "release_date": "2026-04-24"
+    }
+   ]
+  },
   "B0H2KZ19PX": {
    "asin": "B0H2KZ19PX",
    "title": "From GOAT Vol.3",
@@ -6631,33 +6659,6 @@
     {
      "asin": "B0GXHX88JP",
      "sequence": "",
-     "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
-     "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
-     "release_date": "2026-04-24"
-    }
-   ]
-  },
-  "B0CP9YF7R1": {
-   "asin": "B0CP9YF7R1",
-   "title": "ぎんなみ商店街の事件簿",
-   "items": [
-    {
-     "asin": "B0CP7Y1MS9",
-     "sequence": "Brother編",
-     "title": "ぎんなみ商店街の事件簿　Ｂｒｏｔｈｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51deRwOwjmL._SL500_.jpg",
-     "release_date": "2024-03-29"
-    },
-    {
-     "asin": "B0CP7VQX8C",
-     "sequence": "Sister編",
-     "title": "ぎんなみ商店街の事件簿　Ｓｉｓｔｅｒ編",
-     "cover": "https://m.media-amazon.com/images/I/51V2dHCmM1L._SL500_.jpg",
-     "release_date": "2024-03-29"
-    },
-    {
-     "asin": "B0GXHX88JP",
-     "sequence": "白雪姫と五枚の絵",
      "title": "白雪姫と五枚の絵　ぎんなみ商店街の事件簿２",
      "cover": "https://m.media-amazon.com/images/I/51lbJE5V77L._SL500_.jpg",
      "release_date": "2026-04-24"
@@ -7124,26 +7125,6 @@
     }
    ]
   },
-  "B0GGZ3KK3Q": {
-   "asin": "B0GGZ3KK3Q",
-   "title": "時計館の殺人",
-   "items": [
-    {
-     "asin": "B0GGHMGGQF",
-     "sequence": "上",
-     "title": "時計館の殺人〈新装改訂版〉（上）",
-     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg",
-     "release_date": "2026-03-27"
-    },
-    {
-     "asin": "B0GGHF1SXM",
-     "sequence": "下",
-     "title": "時計館の殺人〈新装改訂版〉（下）",
-     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
-     "release_date": "2026-03-27"
-    }
-   ]
-  },
   "B0GGHGZ34J": {
    "asin": "B0GGHGZ34J",
    "title": "｢館｣シリーズ",
@@ -7158,6 +7139,26 @@
     {
      "asin": "B0GGHF1SXM",
      "sequence": "",
+     "title": "時計館の殺人〈新装改訂版〉（下）",
+     "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
+     "release_date": "2026-03-27"
+    }
+   ]
+  },
+  "B0GGZ3KK3Q": {
+   "asin": "B0GGZ3KK3Q",
+   "title": "時計館の殺人",
+   "items": [
+    {
+     "asin": "B0GGHMGGQF",
+     "sequence": "上",
+     "title": "時計館の殺人〈新装改訂版〉（上）",
+     "cover": "https://m.media-amazon.com/images/I/51gio0baixL._SL500_.jpg",
+     "release_date": "2026-03-27"
+    },
+    {
+     "asin": "B0GGHF1SXM",
+     "sequence": "下",
      "title": "時計館の殺人〈新装改訂版〉（下）",
      "cover": "https://m.media-amazon.com/images/I/51HWaVMfZ-L._SL500_.jpg",
      "release_date": "2026-03-27"
@@ -7633,7 +7634,7 @@
    ]
   }
  },
- "series_updated": "2026-12-31",
+ "series_updated": "2027-01-01",
  "daily_minutes": {
   "2026-11-14": 78,
   "2026-11-15": 75,
@@ -7682,7 +7683,8 @@
   "2026-12-28": 117,
   "2026-12-29": 61,
   "2026-12-30": 144,
-  "2026-12-31": 287
+  "2026-12-31": 287,
+  "2027-01-01": 7
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -7705,7 +7707,8 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 3896
+  "2026-12": 3896,
+  "2027-01": 7
  },
  "series_item_seen": {
   "B01M06GWC4": "0000-00-00",
