@@ -2064,14 +2064,14 @@
    ],
    "series": [
     {
-     "asin": "B0GGZ3KK3Q",
-     "title": "時計館の殺人",
-     "sequence": "下"
-    },
-    {
      "asin": "B0GGHGZ34J",
      "title": "｢館｣シリーズ",
      "sequence": ""
+    },
+    {
+     "asin": "B0GGZ3KK3Q",
+     "title": "時計館の殺人",
+     "sequence": "下"
     }
    ],
    "genres": [
@@ -5885,7 +5885,7 @@
     "2026-12-30",
     "2026-12-31"
    ],
-   "finished_at": null,
+   "finished_at": "2026-12-31",
    "first_seen": "2026-12-26",
    "asin": "B0CH17X31M",
    "title": "[3巻] アンデッドガール・マーダーファルス　３",
@@ -5913,8 +5913,8 @@
    "purchase_date": "2026-12-26",
    "release_date": "2024-03-22",
    "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
-   "percent": 96.0,
-   "finished": false,
+   "percent": 99.0,
+   "finished": true,
    "last_listened": "2026-12-31",
    "spine": {
     "bg": "#a876a5",
@@ -5922,6 +5922,91 @@
     "foil": "#d9b46a",
     "band": "#695267",
     "accent": "#d7d275"
+   }
+  },
+  "B0CH17RWLF": {
+   "started": "2026-12-31",
+   "started_before_tracking": false,
+   "listened_days": [
+    "2026-12-31"
+   ],
+   "finished_at": null,
+   "first_seen": "2026-12-31",
+   "asin": "B0CH17RWLF",
+   "title": "[4巻] アンデッドガール・マーダーファルス　４",
+   "subtitle": "講談社タイガ",
+   "authors": [
+    "青崎 有吾（著）",
+    "大暮 維人（イラスト）"
+   ],
+   "narrators": [
+    "坂本 悠里"
+   ],
+   "series": [
+    {
+     "asin": "B0CH1V193Y",
+     "title": "アンデッドガール・マーダーファルス",
+     "sequence": "4"
+    }
+   ],
+   "genres": [
+    "ミステリー・スリラー・サスペンス",
+    "スリラー・サスペンス"
+   ],
+   "length_min": 707,
+   "cover": "https://m.media-amazon.com/images/I/61rPmb1yBcL._SL500_.jpg",
+   "purchase_date": "2026-12-31",
+   "release_date": "2024-05-17",
+   "summary": "TVアニメ化！！！2023年7月よりフジテレビ「＋Ultra」ほかにて放送予定！",
+   "percent": 19.0,
+   "finished": false,
+   "last_listened": "2026-12-31",
+   "spine": {
+    "bg": "#e65d4d",
+    "fg": "#f3e7cc",
+    "foil": "#d9b46a",
+    "band": "#a88870",
+    "accent": "#dccf6f"
+   }
+  },
+  "B0F7XSKTVR": {
+   "started": null,
+   "started_before_tracking": false,
+   "listened_days": [],
+   "finished_at": null,
+   "first_seen": "2026-12-31",
+   "asin": "B0F7XSKTVR",
+   "title": "11文字の檻: 青崎有吾短編集成 (創元推理文庫)",
+   "subtitle": null,
+   "authors": [
+    "青崎 有吾"
+   ],
+   "narrators": [
+    "麻倉 尚太",
+    "小林 葉子",
+    "幸德 真輝",
+    "梅原 智美",
+    "野本 侑歩"
+   ],
+   "series": [],
+   "genres": [
+    "文学・フィクション",
+    "大衆小説",
+    "現代文学"
+   ],
+   "length_min": 511,
+   "cover": "https://m.media-amazon.com/images/I/51HHKgwn1yL._SL500_.jpg",
+   "purchase_date": "2026-12-31",
+   "release_date": "2025-08-15",
+   "summary": "なんと、『体育館の殺人』の衝撃から10年！平成のエラリー・クイーンは、短編もここまですごかった本格ミステリ、SF、話題の百合小説まで、※全7編傑作「11文字の檻」（書き下ろし）収録大事件に遭遇したカメラマンが感じた違和感を描く「加速していく」、全面ガラス張りの特異な屋敷での不可能殺人の顛末「噤ヶ森の硝子屋敷」、どんでん返しの切れ味鋭い「your name」",
+   "percent": 0.0,
+   "finished": false,
+   "spine": {
+    "bg": "#2468b2",
+    "fg": "#f3e7cc",
+    "foil": "#d9b46a",
+    "band": "#6695b3",
+    "accent": "#6794c8"
    }
   }
  },
@@ -7597,7 +7682,7 @@
   "2026-12-28": 117,
   "2026-12-29": 61,
   "2026-12-30": 144,
-  "2026-12-31": 120
+  "2026-12-31": 287
  },
  "monthly_minutes": {
   "2025-04": 3793,
@@ -7620,7 +7705,7 @@
   "2026-09": 4545,
   "2026-10": 4320,
   "2026-11": 3241,
-  "2026-12": 3729
+  "2026-12": 3896
  },
  "series_item_seen": {
   "B01M06GWC4": "0000-00-00",
